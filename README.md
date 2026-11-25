@@ -1,7 +1,7 @@
 # Multi-Site Data Center Network Lab
 
 ## Overview
-A hands-on network engineering project focused on
+I am building this hands-on network engineering project focused on
 designing, deploying, and automating a redundant
 multi-site data center network.
 
