@@ -1,0 +1,24 @@
+# Containerlab generated files
+clab-*/
+*.clab.yml.bak
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+secrets/
+
+# Captures and logs
+*.pcap
+*.pcapng
+*.log
+
+# Operating system
+.DS_Store
