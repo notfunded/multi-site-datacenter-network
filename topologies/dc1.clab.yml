@@ -1,0 +1,62 @@
+name: dc1
+
+topology:
+  defaults:
+    kind: linux
+    image: quay.io/frrouting/frr:10.4.1
+
+  nodes:
+    border:
+      binds:
+        - ../configs/multi-site/dc1/border/daemons:/etc/frr/daemons
+        - ../configs/multi-site/dc1/border/frr.conf:/etc/frr/frr.conf
+      exec:
+        - ip addr replace 10.1.0.1/30 dev eth1
+        - ip addr replace 10.1.0.5/30 dev eth2
+        - ip addr replace 10.1.255.1/32 dev lo
+
+    spine1:
+      binds:
+        - ../configs/multi-site/dc1/spine1/daemons:/etc/frr/daemons
+        - ../configs/multi-site/dc1/spine1/frr.conf:/etc/frr/frr.conf
+      exec:
+        - ip addr replace 10.1.0.2/30 dev eth1
+        - ip addr replace 10.1.0.9/30 dev eth2
+        - ip addr replace 10.1.0.13/30 dev eth3
+        - ip addr replace 10.1.255.2/32 dev lo
+
+    spine2:
+      binds:
+        - ../configs/multi-site/dc1/spine2/daemons:/etc/frr/daemons
+        - ../configs/multi-site/dc1/spine2/frr.conf:/etc/frr/frr.conf
+      exec:
+        - ip addr replace 10.1.0.6/30 dev eth1
+        - ip addr replace 10.1.0.17/30 dev eth2
+        - ip addr replace 10.1.0.21/30 dev eth3
+        - ip addr replace 10.1.255.3/32 dev lo
+
+    leaf1:
+      binds:
+        - ../configs/multi-site/dc1/leaf1/daemons:/etc/frr/daemons
+        - ../configs/multi-site/dc1/leaf1/frr.conf:/etc/frr/frr.conf
+      exec:
+        - ip addr replace 10.1.0.10/30 dev eth1
+        - ip addr replace 10.1.0.18/30 dev eth2
+        - ip addr replace 10.1.255.4/32 dev lo
+
+    leaf2:
+      binds:
+        - ../configs/multi-site/dc1/leaf2/daemons:/etc/frr/daemons
+        - ../configs/multi-site/dc1/leaf2/frr.conf:/etc/frr/frr.conf
+      exec:
+        - ip addr replace 10.1.0.14/30 dev eth1
+        - ip addr replace 10.1.0.22/30 dev eth2
+        - ip addr replace 10.1.255.5/32 dev lo
+
+  links:
+    - endpoints: ["border:eth1", "spine1:eth1"]
+    - endpoints: ["border:eth2", "spine2:eth1"]
+    - endpoints: ["spine1:eth2", "leaf1:eth1"]
+    - endpoints: ["spine1:eth3", "leaf2:eth1"]
+    - endpoints: ["spine2:eth2", "leaf1:eth2"]
+    - endpoints: ["spine2:eth3", "leaf2:eth2"]
