@@ -1,0 +1,28 @@
+name: bgp-basic
+
+topology:
+  defaults:
+    kind: linux
+    image: quay.io/frrouting/frr:10.4.1
+
+  nodes:
+    r1:
+      binds:
+        - ../configs/bgp-basic/r1/daemons:/etc/frr/daemons
+        - ../configs/bgp-basic/r1/frr.conf:/etc/frr/frr.conf
+      exec:
+        - ip addr add 10.0.0.1/30 dev eth1
+        - ip link set eth1 up
+        - ip addr add 192.168.1.1/32 dev lo
+
+    r2:
+      binds:
+        - ../configs/bgp-basic/r2/daemons:/etc/frr/daemons
+        - ../configs/bgp-basic/r2/frr.conf:/etc/frr/frr.conf
+      exec:
+        - ip addr add 10.0.0.2/30 dev eth1
+        - ip link set eth1 up
+        - ip addr add 192.168.2.1/32 dev lo
+
+  links:
+    - endpoints: ["r1:eth1", "r2:eth1"]

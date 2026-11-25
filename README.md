@@ -31,7 +31,7 @@ multi-site data center network.
 
 ## Project Roadmap
 - [x] Phase 1: Environment setup
-- [ ] Phase 2: Basic BGP implementation
+- [x] Phase 2: Basic BGP implementation
 - [ ] Phase 3: Multi-site network architecture
 - [ ] Phase 4: Advanced routing and redundancy
 - [ ] Phase 5: Failure and convergence testing
@@ -41,3 +41,7 @@ multi-site data center network.
 
 ## Status
 In active development.
+
+## Implemented Labs
+
+- [Basic eBGP Implementation](docs/bgp-basic.md)
