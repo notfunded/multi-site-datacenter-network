@@ -1,0 +1,255 @@
+Full Topology Recovery Validation
+Fri Nov 27 21:14:13 UTC 2026
+[1m╭[0m[1m──────────────────────────────────────────[0m[1m┬[0m[1m──────────────────────[0m[1m┬[0m[1m───────────────────────────────────────[0m[1m┬[0m[1m──────────────────────────────[0m[1m┬[0m[1m─────────[0m[1m┬[0m[1m───────────────────[0m[1m╮[0m
+[1m│[0m[1m                 Topology                 [0m[1m│[0m[1m       Lab Name       [0m[1m│[0m[1m                  Name                 [0m[1m│[0m[1m          Kind/Image          [0m[1m│[0m[1m  State  [0m[1m│[0m[1m   IPv4/6 Address  [0m[1m│[0m
+[1m├[0m[1m──────────────────────────────────────────[0m[1m┼[0m[1m──────────────────────[0m[1m┼[0m[1m───────────────────────────────────────[0m[1m┼[0m[1m──────────────────────────────[0m[1m┼[0m[1m─────────[0m[1m┼[0m[1m───────────────────[0m[1m┤[0m
+│ topologies/multi-site-redundant.clab.yml │ multi-site-redundant │ clab-multi-site-redundant-dc1-border  │ linux                        │ running │ 172.20.20.5       │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::5 │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼───────────────────┤
+│                                          │                      │ clab-multi-site-redundant-dc1-border2 │ linux                        │ running │ 172.20.20.9       │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::9 │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼───────────────────┤
+│                                          │                      │ clab-multi-site-redundant-dc1-leaf1   │ linux                        │ running │ 172.20.20.10      │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::a │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼───────────────────┤
+│                                          │                      │ clab-multi-site-redundant-dc1-leaf2   │ linux                        │ running │ 172.20.20.6       │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::6 │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼───────────────────┤
+│                                          │                      │ clab-multi-site-redundant-dc1-spine1  │ linux                        │ running │ 172.20.20.7       │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::7 │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼───────────────────┤
+│                                          │                      │ clab-multi-site-redundant-dc1-spine2  │ linux                        │ running │ 172.20.20.11      │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::b │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼───────────────────┤
+│                                          │                      │ clab-multi-site-redundant-dc2-border  │ linux                        │ running │ 172.20.20.12      │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::c │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼───────────────────┤
+│                                          │                      │ clab-multi-site-redundant-dc2-border2 │ linux                        │ running │ 172.20.20.13      │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::d │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼───────────────────┤
+│                                          │                      │ clab-multi-site-redundant-dc2-leaf1   │ linux                        │ running │ 172.20.20.2       │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::2 │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼───────────────────┤
+│                                          │                      │ clab-multi-site-redundant-dc2-leaf2   │ linux                        │ running │ 172.20.20.3       │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::3 │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼───────────────────┤
+│                                          │                      │ clab-multi-site-redundant-dc2-spine1  │ linux                        │ running │ 172.20.20.4       │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::4 │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼───────────────────┤
+│                                          │                      │ clab-multi-site-redundant-dc2-spine2  │ linux                        │ running │ 172.20.20.8       │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::8 │
+╰──────────────────────────────────────────┴──────────────────────┴───────────────────────────────────────┴──────────────────────────────┴─────────┴───────────────────╯
+
+===== dc1-border =====
+lo               UNKNOWN        127.0.0.1/8 10.1.255.1/32 ::1/128 
+eth0@if263       UP             172.20.20.5/24 3fff:172:20:20::5/64 fe80::42:acff:fe14:1405/64 
+eth1@if276       UP             10.1.0.1/30 fe80::a8c1:abff:fedb:2ce5/64 
+eth3@if278       UP             10.255.0.1/30 fe80::a8c1:abff:fea5:d999/64 
+eth2@if249       UP             10.1.0.5/30 fe80::a8c1:abff:fe95:c3d1/64 
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.1.255.2        1 Full/DR         2m03s             36.500s 10.1.0.2        eth1:10.1.0.1                        0     0     0
+10.1.255.3        1 Full/DR         1m59s             35.846s 10.1.0.6        eth2:10.1.0.5                        0     0     0
+
+
+===== dc1-border2 =====
+lo               UNKNOWN        127.0.0.1/8 10.1.255.6/32 ::1/128 
+eth2@if261       UP             10.1.0.29/30 fe80::a8c1:abff:fe50:a29/64 
+eth0@if287       UP             172.20.20.9/24 3fff:172:20:20::9/64 fe80::42:acff:fe14:1409/64 
+eth1@if292       UP             10.1.0.25/30 fe80::a8c1:abff:fe43:948/64 
+eth3@if253       UP             10.255.0.5/30 fe80::a8c1:abff:fef5:7149/64 
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.1.255.2        1 Full/Backup     1m54s             36.446s 10.1.0.26       eth1:10.1.0.25                       0     0     0
+10.1.255.3        1 Full/Backup     2m03s             36.211s 10.1.0.30       eth2:10.1.0.29                       0     0     0
+
+
+===== dc1-spine1 =====
+lo               UNKNOWN        127.0.0.1/8 10.1.255.2/32 ::1/128 
+eth2@if275       UP             10.1.0.9/30 fe80::a8c1:abff:feae:ac86/64 
+eth1@if277       UP             10.1.0.2/30 fe80::a8c1:abff:fe74:ca9c/64 
+eth0@if289       UP             172.20.20.7/24 3fff:172:20:20::7/64 fe80::42:acff:fe14:1407/64 
+eth4@if293       UP             10.1.0.26/30 fe80::a8c1:abff:fecc:59ca/64 
+eth3@if251       UP             10.1.0.13/30 fe80::a8c1:abff:fecf:d7d/64 
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.1.255.1        1 Full/Backup     2m04s             36.163s 10.1.0.1        eth1:10.1.0.2                        0     0     0
+10.1.255.4        1 Full/DR         1m54s             36.163s 10.1.0.10       eth2:10.1.0.9                        0     0     0
+10.1.255.5        1 Full/DR         1m54s             36.162s 10.1.0.14       eth3:10.1.0.13                       0     0     0
+10.1.255.6        1 Full/DR         1m54s             36.162s 10.1.0.25       eth4:10.1.0.26                       0     0     0
+
+
+===== dc1-spine2 =====
+eth3@if257       UP             10.1.0.21/30 fe80::a8c1:abff:fea3:466c/64 
+lo               UNKNOWN        127.0.0.1/8 10.1.255.3/32 ::1/128 
+eth2@if258       UP             10.1.0.17/30 fe80::a8c1:abff:fe61:e68d/64 
+eth4@if260       UP             10.1.0.30/30 fe80::a8c1:abff:fe4c:eb30/64 
+eth0@if239       UP             172.20.20.11/24 3fff:172:20:20::b/64 fe80::42:acff:fe14:140b/64 
+eth1@if248       UP             10.1.0.6/30 fe80::a8c1:abff:fe5c:9bc7/64 
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.1.255.1        1 Full/Backup     1m59s             35.683s 10.1.0.5        eth1:10.1.0.6                        0     0     0
+10.1.255.4        1 Full/DR         2m04s             35.681s 10.1.0.18       eth2:10.1.0.17                       0     0     0
+10.1.255.5        1 Full/DR         2m04s             35.487s 10.1.0.22       eth3:10.1.0.21                       0     0     0
+10.1.255.6        1 Full/DR         2m04s             36.103s 10.1.0.29       eth4:10.1.0.30                       0     0     0
+
+
+===== dc1-leaf1 =====
+lo               UNKNOWN        127.0.0.1/8 10.1.255.4/32 ::1/128 
+eth2@if259       UP             10.1.0.18/30 fe80::a8c1:abff:fe09:a910/64 
+eth0@if267       UP             172.20.20.10/24 3fff:172:20:20::a/64 fe80::42:acff:fe14:140a/64 
+eth1@if274       UP             10.1.0.10/30 fe80::a8c1:abff:fe1c:2842/64 
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.1.255.2        1 Full/Backup     1m54s             36.282s 10.1.0.9        eth1:10.1.0.10                       0     0     0
+10.1.255.3        1 Full/Backup     2m04s             35.626s 10.1.0.17       eth2:10.1.0.18                       0     0     0
+
+
+===== dc1-leaf2 =====
+eth2@if256       UP             10.1.0.22/30 fe80::a8c1:abff:fe7d:2c68/64 
+lo               UNKNOWN        127.0.0.1/8 10.1.255.5/32 ::1/128 
+eth0@if241       UP             172.20.20.6/24 3fff:172:20:20::6/64 fe80::42:acff:fe14:1406/64 
+eth1@if250       UP             10.1.0.14/30 fe80::a8c1:abff:fed1:81c5/64 
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.1.255.2        1 Full/Backup     1m54s             36.231s 10.1.0.13       eth1:10.1.0.14                       0     0     0
+10.1.255.3        1 Full/Backup     2m05s             35.382s 10.1.0.21       eth2:10.1.0.22                       0     0     0
+
+===== dc1-border BGP =====
+BGP router identifier 10.1.255.1, local AS number 65001 VRF default vrf-id 0
+BGP table version 12
+RIB entries 23, using 2944 bytes of memory
+Peers 1, using 17 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.255.0.2      4      65002        14        17       12    0    0 00:02:41            6        6 N/A
+
+Total number of neighbors 1
+===== dc1-border2 BGP =====
+BGP router identifier 10.1.255.6, local AS number 65001 VRF default vrf-id 0
+BGP table version 12
+RIB entries 23, using 2944 bytes of memory
+Peers 1, using 17 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.255.0.6      4      65002        10        13       12    0    0 00:02:41            6        6 N/A
+
+Total number of neighbors 1
+
+===== dc2-border =====
+lo               UNKNOWN        127.0.0.1/8 10.2.255.1/32 ::1/128 
+eth0@if269       UP             172.20.20.12/24 3fff:172:20:20::c/64 fe80::42:acff:fe14:140c/64 
+eth2@if271       UP             10.2.0.5/30 fe80::a8c1:abff:fe3f:3349/64 
+eth3@if279       UP             10.255.0.2/30 fe80::a8c1:abff:fe2f:e052/64 
+eth1@if280       UP             10.2.0.1/30 fe80::a8c1:abff:fe23:ec73/64 
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.2        1 Full/DR         2m04s             35.893s 10.2.0.2        eth1:10.2.0.1                        0     0     0
+10.2.255.3        1 Full/DR         1m59s             35.482s 10.2.0.6        eth2:10.2.0.5                        0     0     0
+
+
+===== dc2-border2 =====
+lo               UNKNOWN        127.0.0.1/8 10.2.255.6/32 ::1/128 
+eth0@if235       UP             172.20.20.13/24 3fff:172:20:20::d/64 fe80::42:acff:fe14:140d/64 
+eth1@if242       UP             10.2.0.25/30 fe80::a8c1:abff:fe61:deb4/64 
+eth2@if246       UP             10.2.0.29/30 fe80::a8c1:abff:fe16:cc79/64 
+eth3@if252       UP             10.255.0.6/30 fe80::a8c1:abff:fe21:d31a/64 
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.2        1 Full/Backup     1m54s             35.843s 10.2.0.26       eth1:10.2.0.25                       0     0     0
+10.2.255.3        1 Full/Backup     2m00s             35.432s 10.2.0.30       eth2:10.2.0.29                       0     0     0
+
+
+===== dc2-spine1 =====
+lo               UNKNOWN        127.0.0.1/8 10.2.255.2/32 ::1/128 
+eth1@if281       UP             10.2.0.2/30 fe80::a8c1:abff:fe3d:d1e4/64 
+eth0@if285       UP             172.20.20.4/24 3fff:172:20:20::4/64 fe80::42:acff:fe14:1404/64 
+eth3@if291       UP             10.2.0.13/30 fe80::a8c1:abff:fe54:36e7/64 
+eth4@if243       UP             10.2.0.26/30 fe80::a8c1:abff:fe9b:91ab/64 
+eth2@if245       UP             10.2.0.9/30 fe80::a8c1:abff:fe15:148d/64 
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.1        1 Full/Backup     2m04s             35.793s 10.2.0.1        eth1:10.2.0.2                        0     0     0
+10.2.255.4        1 Full/DR         1m55s             35.793s 10.2.0.10       eth2:10.2.0.9                        0     0     0
+10.2.255.5        1 Full/DR         1m54s             35.794s 10.2.0.14       eth3:10.2.0.13                       0     0     0
+10.2.255.6        1 Full/DR         1m55s             35.793s 10.2.0.25       eth4:10.2.0.26                       0     0     0
+
+
+===== dc2-spine2 =====
+lo               UNKNOWN        127.0.0.1/8 10.2.255.3/32 ::1/128 
+eth0@if265       UP             172.20.20.8/24 3fff:172:20:20::8/64 fe80::42:acff:fe14:1408/64 
+eth1@if270       UP             10.2.0.6/30 fe80::a8c1:abff:fee1:b034/64 
+eth3@if272       UP             10.2.0.21/30 fe80::a8c1:abff:fe4d:2067/64 
+eth4@if247       UP             10.2.0.30/30 fe80::a8c1:abff:fe91:d3b6/64 
+eth2@if255       UP             10.2.0.17/30 fe80::a8c1:abff:fea4:83c9/64 
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.1        1 Full/Backup     1m59s             35.625s 10.2.0.5        eth1:10.2.0.6                        0     0     0
+10.2.255.4        1 Full/DR         2m00s             35.171s 10.2.0.18       eth2:10.2.0.17                       0     0     0
+10.2.255.5        1 Full/DR         2m04s             35.748s 10.2.0.22       eth3:10.2.0.21                       0     0     0
+10.2.255.6        1 Full/DR         2m00s             35.336s 10.2.0.29       eth4:10.2.0.30                       0     0     0
+
+
+===== dc2-leaf1 =====
+lo               UNKNOWN        127.0.0.1/8 10.2.255.4/32 ::1/128 
+eth0@if237       UP             172.20.20.2/24 3fff:172:20:20::2/64 fe80::42:acff:fe14:1402/64 
+eth1@if244       UP             10.2.0.10/30 fe80::a8c1:abff:fed7:9dd7/64 
+eth2@if254       UP             10.2.0.18/30 fe80::a8c1:abff:fe9d:38d1/64 
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.2        1 Full/Backup     1m54s             35.701s 10.2.0.9        eth1:10.2.0.10                       0     0     0
+10.2.255.3        1 Full/Backup     2m00s             35.289s 10.2.0.17       eth2:10.2.0.18                       0     0     0
+
+
+===== dc2-leaf2 =====
+lo               UNKNOWN        127.0.0.1/8 10.2.255.5/32 ::1/128 
+eth2@if273       UP             10.2.0.22/30 fe80::a8c1:abff:fe51:2534/64 
+eth0@if283       UP             172.20.20.3/24 3fff:172:20:20::3/64 fe80::42:acff:fe14:1403/64 
+eth1@if290       UP             10.2.0.14/30 fe80::a8c1:abff:fe66:f45c/64 
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.2        1 Full/Backup     1m54s             35.657s 10.2.0.13       eth1:10.2.0.14                       0     0     0
+10.2.255.3        1 Full/Backup     2m04s             35.657s 10.2.0.21       eth2:10.2.0.22                       0     0     0
+
+===== dc2-border BGP =====
+BGP router identifier 10.2.255.1, local AS number 65002 VRF default vrf-id 0
+BGP table version 12
+RIB entries 23, using 2944 bytes of memory
+Peers 1, using 17 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.255.0.1      4      65001        16        14       12    0    0 00:02:41            6        6 N/A
+
+Total number of neighbors 1
+===== dc2-border2 BGP =====
+BGP router identifier 10.2.255.6, local AS number 65002 VRF default vrf-id 0
+BGP table version 12
+RIB entries 23, using 2944 bytes of memory
+Peers 1, using 17 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.255.0.5      4      65001        13        11       12    0    0 00:02:41            6        6 N/A
+
+Total number of neighbors 1
+===== CROSS-SITE CONNECTIVITY =====
+PING 10.2.255.5 (10.2.255.5) from 10.1.255.4: 56 data bytes
+64 bytes from 10.2.255.5: seq=0 ttl=60 time=0.494 ms
+64 bytes from 10.2.255.5: seq=1 ttl=60 time=0.758 ms
+64 bytes from 10.2.255.5: seq=2 ttl=60 time=1.312 ms
+64 bytes from 10.2.255.5: seq=3 ttl=60 time=0.281 ms
+64 bytes from 10.2.255.5: seq=4 ttl=60 time=0.297 ms
+64 bytes from 10.2.255.5: seq=5 ttl=60 time=0.404 ms
+64 bytes from 10.2.255.5: seq=6 ttl=60 time=0.404 ms
+64 bytes from 10.2.255.5: seq=7 ttl=60 time=0.624 ms
+64 bytes from 10.2.255.5: seq=8 ttl=60 time=0.453 ms
+64 bytes from 10.2.255.5: seq=9 ttl=60 time=0.314 ms
+
+--- 10.2.255.5 ping statistics ---
+10 packets transmitted, 10 packets received, 0% packet loss
+round-trip min/avg/max = 0.281/0.534/1.312 ms
+?? configs/multi-site/redundant/
+?? docs/validation/redundant-baseline.txt
+?? docs/validation/redundant-link-failures.txt
+?? docs/validation/redundant-router-failures.txt
+?? docs/validation/router-recovery.txt
+?? topologies/multi-site-redundant.clab.yml

@@ -79,3 +79,13 @@
 - Inter-site link redundancy.
 - Advanced routing policy and failure testing.
 - Network automation and observability.
+
+## Redundant Multi-Site Architecture
+
+- Expanded topology to 12 routers and 18 links.
+- Added redundant border routers and transit links.
+- Validated OSPF, eBGP and ECMP forwarding.
+- Executed link and router failure tests.
+- Achieved 99.5% probe delivery during border isolation.
+- Documented container restart recovery behavior.
+- Preserved raw validation evidence.

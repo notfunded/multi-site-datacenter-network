@@ -1,0 +1,519 @@
+REDUNDANT MULTI-SITE NETWORK VALIDATION
+Fri Nov 27 20:57:05 UTC 2026
+===== DEPLOYMENT STATUS =====
+[1m╭[0m[1m──────────────────────────────────────────[0m[1m┬[0m[1m──────────────────────[0m[1m┬[0m[1m───────────────────────────────────────[0m[1m┬[0m[1m──────────────────────────────[0m[1m┬[0m[1m─────────[0m[1m┬[0m[1m───────────────────[0m[1m╮[0m
+[1m│[0m[1m                 Topology                 [0m[1m│[0m[1m       Lab Name       [0m[1m│[0m[1m                  Name                 [0m[1m│[0m[1m          Kind/Image          [0m[1m│[0m[1m  State  [0m[1m│[0m[1m   IPv4/6 Address  [0m[1m│[0m
+[1m├[0m[1m──────────────────────────────────────────[0m[1m┼[0m[1m──────────────────────[0m[1m┼[0m[1m───────────────────────────────────────[0m[1m┼[0m[1m──────────────────────────────[0m[1m┼[0m[1m─────────[0m[1m┼[0m[1m───────────────────[0m[1m┤[0m
+│ topologies/multi-site-redundant.clab.yml │ multi-site-redundant │ clab-multi-site-redundant-dc1-border  │ linux                        │ running │ 172.20.20.2       │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::2 │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼───────────────────┤
+│                                          │                      │ clab-multi-site-redundant-dc1-border2 │ linux                        │ running │ 172.20.20.8       │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::8 │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼───────────────────┤
+│                                          │                      │ clab-multi-site-redundant-dc1-leaf1   │ linux                        │ running │ 172.20.20.3       │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::3 │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼───────────────────┤
+│                                          │                      │ clab-multi-site-redundant-dc1-leaf2   │ linux                        │ running │ 172.20.20.4       │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::4 │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼───────────────────┤
+│                                          │                      │ clab-multi-site-redundant-dc1-spine1  │ linux                        │ running │ 172.20.20.9       │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::9 │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼───────────────────┤
+│                                          │                      │ clab-multi-site-redundant-dc1-spine2  │ linux                        │ running │ 172.20.20.5       │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::5 │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼───────────────────┤
+│                                          │                      │ clab-multi-site-redundant-dc2-border  │ linux                        │ running │ 172.20.20.10      │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::a │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼───────────────────┤
+│                                          │                      │ clab-multi-site-redundant-dc2-border2 │ linux                        │ running │ 172.20.20.6       │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::6 │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼───────────────────┤
+│                                          │                      │ clab-multi-site-redundant-dc2-leaf1   │ linux                        │ running │ 172.20.20.11      │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::b │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼───────────────────┤
+│                                          │                      │ clab-multi-site-redundant-dc2-leaf2   │ linux                        │ running │ 172.20.20.12      │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::c │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼───────────────────┤
+│                                          │                      │ clab-multi-site-redundant-dc2-spine1  │ linux                        │ running │ 172.20.20.7       │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::7 │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼───────────────────┤
+│                                          │                      │ clab-multi-site-redundant-dc2-spine2  │ linux                        │ running │ 172.20.20.13      │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::d │
+╰──────────────────────────────────────────┴──────────────────────┴───────────────────────────────────────┴──────────────────────────────┴─────────┴───────────────────╯
+
+===== DC1-border =====
+Configuration validation exit code: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.1.255.2        1 Full/DR         23.930s           36.139s 10.1.0.2        eth1:10.1.0.1                        0     0     0
+10.1.255.3        1 Full/DR         19.572s           35.504s 10.1.0.6        eth2:10.1.0.5                        0     0     0
+
+net.ipv4.ip_forward = 1
+
+===== DC1-border2 =====
+Configuration validation exit code: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.1.255.2        1 Full/Backup     14.123s           36.057s 10.1.0.26       eth1:10.1.0.25                       0     0     0
+10.1.255.3        1 Full/Backup     24.028s           35.874s 10.1.0.30       eth2:10.1.0.29                       0     0     0
+
+net.ipv4.ip_forward = 1
+
+===== DC1-spine1 =====
+Configuration validation exit code: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.1.255.1        1 Full/Backup     24.087s           35.798s 10.1.0.1        eth1:10.1.0.2                        0     0     0
+10.1.255.4        1 Full/DR         14.200s           35.798s 10.1.0.10       eth2:10.1.0.9                        0     0     0
+10.1.255.5        1 Full/DR         14.199s           35.965s 10.1.0.14       eth3:10.1.0.13                       0     0     0
+10.1.255.6        1 Full/DR         14.197s           35.965s 10.1.0.25       eth4:10.1.0.26                       0     0     0
+
+net.ipv4.ip_forward = 1
+
+===== DC1-spine2 =====
+Configuration validation exit code: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.1.255.1        1 Full/Backup     19.798s           35.606s 10.1.0.5        eth1:10.1.0.6                        0     0     0
+10.1.255.4        1 Full/DR         24.718s           35.307s 10.1.0.18       eth2:10.1.0.17                       0     0     0
+10.1.255.5        1 Full/DR         24.597s           35.606s 10.1.0.22       eth3:10.1.0.21                       0     0     0
+10.1.255.6        1 Full/DR         24.170s           35.897s 10.1.0.29       eth4:10.1.0.30                       0     0     0
+
+net.ipv4.ip_forward = 1
+
+===== DC1-leaf1 =====
+Configuration validation exit code: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.1.255.2        1 Full/Backup     14.333s           35.847s 10.1.0.9        eth1:10.1.0.10                       0     0     0
+10.1.255.3        1 Full/Backup     24.786s           35.096s 10.1.0.17       eth2:10.1.0.18                       0     0     0
+
+net.ipv4.ip_forward = 1
+
+===== DC1-leaf2 =====
+Configuration validation exit code: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.1.255.2        1 Full/Backup     14.402s           35.778s 10.1.0.13       eth1:10.1.0.14                       0     0     0
+10.1.255.3        1 Full/Backup     24.734s           35.171s 10.1.0.21       eth2:10.1.0.22                       0     0     0
+
+net.ipv4.ip_forward = 1
+
+===== DC2-border =====
+Configuration validation exit code: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.2        1 Full/DR         15.349s           35.400s 10.2.0.2        eth1:10.2.0.1                        0     0     0
+10.2.255.3        1 Full/DR         19.686s           35.400s 10.2.0.6        eth2:10.2.0.5                        0     0     0
+
+net.ipv4.ip_forward = 1
+
+===== DC2-border2 =====
+Configuration validation exit code: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.2        1 Full/Backup     15.418s           35.331s 10.2.0.26       eth1:10.2.0.25                       0     0     0
+10.2.255.3        1 Full/Backup     20.352s           34.812s 10.2.0.30       eth2:10.2.0.29                       0     0     0
+
+net.ipv4.ip_forward = 1
+
+===== DC2-spine1 =====
+Configuration validation exit code: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.1        1 Full/Backup     19.832s           35.382s 10.2.0.1        eth1:10.2.0.2                        0     0     0
+10.2.255.4        1 Full/DR         15.494s           34.958s 10.2.0.10       eth2:10.2.0.9                        0     0     0
+10.2.255.5        1 Full/DR         24.374s           35.718s 10.2.0.14       eth3:10.2.0.13                       0     0     0
+10.2.255.6        1 Full/DR         15.493s           35.098s 10.2.0.25       eth4:10.2.0.26                       0     0     0
+
+net.ipv4.ip_forward = 1
+
+===== DC2-spine2 =====
+Configuration validation exit code: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.1        1 Full/Backup     19.897s           35.316s 10.2.0.5        eth1:10.2.0.6                        0     0     0
+10.2.255.4        1 Full/DR         20.493s           34.441s 10.2.0.18       eth2:10.2.0.17                       0     0     0
+10.2.255.5        1 Full/DR         24.439s           35.653s 10.2.0.22       eth3:10.2.0.21                       0     0     0
+10.2.255.6        1 Full/DR         20.492s           34.672s 10.2.0.29       eth4:10.2.0.30                       0     0     0
+
+net.ipv4.ip_forward = 1
+
+===== DC2-leaf1 =====
+Configuration validation exit code: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.2        1 Full/Backup     15.625s           35.126s 10.2.0.9        eth1:10.2.0.10                       0     0     0
+10.2.255.3        1 Full/Backup     20.558s           34.607s 10.2.0.17       eth2:10.2.0.18                       0     0     0
+
+net.ipv4.ip_forward = 1
+
+===== DC2-leaf2 =====
+Configuration validation exit code: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.2        1 Full/Backup     24.569s           35.353s 10.2.0.13       eth1:10.2.0.14                       0     0     0
+10.2.255.3        1 Full/Backup     24.569s           35.353s 10.2.0.21       eth2:10.2.0.22                       0     0     0
+
+net.ipv4.ip_forward = 1
+
+===== DC1-border BGP =====
+BGP router identifier 10.1.255.1, local AS number 65001 VRF default vrf-id 0
+BGP table version 12
+RIB entries 23, using 2944 bytes of memory
+Peers 1, using 17 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.255.0.2      4      65002        13        16       12    0    0 00:01:01            6        6 N/A
+
+Total number of neighbors 1
+BGP table version is 12, local router ID is 10.1.255.1, vrf id 0
+Default local pref 100, local AS 65001
+Status codes:  s suppressed, d damped, h history, u unsorted, * valid, > best, = multipath,
+               i internal, r RIB-failure, S Stale, R Removed
+Nexthop codes: @NNN nexthop's vrf id, < announce-nh-self
+Origin codes:  i - IGP, e - EGP, ? - incomplete
+RPKI validation codes: V valid, I invalid, N Not found
+
+     Network          Next Hop            Metric LocPrf Weight Path
+ *>  10.1.255.1/32    0.0.0.0                  0         32768 i
+ *>  10.1.255.2/32    0.0.0.0                  0         32768 i
+ *>  10.1.255.3/32    0.0.0.0                  0         32768 i
+ *>  10.1.255.4/32    0.0.0.0                  0         32768 i
+ *>  10.1.255.5/32    0.0.0.0                  0         32768 i
+ *>  10.1.255.6/32    0.0.0.0                  0         32768 i
+ *>  10.2.255.1/32    10.255.0.2               0             0 65002 i
+ *>  10.2.255.2/32    10.255.0.2               0             0 65002 i
+ *>  10.2.255.3/32    10.255.0.2               0             0 65002 i
+ *>  10.2.255.4/32    10.255.0.2               0             0 65002 i
+ *>  10.2.255.5/32    10.255.0.2               0             0 65002 i
+ *>  10.2.255.6/32    10.255.0.2               0             0 65002 i
+
+Displayed 12 routes and 12 total paths
+Codes: K - kernel route, C - connected, L - local, S - static,
+       R - RIP, O - OSPF, I - IS-IS, B - BGP, E - EIGRP, N - NHRP,
+       T - Table, v - VNC, V - VNC-Direct, A - Babel, F - PBR,
+       f - OpenFabric, t - Table-Direct,
+       > - selected route, * - FIB route, q - queued, r - rejected, b - backup
+       t - trapped, o - offload failure
+
+IPv4 unicast VRF default:
+B>* 10.2.255.1/32 [20/0] via 10.255.0.2, eth3, weight 1, 00:01:00
+B>* 10.2.255.2/32 [20/0] via 10.255.0.2, eth3, weight 1, 00:00:15
+B>* 10.2.255.3/32 [20/0] via 10.255.0.2, eth3, weight 1, 00:00:15
+B>* 10.2.255.4/32 [20/0] via 10.255.0.2, eth3, weight 1, 00:00:15
+B>* 10.2.255.5/32 [20/0] via 10.255.0.2, eth3, weight 1, 00:00:14
+B>* 10.2.255.6/32 [20/0] via 10.255.0.2, eth3, weight 1, 00:00:15
+
+===== DC1-border2 BGP =====
+BGP router identifier 10.1.255.6, local AS number 65001 VRF default vrf-id 0
+BGP table version 12
+RIB entries 23, using 2944 bytes of memory
+Peers 1, using 17 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.255.0.6      4      65002        12        15       12    0    0 00:01:00            6        6 N/A
+
+Total number of neighbors 1
+BGP table version is 12, local router ID is 10.1.255.6, vrf id 0
+Default local pref 100, local AS 65001
+Status codes:  s suppressed, d damped, h history, u unsorted, * valid, > best, = multipath,
+               i internal, r RIB-failure, S Stale, R Removed
+Nexthop codes: @NNN nexthop's vrf id, < announce-nh-self
+Origin codes:  i - IGP, e - EGP, ? - incomplete
+RPKI validation codes: V valid, I invalid, N Not found
+
+     Network          Next Hop            Metric LocPrf Weight Path
+ *>  10.1.255.1/32    0.0.0.0                  0         32768 i
+ *>  10.1.255.2/32    0.0.0.0                  0         32768 i
+ *>  10.1.255.3/32    0.0.0.0                  0         32768 i
+ *>  10.1.255.4/32    0.0.0.0                  0         32768 i
+ *>  10.1.255.5/32    0.0.0.0                  0         32768 i
+ *>  10.1.255.6/32    0.0.0.0                  0         32768 i
+ *>  10.2.255.1/32    10.255.0.6               0             0 65002 i
+ *>  10.2.255.2/32    10.255.0.6               0             0 65002 i
+ *>  10.2.255.3/32    10.255.0.6               0             0 65002 i
+ *>  10.2.255.4/32    10.255.0.6               0             0 65002 i
+ *>  10.2.255.5/32    10.255.0.6               0             0 65002 i
+ *>  10.2.255.6/32    10.255.0.6               0             0 65002 i
+
+Displayed 12 routes and 12 total paths
+Codes: K - kernel route, C - connected, L - local, S - static,
+       R - RIP, O - OSPF, I - IS-IS, B - BGP, E - EIGRP, N - NHRP,
+       T - Table, v - VNC, V - VNC-Direct, A - Babel, F - PBR,
+       f - OpenFabric, t - Table-Direct,
+       > - selected route, * - FIB route, q - queued, r - rejected, b - backup
+       t - trapped, o - offload failure
+
+IPv4 unicast VRF default:
+B>* 10.2.255.1/32 [20/0] via 10.255.0.6, eth3, weight 1, 00:00:15
+B>* 10.2.255.2/32 [20/0] via 10.255.0.6, eth3, weight 1, 00:00:15
+B>* 10.2.255.3/32 [20/0] via 10.255.0.6, eth3, weight 1, 00:00:15
+B>* 10.2.255.4/32 [20/0] via 10.255.0.6, eth3, weight 1, 00:00:15
+B>* 10.2.255.5/32 [20/0] via 10.255.0.6, eth3, weight 1, 00:00:15
+B>* 10.2.255.6/32 [20/0] via 10.255.0.6, eth3, weight 1, 00:01:00
+
+===== DC2-border BGP =====
+BGP router identifier 10.2.255.1, local AS number 65002 VRF default vrf-id 0
+BGP table version 12
+RIB entries 23, using 2944 bytes of memory
+Peers 1, using 17 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.255.0.1      4      65001        15        13       12    0    0 00:01:01            6        6 N/A
+
+Total number of neighbors 1
+BGP table version is 12, local router ID is 10.2.255.1, vrf id 0
+Default local pref 100, local AS 65002
+Status codes:  s suppressed, d damped, h history, u unsorted, * valid, > best, = multipath,
+               i internal, r RIB-failure, S Stale, R Removed
+Nexthop codes: @NNN nexthop's vrf id, < announce-nh-self
+Origin codes:  i - IGP, e - EGP, ? - incomplete
+RPKI validation codes: V valid, I invalid, N Not found
+
+     Network          Next Hop            Metric LocPrf Weight Path
+ *>  10.1.255.1/32    10.255.0.1               0             0 65001 i
+ *>  10.1.255.2/32    10.255.0.1               0             0 65001 i
+ *>  10.1.255.3/32    10.255.0.1               0             0 65001 i
+ *>  10.1.255.4/32    10.255.0.1               0             0 65001 i
+ *>  10.1.255.5/32    10.255.0.1               0             0 65001 i
+ *>  10.1.255.6/32    10.255.0.1               0             0 65001 i
+ *>  10.2.255.1/32    0.0.0.0                  0         32768 i
+ *>  10.2.255.2/32    0.0.0.0                  0         32768 i
+ *>  10.2.255.3/32    0.0.0.0                  0         32768 i
+ *>  10.2.255.4/32    0.0.0.0                  0         32768 i
+ *>  10.2.255.5/32    0.0.0.0                  0         32768 i
+ *>  10.2.255.6/32    0.0.0.0                  0         32768 i
+
+Displayed 12 routes and 12 total paths
+Codes: K - kernel route, C - connected, L - local, S - static,
+       R - RIP, O - OSPF, I - IS-IS, B - BGP, E - EIGRP, N - NHRP,
+       T - Table, v - VNC, V - VNC-Direct, A - Babel, F - PBR,
+       f - OpenFabric, t - Table-Direct,
+       > - selected route, * - FIB route, q - queued, r - rejected, b - backup
+       t - trapped, o - offload failure
+
+IPv4 unicast VRF default:
+B>* 10.1.255.1/32 [20/0] via 10.255.0.1, eth3, weight 1, 00:01:01
+B>* 10.1.255.2/32 [20/0] via 10.255.0.1, eth3, weight 1, 00:00:20
+B>* 10.1.255.3/32 [20/0] via 10.255.0.1, eth3, weight 1, 00:00:16
+B>* 10.1.255.4/32 [20/0] via 10.255.0.1, eth3, weight 1, 00:00:15
+B>* 10.1.255.5/32 [20/0] via 10.255.0.1, eth3, weight 1, 00:00:15
+B>* 10.1.255.6/32 [20/0] via 10.255.0.1, eth3, weight 1, 00:00:15
+
+===== DC2-border2 BGP =====
+BGP router identifier 10.2.255.6, local AS number 65002 VRF default vrf-id 0
+BGP table version 12
+RIB entries 23, using 2944 bytes of memory
+Peers 1, using 17 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.255.0.5      4      65001        15        13       12    0    0 00:01:01            6        6 N/A
+
+Total number of neighbors 1
+BGP table version is 12, local router ID is 10.2.255.6, vrf id 0
+Default local pref 100, local AS 65002
+Status codes:  s suppressed, d damped, h history, u unsorted, * valid, > best, = multipath,
+               i internal, r RIB-failure, S Stale, R Removed
+Nexthop codes: @NNN nexthop's vrf id, < announce-nh-self
+Origin codes:  i - IGP, e - EGP, ? - incomplete
+RPKI validation codes: V valid, I invalid, N Not found
+
+     Network          Next Hop            Metric LocPrf Weight Path
+ *>  10.1.255.1/32    10.255.0.5               0             0 65001 i
+ *>  10.1.255.2/32    10.255.0.5               0             0 65001 i
+ *>  10.1.255.3/32    10.255.0.5               0             0 65001 i
+ *>  10.1.255.4/32    10.255.0.5               0             0 65001 i
+ *>  10.1.255.5/32    10.255.0.5               0             0 65001 i
+ *>  10.1.255.6/32    10.255.0.5               0             0 65001 i
+ *>  10.2.255.1/32    0.0.0.0                  0         32768 i
+ *>  10.2.255.2/32    0.0.0.0                  0         32768 i
+ *>  10.2.255.3/32    0.0.0.0                  0         32768 i
+ *>  10.2.255.4/32    0.0.0.0                  0         32768 i
+ *>  10.2.255.5/32    0.0.0.0                  0         32768 i
+ *>  10.2.255.6/32    0.0.0.0                  0         32768 i
+
+Displayed 12 routes and 12 total paths
+Codes: K - kernel route, C - connected, L - local, S - static,
+       R - RIP, O - OSPF, I - IS-IS, B - BGP, E - EIGRP, N - NHRP,
+       T - Table, v - VNC, V - VNC-Direct, A - Babel, F - PBR,
+       f - OpenFabric, t - Table-Direct,
+       > - selected route, * - FIB route, q - queued, r - rejected, b - backup
+       t - trapped, o - offload failure
+
+IPv4 unicast VRF default:
+B>* 10.1.255.1/32 [20/0] via 10.255.0.5, eth3, weight 1, 00:00:16
+B>* 10.1.255.2/32 [20/0] via 10.255.0.5, eth3, weight 1, 00:00:15
+B>* 10.1.255.3/32 [20/0] via 10.255.0.5, eth3, weight 1, 00:00:21
+B>* 10.1.255.4/32 [20/0] via 10.255.0.5, eth3, weight 1, 00:00:20
+B>* 10.1.255.5/32 [20/0] via 10.255.0.5, eth3, weight 1, 00:00:20
+B>* 10.1.255.6/32 [20/0] via 10.255.0.5, eth3, weight 1, 00:01:00
+
+===== DC1 LEAF ROUTING TABLE =====
+Codes: K - kernel route, C - connected, L - local, S - static,
+       R - RIP, O - OSPF, I - IS-IS, B - BGP, E - EIGRP, N - NHRP,
+       T - Table, v - VNC, V - VNC-Direct, A - Babel, F - PBR,
+       f - OpenFabric, t - Table-Direct,
+       > - selected route, * - FIB route, q - queued, r - rejected, b - backup
+       t - trapped, o - offload failure
+
+IPv4 unicast VRF default:
+O>* 10.1.0.0/30 [110/20] via 10.1.0.9, eth1, weight 1, 00:00:11
+O>* 10.1.0.4/30 [110/20] via 10.1.0.17, eth2, weight 1, 00:00:21
+O   10.1.0.8/30 [110/10] is directly connected, eth1, weight 1, 00:01:06
+O>* 10.1.0.12/30 [110/20] via 10.1.0.9, eth1, weight 1, 00:00:11
+O   10.1.0.16/30 [110/10] is directly connected, eth2, weight 1, 00:01:06
+O>* 10.1.0.20/30 [110/20] via 10.1.0.17, eth2, weight 1, 00:00:21
+O>* 10.1.0.24/30 [110/20] via 10.1.0.9, eth1, weight 1, 00:00:11
+O>* 10.1.0.28/30 [110/20] via 10.1.0.17, eth2, weight 1, 00:00:21
+O>* 10.1.255.1/32 [110/20] via 10.1.0.9, eth1, weight 1, 00:00:11
+  *                        via 10.1.0.17, eth2, weight 1, 00:00:11
+O>* 10.1.255.2/32 [110/10] via 10.1.0.9, eth1, weight 1, 00:00:11
+O>* 10.1.255.3/32 [110/10] via 10.1.0.17, eth2, weight 1, 00:00:21
+O   10.1.255.4/32 [110/0] is directly connected, lo, weight 1, 00:01:06
+O>* 10.1.255.5/32 [110/20] via 10.1.0.9, eth1, weight 1, 00:00:06
+  *                        via 10.1.0.17, eth2, weight 1, 00:00:06
+O>* 10.1.255.6/32 [110/20] via 10.1.0.9, eth1, weight 1, 00:00:06
+  *                        via 10.1.0.17, eth2, weight 1, 00:00:06
+O>* 10.2.255.1/32 [110/20] via 10.1.0.9, eth1, weight 1, 00:00:04
+  *                        via 10.1.0.17, eth2, weight 1, 00:00:04
+O>* 10.2.255.2/32 [110/20] via 10.1.0.9, eth1, weight 1, 00:00:04
+  *                        via 10.1.0.17, eth2, weight 1, 00:00:04
+O>* 10.2.255.3/32 [110/20] via 10.1.0.9, eth1, weight 1, 00:00:04
+  *                        via 10.1.0.17, eth2, weight 1, 00:00:04
+O>* 10.2.255.4/32 [110/20] via 10.1.0.9, eth1, weight 1, 00:00:04
+  *                        via 10.1.0.17, eth2, weight 1, 00:00:04
+O>* 10.2.255.5/32 [110/20] via 10.1.0.9, eth1, weight 1, 00:00:04
+  *                        via 10.1.0.17, eth2, weight 1, 00:00:04
+O>* 10.2.255.6/32 [110/20] via 10.1.0.9, eth1, weight 1, 00:00:04
+  *                        via 10.1.0.17, eth2, weight 1, 00:00:04
+===== INTERNAL CONNECTIVITY =====
+PING 10.1.255.5 (10.1.255.5) from 10.1.255.4: 56 data bytes
+64 bytes from 10.1.255.5: seq=0 ttl=63 time=0.441 ms
+64 bytes from 10.1.255.5: seq=1 ttl=63 time=0.223 ms
+64 bytes from 10.1.255.5: seq=2 ttl=63 time=0.233 ms
+64 bytes from 10.1.255.5: seq=3 ttl=63 time=1.754 ms
+64 bytes from 10.1.255.5: seq=4 ttl=63 time=0.183 ms
+
+--- 10.1.255.5 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.183/0.566/1.754 ms
+===== CROSS-SITE CONNECTIVITY =====
+PING 10.2.255.5 (10.2.255.5) from 10.1.255.4: 56 data bytes
+64 bytes from 10.2.255.5: seq=0 ttl=60 time=0.445 ms
+64 bytes from 10.2.255.5: seq=1 ttl=60 time=0.436 ms
+64 bytes from 10.2.255.5: seq=2 ttl=60 time=0.452 ms
+64 bytes from 10.2.255.5: seq=3 ttl=60 time=0.639 ms
+64 bytes from 10.2.255.5: seq=4 ttl=60 time=0.255 ms
+
+--- 10.2.255.5 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.255/0.445/0.639 ms
+===== REMOTE BORDER2 CONNECTIVITY =====
+PING 10.2.255.6 (10.2.255.6) from 10.1.255.4: 56 data bytes
+64 bytes from 10.2.255.6: seq=0 ttl=62 time=0.752 ms
+64 bytes from 10.2.255.6: seq=1 ttl=62 time=1.146 ms
+64 bytes from 10.2.255.6: seq=2 ttl=62 time=0.501 ms
+64 bytes from 10.2.255.6: seq=3 ttl=62 time=0.326 ms
+64 bytes from 10.2.255.6: seq=4 ttl=62 time=0.288 ms
+
+--- 10.2.255.6 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.288/0.602/1.146 ms
+
+===== DC2 LEAF ROUTING TABLE =====
+Codes: K - kernel route, C - connected, L - local, S - static,
+       R - RIP, O - OSPF, I - IS-IS, B - BGP, E - EIGRP, N - NHRP,
+       T - Table, v - VNC, V - VNC-Direct, A - Babel, F - PBR,
+       f - OpenFabric, t - Table-Direct,
+       > - selected route, * - FIB route, q - queued, r - rejected, b - backup
+       t - trapped, o - offload failure
+
+IPv4 unicast VRF default:
+O>* 10.1.255.1/32 [110/20] via 10.2.0.9, eth1, weight 1, 00:00:17
+  *                        via 10.2.0.17, eth2, weight 1, 00:00:17
+O>* 10.1.255.2/32 [110/20] via 10.2.0.9, eth1, weight 1, 00:00:17
+  *                        via 10.2.0.17, eth2, weight 1, 00:00:17
+O>* 10.1.255.3/32 [110/20] via 10.2.0.9, eth1, weight 1, 00:00:17
+  *                        via 10.2.0.17, eth2, weight 1, 00:00:17
+O>* 10.1.255.4/32 [110/20] via 10.2.0.9, eth1, weight 1, 00:00:17
+  *                        via 10.2.0.17, eth2, weight 1, 00:00:17
+O>* 10.1.255.5/32 [110/20] via 10.2.0.9, eth1, weight 1, 00:00:17
+  *                        via 10.2.0.17, eth2, weight 1, 00:00:17
+O>* 10.1.255.6/32 [110/20] via 10.2.0.9, eth1, weight 1, 00:00:17
+  *                        via 10.2.0.17, eth2, weight 1, 00:00:17
+O>* 10.2.0.0/30 [110/20] via 10.2.0.9, eth1, weight 1, 00:00:23
+O>* 10.2.0.4/30 [110/20] via 10.2.0.17, eth2, weight 1, 00:00:28
+O   10.2.0.8/30 [110/10] is directly connected, eth1, weight 1, 00:01:18
+O>* 10.2.0.12/30 [110/20] via 10.2.0.9, eth1, weight 1, 00:00:23
+O   10.2.0.16/30 [110/10] is directly connected, eth2, weight 1, 00:01:18
+O>* 10.2.0.20/30 [110/20] via 10.2.0.17, eth2, weight 1, 00:00:28
+O>* 10.2.0.24/30 [110/20] via 10.2.0.9, eth1, weight 1, 00:00:23
+O>* 10.2.0.28/30 [110/20] via 10.2.0.17, eth2, weight 1, 00:00:28
+O>* 10.2.255.1/32 [110/20] via 10.2.0.9, eth1, weight 1, 00:00:23
+  *                        via 10.2.0.17, eth2, weight 1, 00:00:23
+O>* 10.2.255.2/32 [110/10] via 10.2.0.9, eth1, weight 1, 00:00:23
+O>* 10.2.255.3/32 [110/10] via 10.2.0.17, eth2, weight 1, 00:00:28
+O   10.2.255.4/32 [110/0] is directly connected, lo, weight 1, 00:01:18
+O>* 10.2.255.5/32 [110/20] via 10.2.0.9, eth1, weight 1, 00:00:23
+  *                        via 10.2.0.17, eth2, weight 1, 00:00:23
+O>* 10.2.255.6/32 [110/20] via 10.2.0.9, eth1, weight 1, 00:00:18
+  *                        via 10.2.0.17, eth2, weight 1, 00:00:18
+===== INTERNAL CONNECTIVITY =====
+PING 10.2.255.5 (10.2.255.5) from 10.2.255.4: 56 data bytes
+64 bytes from 10.2.255.5: seq=0 ttl=63 time=1.812 ms
+64 bytes from 10.2.255.5: seq=1 ttl=63 time=0.296 ms
+64 bytes from 10.2.255.5: seq=2 ttl=63 time=0.206 ms
+64 bytes from 10.2.255.5: seq=3 ttl=63 time=0.208 ms
+64 bytes from 10.2.255.5: seq=4 ttl=63 time=0.266 ms
+
+--- 10.2.255.5 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.206/0.557/1.812 ms
+===== CROSS-SITE CONNECTIVITY =====
+PING 10.1.255.5 (10.1.255.5) from 10.2.255.4: 56 data bytes
+64 bytes from 10.1.255.5: seq=0 ttl=60 time=0.284 ms
+64 bytes from 10.1.255.5: seq=1 ttl=60 time=0.656 ms
+64 bytes from 10.1.255.5: seq=2 ttl=60 time=0.756 ms
+64 bytes from 10.1.255.5: seq=3 ttl=60 time=0.305 ms
+64 bytes from 10.1.255.5: seq=4 ttl=60 time=0.326 ms
+
+--- 10.1.255.5 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.284/0.465/0.756 ms
+===== REMOTE BORDER2 CONNECTIVITY =====
+PING 10.1.255.6 (10.1.255.6) from 10.2.255.4: 56 data bytes
+64 bytes from 10.1.255.6: seq=0 ttl=62 time=0.329 ms
+64 bytes from 10.1.255.6: seq=1 ttl=62 time=0.484 ms
+64 bytes from 10.1.255.6: seq=2 ttl=62 time=0.195 ms
+64 bytes from 10.1.255.6: seq=3 ttl=62 time=0.401 ms
+64 bytes from 10.1.255.6: seq=4 ttl=62 time=0.457 ms
+
+--- 10.1.255.6 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.195/0.373/0.484 ms
+===== SECOND TRANSIT LINK =====
+PING 10.255.0.6 (10.255.0.6) from 10.255.0.5: 56 data bytes
+64 bytes from 10.255.0.6: seq=0 ttl=64 time=0.124 ms
+64 bytes from 10.255.0.6: seq=1 ttl=64 time=0.180 ms
+64 bytes from 10.255.0.6: seq=2 ttl=64 time=0.214 ms
+64 bytes from 10.255.0.6: seq=3 ttl=64 time=0.202 ms
+64 bytes from 10.255.0.6: seq=4 ttl=64 time=0.193 ms
+
+--- 10.255.0.6 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.124/0.182/0.214 ms
+===== RESOURCE UTILIZATION =====
+CONTAINER ID   NAME                                    CPU %     MEM USAGE / LIMIT     MEM %     NET I/O         BLOCK I/O         PIDS
+e4ec53b3383d   clab-multi-site-redundant-dc2-leaf2     0.25%     25.04MiB / 5.769GiB   0.42%     7.76kB / 876B   0B / 41kB         19
+1f92ed23a765   clab-multi-site-redundant-dc1-border2   0.25%     26.16MiB / 5.769GiB   0.44%     8.49kB / 876B   0B / 41kB         19
+e1a3a28704d7   clab-multi-site-redundant-dc1-spine1    0.24%     25.1MiB / 5.769GiB    0.42%     8.49kB / 876B   0B / 41kB         19
+5aeccc6a686d   clab-multi-site-redundant-dc2-border    0.16%     26.14MiB / 5.769GiB   0.44%     9.06kB / 876B   0B / 45.1kB       19
+19a461f374f5   clab-multi-site-redundant-dc2-spine1    0.01%     25.08MiB / 5.769GiB   0.42%     9.54kB / 946B   0B / 45.1kB       19
+611a014444c3   clab-multi-site-redundant-dc1-border    0.02%     25.57MiB / 5.769GiB   0.43%     9.85kB / 876B   0B / 45.1kB       19
+efcc3f122074   clab-multi-site-redundant-dc1-leaf2     0.01%     25.04MiB / 5.769GiB   0.42%     9.85kB / 876B   0B / 45.1kB       19
+4e3690559250   clab-multi-site-redundant-dc1-leaf1     0.05%     25.07MiB / 5.769GiB   0.42%     10kB / 876B     0B / 45.1kB       19
+71830ea1df1e   clab-multi-site-redundant-dc1-spine2    0.10%     25.1MiB / 5.769GiB    0.42%     11.3kB / 876B   0B / 49.2kB       19
+7eb8734e63e5   clab-multi-site-redundant-dc2-leaf1     0.03%     25.05MiB / 5.769GiB   0.42%     11.3kB / 876B   0B / 49.2kB       19
+db482b642135   clab-multi-site-redundant-dc2-border2   0.04%     25.55MiB / 5.769GiB   0.43%     10.9kB / 876B   0B / 57.3kB       19
+92665a6286a3   clab-multi-site-redundant-dc2-spine2    0.07%     25.11MiB / 5.769GiB   0.43%     10.8kB / 876B   32.8kB / 45.1kB   19

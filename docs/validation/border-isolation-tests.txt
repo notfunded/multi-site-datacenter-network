@@ -1,0 +1,850 @@
+
+===== ISOLATION TEST: dc1-border =====
+Fri Nov 27 21:17:37 UTC 2026
+BASELINE CONNECTIVITY
+PING 10.2.255.5 (10.2.255.5) from 10.1.255.4: 56 data bytes
+64 bytes from 10.2.255.5: seq=0 ttl=60 time=0.435 ms
+64 bytes from 10.2.255.5: seq=1 ttl=60 time=0.319 ms
+64 bytes from 10.2.255.5: seq=2 ttl=60 time=0.562 ms
+64 bytes from 10.2.255.5: seq=3 ttl=60 time=0.317 ms
+64 bytes from 10.2.255.5: seq=4 ttl=60 time=0.310 ms
+
+--- 10.2.255.5 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.310/0.388/0.562 ms
+STARTING CONTINUOUS PROBES
+PING 10.2.255.5 (10.2.255.5) from 10.1.255.4: 56 data bytes
+64 bytes from 10.2.255.5: seq=0 ttl=60 time=0.217 ms
+64 bytes from 10.2.255.5: seq=1 ttl=60 time=0.171 ms
+64 bytes from 10.2.255.5: seq=2 ttl=60 time=0.368 ms
+64 bytes from 10.2.255.5: seq=3 ttl=60 time=0.304 ms
+64 bytes from 10.2.255.5: seq=4 ttl=60 time=0.306 ms
+64 bytes from 10.2.255.5: seq=5 ttl=60 time=0.367 ms
+64 bytes from 10.2.255.5: seq=6 ttl=60 time=0.255 ms
+64 bytes from 10.2.255.5: seq=7 ttl=60 time=0.304 ms
+64 bytes from 10.2.255.5: seq=8 ttl=60 time=0.300 ms
+64 bytes from 10.2.255.5: seq=9 ttl=60 time=0.331 ms
+64 bytes from 10.2.255.5: seq=10 ttl=60 time=0.340 ms
+64 bytes from 10.2.255.5: seq=11 ttl=60 time=0.208 ms
+64 bytes from 10.2.255.5: seq=12 ttl=60 time=0.235 ms
+ISOLATING dc1-border
+64 bytes from 10.2.255.5: seq=13 ttl=60 time=0.304 ms
+64 bytes from 10.2.255.5: seq=14 ttl=60 time=0.086 ms
+64 bytes from 10.2.255.5: seq=15 ttl=60 time=0.207 ms
+64 bytes from 10.2.255.5: seq=16 ttl=60 time=0.281 ms
+64 bytes from 10.2.255.5: seq=17 ttl=60 time=0.264 ms
+64 bytes from 10.2.255.5: seq=18 ttl=60 time=0.185 ms
+64 bytes from 10.2.255.5: seq=19 ttl=60 time=0.289 ms
+64 bytes from 10.2.255.5: seq=20 ttl=60 time=0.218 ms
+64 bytes from 10.2.255.5: seq=21 ttl=60 time=0.318 ms
+64 bytes from 10.2.255.5: seq=22 ttl=60 time=0.394 ms
+64 bytes from 10.2.255.5: seq=23 ttl=60 time=0.302 ms
+64 bytes from 10.2.255.5: seq=24 ttl=60 time=0.398 ms
+64 bytes from 10.2.255.5: seq=25 ttl=60 time=0.308 ms
+64 bytes from 10.2.255.5: seq=26 ttl=60 time=0.289 ms
+64 bytes from 10.2.255.5: seq=27 ttl=60 time=0.271 ms
+64 bytes from 10.2.255.5: seq=28 ttl=60 time=0.428 ms
+64 bytes from 10.2.255.5: seq=29 ttl=60 time=0.388 ms
+64 bytes from 10.2.255.5: seq=30 ttl=60 time=0.235 ms
+64 bytes from 10.2.255.5: seq=31 ttl=60 time=0.178 ms
+64 bytes from 10.2.255.5: seq=32 ttl=60 time=0.420 ms
+64 bytes from 10.2.255.5: seq=33 ttl=60 time=0.230 ms
+64 bytes from 10.2.255.5: seq=34 ttl=60 time=0.441 ms
+64 bytes from 10.2.255.5: seq=35 ttl=60 time=0.359 ms
+64 bytes from 10.2.255.5: seq=36 ttl=60 time=0.275 ms
+64 bytes from 10.2.255.5: seq=37 ttl=60 time=0.455 ms
+64 bytes from 10.2.255.5: seq=38 ttl=60 time=0.176 ms
+64 bytes from 10.2.255.5: seq=39 ttl=60 time=0.510 ms
+64 bytes from 10.2.255.5: seq=40 ttl=60 time=0.314 ms
+64 bytes from 10.2.255.5: seq=41 ttl=60 time=0.291 ms
+64 bytes from 10.2.255.5: seq=42 ttl=60 time=0.267 ms
+64 bytes from 10.2.255.5: seq=43 ttl=60 time=0.322 ms
+64 bytes from 10.2.255.5: seq=44 ttl=60 time=0.240 ms
+64 bytes from 10.2.255.5: seq=45 ttl=60 time=0.287 ms
+64 bytes from 10.2.255.5: seq=46 ttl=60 time=0.675 ms
+64 bytes from 10.2.255.5: seq=47 ttl=60 time=0.273 ms
+64 bytes from 10.2.255.5: seq=48 ttl=60 time=0.258 ms
+64 bytes from 10.2.255.5: seq=49 ttl=60 time=0.289 ms
+64 bytes from 10.2.255.5: seq=50 ttl=60 time=0.241 ms
+64 bytes from 10.2.255.5: seq=51 ttl=60 time=0.298 ms
+64 bytes from 10.2.255.5: seq=52 ttl=60 time=0.285 ms
+64 bytes from 10.2.255.5: seq=53 ttl=60 time=0.306 ms
+64 bytes from 10.2.255.5: seq=54 ttl=60 time=0.283 ms
+64 bytes from 10.2.255.5: seq=55 ttl=60 time=0.330 ms
+64 bytes from 10.2.255.5: seq=56 ttl=60 time=0.379 ms
+64 bytes from 10.2.255.5: seq=57 ttl=60 time=0.273 ms
+64 bytes from 10.2.255.5: seq=58 ttl=60 time=0.315 ms
+64 bytes from 10.2.255.5: seq=59 ttl=60 time=0.392 ms
+64 bytes from 10.2.255.5: seq=60 ttl=60 time=0.247 ms
+64 bytes from 10.2.255.5: seq=61 ttl=60 time=0.238 ms
+64 bytes from 10.2.255.5: seq=62 ttl=60 time=0.299 ms
+64 bytes from 10.2.255.5: seq=63 ttl=60 time=0.298 ms
+64 bytes from 10.2.255.5: seq=64 ttl=60 time=0.561 ms
+64 bytes from 10.2.255.5: seq=65 ttl=60 time=0.268 ms
+64 bytes from 10.2.255.5: seq=66 ttl=60 time=0.370 ms
+64 bytes from 10.2.255.5: seq=67 ttl=60 time=0.297 ms
+64 bytes from 10.2.255.5: seq=68 ttl=60 time=0.377 ms
+64 bytes from 10.2.255.5: seq=69 ttl=60 time=0.297 ms
+64 bytes from 10.2.255.5: seq=70 ttl=60 time=0.294 ms
+64 bytes from 10.2.255.5: seq=71 ttl=60 time=0.289 ms
+64 bytes from 10.2.255.5: seq=72 ttl=60 time=0.342 ms
+64 bytes from 10.2.255.5: seq=73 ttl=60 time=0.301 ms
+64 bytes from 10.2.255.5: seq=74 ttl=60 time=0.324 ms
+64 bytes from 10.2.255.5: seq=75 ttl=60 time=0.296 ms
+64 bytes from 10.2.255.5: seq=76 ttl=60 time=0.300 ms
+64 bytes from 10.2.255.5: seq=77 ttl=60 time=0.279 ms
+64 bytes from 10.2.255.5: seq=78 ttl=60 time=0.629 ms
+64 bytes from 10.2.255.5: seq=79 ttl=60 time=0.338 ms
+64 bytes from 10.2.255.5: seq=80 ttl=60 time=0.289 ms
+64 bytes from 10.2.255.5: seq=81 ttl=60 time=0.256 ms
+64 bytes from 10.2.255.5: seq=82 ttl=60 time=0.282 ms
+64 bytes from 10.2.255.5: seq=83 ttl=60 time=0.296 ms
+64 bytes from 10.2.255.5: seq=84 ttl=60 time=0.225 ms
+64 bytes from 10.2.255.5: seq=85 ttl=60 time=0.220 ms
+64 bytes from 10.2.255.5: seq=86 ttl=60 time=0.260 ms
+64 bytes from 10.2.255.5: seq=87 ttl=60 time=0.227 ms
+64 bytes from 10.2.255.5: seq=88 ttl=60 time=0.389 ms
+64 bytes from 10.2.255.5: seq=89 ttl=60 time=0.209 ms
+64 bytes from 10.2.255.5: seq=90 ttl=60 time=0.303 ms
+64 bytes from 10.2.255.5: seq=91 ttl=60 time=0.355 ms
+64 bytes from 10.2.255.5: seq=92 ttl=60 time=0.306 ms
+64 bytes from 10.2.255.5: seq=93 ttl=60 time=0.231 ms
+64 bytes from 10.2.255.5: seq=94 ttl=60 time=0.253 ms
+64 bytes from 10.2.255.5: seq=95 ttl=60 time=0.330 ms
+64 bytes from 10.2.255.5: seq=96 ttl=60 time=0.227 ms
+64 bytes from 10.2.255.5: seq=97 ttl=60 time=0.290 ms
+64 bytes from 10.2.255.5: seq=98 ttl=60 time=0.225 ms
+64 bytes from 10.2.255.5: seq=99 ttl=60 time=0.233 ms
+64 bytes from 10.2.255.5: seq=100 ttl=60 time=0.215 ms
+64 bytes from 10.2.255.5: seq=101 ttl=60 time=0.278 ms
+64 bytes from 10.2.255.5: seq=102 ttl=60 time=0.463 ms
+64 bytes from 10.2.255.5: seq=103 ttl=60 time=0.296 ms
+64 bytes from 10.2.255.5: seq=104 ttl=60 time=0.285 ms
+64 bytes from 10.2.255.5: seq=105 ttl=60 time=0.280 ms
+64 bytes from 10.2.255.5: seq=106 ttl=60 time=0.260 ms
+64 bytes from 10.2.255.5: seq=107 ttl=60 time=0.247 ms
+64 bytes from 10.2.255.5: seq=108 ttl=60 time=0.401 ms
+64 bytes from 10.2.255.5: seq=109 ttl=60 time=0.283 ms
+64 bytes from 10.2.255.5: seq=110 ttl=60 time=0.237 ms
+64 bytes from 10.2.255.5: seq=111 ttl=60 time=0.179 ms
+64 bytes from 10.2.255.5: seq=112 ttl=60 time=0.345 ms
+64 bytes from 10.2.255.5: seq=113 ttl=60 time=0.286 ms
+64 bytes from 10.2.255.5: seq=114 ttl=60 time=0.294 ms
+64 bytes from 10.2.255.5: seq=115 ttl=60 time=0.320 ms
+64 bytes from 10.2.255.5: seq=116 ttl=60 time=0.289 ms
+64 bytes from 10.2.255.5: seq=117 ttl=60 time=0.230 ms
+64 bytes from 10.2.255.5: seq=118 ttl=60 time=0.412 ms
+64 bytes from 10.2.255.5: seq=119 ttl=60 time=0.495 ms
+64 bytes from 10.2.255.5: seq=120 ttl=60 time=0.287 ms
+64 bytes from 10.2.255.5: seq=121 ttl=60 time=0.226 ms
+64 bytes from 10.2.255.5: seq=122 ttl=60 time=0.165 ms
+64 bytes from 10.2.255.5: seq=123 ttl=60 time=0.223 ms
+64 bytes from 10.2.255.5: seq=124 ttl=60 time=0.285 ms
+64 bytes from 10.2.255.5: seq=125 ttl=60 time=0.270 ms
+64 bytes from 10.2.255.5: seq=126 ttl=60 time=0.369 ms
+64 bytes from 10.2.255.5: seq=127 ttl=60 time=0.147 ms
+64 bytes from 10.2.255.5: seq=128 ttl=60 time=0.312 ms
+64 bytes from 10.2.255.5: seq=129 ttl=60 time=0.259 ms
+64 bytes from 10.2.255.5: seq=130 ttl=60 time=0.290 ms
+64 bytes from 10.2.255.5: seq=131 ttl=60 time=0.237 ms
+64 bytes from 10.2.255.5: seq=132 ttl=60 time=0.322 ms
+64 bytes from 10.2.255.5: seq=133 ttl=60 time=0.234 ms
+64 bytes from 10.2.255.5: seq=134 ttl=60 time=0.284 ms
+64 bytes from 10.2.255.5: seq=135 ttl=60 time=0.271 ms
+64 bytes from 10.2.255.5: seq=136 ttl=60 time=0.400 ms
+64 bytes from 10.2.255.5: seq=137 ttl=60 time=0.429 ms
+64 bytes from 10.2.255.5: seq=138 ttl=60 time=0.203 ms
+64 bytes from 10.2.255.5: seq=139 ttl=60 time=0.222 ms
+64 bytes from 10.2.255.5: seq=140 ttl=60 time=0.302 ms
+64 bytes from 10.2.255.5: seq=141 ttl=60 time=0.262 ms
+64 bytes from 10.2.255.5: seq=142 ttl=60 time=0.359 ms
+64 bytes from 10.2.255.5: seq=143 ttl=60 time=0.326 ms
+64 bytes from 10.2.255.5: seq=144 ttl=60 time=0.252 ms
+64 bytes from 10.2.255.5: seq=145 ttl=60 time=0.242 ms
+64 bytes from 10.2.255.5: seq=146 ttl=60 time=0.504 ms
+64 bytes from 10.2.255.5: seq=147 ttl=60 time=0.224 ms
+64 bytes from 10.2.255.5: seq=148 ttl=60 time=0.396 ms
+64 bytes from 10.2.255.5: seq=149 ttl=60 time=0.233 ms
+
+--- 10.2.255.5 ping statistics ---
+150 packets transmitted, 150 packets received, 0% packet loss
+round-trip min/avg/max = 0.086/0.299/0.675 ms
+ROUTING DURING ISOLATION
+Routing entry for 10.2.255.5/32
+  Known via "ospf", distance 110, metric 20, best
+  Last update 00:00:32 ago
+  * 10.1.0.9, via eth1, weight 1
+  * 10.1.0.17, via eth2, weight 1
+
+RESTORING dc1-border
+OSPF RECOVERY
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.1.255.2        1 Full/DR         25.208s           34.876s 10.1.0.2        eth1:10.1.0.1                        0     0     0
+10.1.255.3        1 Full/DR         20.192s           34.876s 10.1.0.6        eth2:10.1.0.5                        0     0     0
+
+BGP RECOVERY
+BGP router identifier 10.1.255.1, local AS number 65001 VRF default vrf-id 0
+BGP table version 34
+RIB entries 23, using 2944 bytes of memory
+Peers 1, using 17 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.255.0.2      4      65002        24        30       34    0    0 00:01:05            6        6 N/A
+
+Total number of neighbors 1
+CONNECTIVITY AFTER RECOVERY
+PING 10.2.255.5 (10.2.255.5) from 10.1.255.4: 56 data bytes
+64 bytes from 10.2.255.5: seq=0 ttl=60 time=0.339 ms
+64 bytes from 10.2.255.5: seq=1 ttl=60 time=0.340 ms
+64 bytes from 10.2.255.5: seq=2 ttl=60 time=0.272 ms
+64 bytes from 10.2.255.5: seq=3 ttl=60 time=0.304 ms
+64 bytes from 10.2.255.5: seq=4 ttl=60 time=0.471 ms
+64 bytes from 10.2.255.5: seq=5 ttl=60 time=0.216 ms
+64 bytes from 10.2.255.5: seq=6 ttl=60 time=0.146 ms
+64 bytes from 10.2.255.5: seq=7 ttl=60 time=0.439 ms
+64 bytes from 10.2.255.5: seq=8 ttl=60 time=0.615 ms
+64 bytes from 10.2.255.5: seq=9 ttl=60 time=0.288 ms
+
+--- 10.2.255.5 ping statistics ---
+10 packets transmitted, 10 packets received, 0% packet loss
+round-trip min/avg/max = 0.146/0.343/0.615 ms
+Verify two FULL OSPF neighbors and six received BGP prefixes above.
+Press Enter to continue, or Ctrl+C to stop.
+
+===== ISOLATION TEST: dc1-border2 =====
+Fri Nov 27 21:20:28 UTC 2026
+BASELINE CONNECTIVITY
+PING 10.2.255.5 (10.2.255.5) from 10.1.255.4: 56 data bytes
+64 bytes from 10.2.255.5: seq=0 ttl=60 time=0.232 ms
+64 bytes from 10.2.255.5: seq=1 ttl=60 time=0.332 ms
+64 bytes from 10.2.255.5: seq=2 ttl=60 time=0.288 ms
+64 bytes from 10.2.255.5: seq=3 ttl=60 time=0.260 ms
+64 bytes from 10.2.255.5: seq=4 ttl=60 time=0.307 ms
+
+--- 10.2.255.5 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.232/0.283/0.332 ms
+STARTING CONTINUOUS PROBES
+PING 10.2.255.5 (10.2.255.5) from 10.1.255.4: 56 data bytes
+64 bytes from 10.2.255.5: seq=0 ttl=60 time=0.151 ms
+64 bytes from 10.2.255.5: seq=1 ttl=60 time=0.234 ms
+64 bytes from 10.2.255.5: seq=2 ttl=60 time=0.299 ms
+64 bytes from 10.2.255.5: seq=3 ttl=60 time=0.377 ms
+64 bytes from 10.2.255.5: seq=4 ttl=60 time=0.290 ms
+64 bytes from 10.2.255.5: seq=5 ttl=60 time=0.332 ms
+64 bytes from 10.2.255.5: seq=6 ttl=60 time=0.279 ms
+64 bytes from 10.2.255.5: seq=7 ttl=60 time=0.221 ms
+64 bytes from 10.2.255.5: seq=8 ttl=60 time=0.404 ms
+64 bytes from 10.2.255.5: seq=9 ttl=60 time=0.270 ms
+64 bytes from 10.2.255.5: seq=10 ttl=60 time=0.227 ms
+64 bytes from 10.2.255.5: seq=11 ttl=60 time=0.518 ms
+64 bytes from 10.2.255.5: seq=12 ttl=60 time=0.306 ms
+ISOLATING dc1-border2
+64 bytes from 10.2.255.5: seq=15 ttl=60 time=0.066 ms
+64 bytes from 10.2.255.5: seq=16 ttl=60 time=0.475 ms
+64 bytes from 10.2.255.5: seq=17 ttl=60 time=0.327 ms
+64 bytes from 10.2.255.5: seq=18 ttl=60 time=0.170 ms
+64 bytes from 10.2.255.5: seq=19 ttl=60 time=0.275 ms
+64 bytes from 10.2.255.5: seq=20 ttl=60 time=0.304 ms
+64 bytes from 10.2.255.5: seq=21 ttl=60 time=0.312 ms
+64 bytes from 10.2.255.5: seq=22 ttl=60 time=0.337 ms
+64 bytes from 10.2.255.5: seq=23 ttl=60 time=0.308 ms
+64 bytes from 10.2.255.5: seq=24 ttl=60 time=0.361 ms
+64 bytes from 10.2.255.5: seq=25 ttl=60 time=0.302 ms
+64 bytes from 10.2.255.5: seq=26 ttl=60 time=0.312 ms
+64 bytes from 10.2.255.5: seq=27 ttl=60 time=0.313 ms
+64 bytes from 10.2.255.5: seq=28 ttl=60 time=0.284 ms
+64 bytes from 10.2.255.5: seq=29 ttl=60 time=0.298 ms
+64 bytes from 10.2.255.5: seq=30 ttl=60 time=0.337 ms
+64 bytes from 10.2.255.5: seq=31 ttl=60 time=0.222 ms
+64 bytes from 10.2.255.5: seq=32 ttl=60 time=0.323 ms
+64 bytes from 10.2.255.5: seq=33 ttl=60 time=0.446 ms
+64 bytes from 10.2.255.5: seq=34 ttl=60 time=0.167 ms
+64 bytes from 10.2.255.5: seq=35 ttl=60 time=0.185 ms
+64 bytes from 10.2.255.5: seq=36 ttl=60 time=0.377 ms
+64 bytes from 10.2.255.5: seq=37 ttl=60 time=0.264 ms
+64 bytes from 10.2.255.5: seq=38 ttl=60 time=0.295 ms
+64 bytes from 10.2.255.5: seq=39 ttl=60 time=0.215 ms
+64 bytes from 10.2.255.5: seq=40 ttl=60 time=0.453 ms
+64 bytes from 10.2.255.5: seq=41 ttl=60 time=0.292 ms
+64 bytes from 10.2.255.5: seq=42 ttl=60 time=0.462 ms
+64 bytes from 10.2.255.5: seq=43 ttl=60 time=1.096 ms
+64 bytes from 10.2.255.5: seq=44 ttl=60 time=0.246 ms
+64 bytes from 10.2.255.5: seq=45 ttl=60 time=0.331 ms
+64 bytes from 10.2.255.5: seq=46 ttl=60 time=0.706 ms
+64 bytes from 10.2.255.5: seq=47 ttl=60 time=0.388 ms
+64 bytes from 10.2.255.5: seq=48 ttl=60 time=0.297 ms
+64 bytes from 10.2.255.5: seq=49 ttl=60 time=0.321 ms
+64 bytes from 10.2.255.5: seq=50 ttl=60 time=0.435 ms
+64 bytes from 10.2.255.5: seq=51 ttl=60 time=0.254 ms
+64 bytes from 10.2.255.5: seq=52 ttl=60 time=0.359 ms
+64 bytes from 10.2.255.5: seq=53 ttl=60 time=0.231 ms
+64 bytes from 10.2.255.5: seq=54 ttl=60 time=0.351 ms
+64 bytes from 10.2.255.5: seq=55 ttl=60 time=0.307 ms
+64 bytes from 10.2.255.5: seq=56 ttl=60 time=0.273 ms
+64 bytes from 10.2.255.5: seq=57 ttl=60 time=0.307 ms
+64 bytes from 10.2.255.5: seq=58 ttl=60 time=0.299 ms
+64 bytes from 10.2.255.5: seq=59 ttl=60 time=0.246 ms
+64 bytes from 10.2.255.5: seq=60 ttl=60 time=0.324 ms
+64 bytes from 10.2.255.5: seq=61 ttl=60 time=0.289 ms
+64 bytes from 10.2.255.5: seq=62 ttl=60 time=0.309 ms
+64 bytes from 10.2.255.5: seq=63 ttl=60 time=0.304 ms
+64 bytes from 10.2.255.5: seq=64 ttl=60 time=0.529 ms
+64 bytes from 10.2.255.5: seq=65 ttl=60 time=0.300 ms
+64 bytes from 10.2.255.5: seq=66 ttl=60 time=0.354 ms
+64 bytes from 10.2.255.5: seq=67 ttl=60 time=0.301 ms
+64 bytes from 10.2.255.5: seq=68 ttl=60 time=0.320 ms
+64 bytes from 10.2.255.5: seq=69 ttl=60 time=0.324 ms
+64 bytes from 10.2.255.5: seq=70 ttl=60 time=0.294 ms
+64 bytes from 10.2.255.5: seq=71 ttl=60 time=0.822 ms
+64 bytes from 10.2.255.5: seq=72 ttl=60 time=0.215 ms
+64 bytes from 10.2.255.5: seq=73 ttl=60 time=0.391 ms
+64 bytes from 10.2.255.5: seq=74 ttl=60 time=0.269 ms
+64 bytes from 10.2.255.5: seq=75 ttl=60 time=0.372 ms
+64 bytes from 10.2.255.5: seq=76 ttl=60 time=0.313 ms
+64 bytes from 10.2.255.5: seq=77 ttl=60 time=0.382 ms
+64 bytes from 10.2.255.5: seq=78 ttl=60 time=0.240 ms
+64 bytes from 10.2.255.5: seq=79 ttl=60 time=0.292 ms
+64 bytes from 10.2.255.5: seq=80 ttl=60 time=0.415 ms
+64 bytes from 10.2.255.5: seq=81 ttl=60 time=0.451 ms
+64 bytes from 10.2.255.5: seq=82 ttl=60 time=0.468 ms
+64 bytes from 10.2.255.5: seq=83 ttl=60 time=0.248 ms
+64 bytes from 10.2.255.5: seq=84 ttl=60 time=0.340 ms
+64 bytes from 10.2.255.5: seq=85 ttl=60 time=0.447 ms
+64 bytes from 10.2.255.5: seq=86 ttl=60 time=0.217 ms
+64 bytes from 10.2.255.5: seq=87 ttl=60 time=0.260 ms
+64 bytes from 10.2.255.5: seq=88 ttl=60 time=0.313 ms
+64 bytes from 10.2.255.5: seq=89 ttl=60 time=0.638 ms
+64 bytes from 10.2.255.5: seq=90 ttl=60 time=0.313 ms
+64 bytes from 10.2.255.5: seq=91 ttl=60 time=0.371 ms
+64 bytes from 10.2.255.5: seq=92 ttl=60 time=0.396 ms
+64 bytes from 10.2.255.5: seq=93 ttl=60 time=0.309 ms
+64 bytes from 10.2.255.5: seq=94 ttl=60 time=0.318 ms
+64 bytes from 10.2.255.5: seq=95 ttl=60 time=0.314 ms
+64 bytes from 10.2.255.5: seq=96 ttl=60 time=0.324 ms
+64 bytes from 10.2.255.5: seq=97 ttl=60 time=0.391 ms
+64 bytes from 10.2.255.5: seq=98 ttl=60 time=0.314 ms
+64 bytes from 10.2.255.5: seq=99 ttl=60 time=0.407 ms
+64 bytes from 10.2.255.5: seq=100 ttl=60 time=0.316 ms
+64 bytes from 10.2.255.5: seq=101 ttl=60 time=0.308 ms
+64 bytes from 10.2.255.5: seq=102 ttl=60 time=0.284 ms
+64 bytes from 10.2.255.5: seq=103 ttl=60 time=0.456 ms
+64 bytes from 10.2.255.5: seq=104 ttl=60 time=0.373 ms
+64 bytes from 10.2.255.5: seq=105 ttl=60 time=0.380 ms
+64 bytes from 10.2.255.5: seq=106 ttl=60 time=0.435 ms
+64 bytes from 10.2.255.5: seq=107 ttl=60 time=0.262 ms
+64 bytes from 10.2.255.5: seq=108 ttl=60 time=0.229 ms
+64 bytes from 10.2.255.5: seq=109 ttl=60 time=0.525 ms
+64 bytes from 10.2.255.5: seq=110 ttl=60 time=0.372 ms
+64 bytes from 10.2.255.5: seq=111 ttl=60 time=0.209 ms
+64 bytes from 10.2.255.5: seq=112 ttl=60 time=0.187 ms
+64 bytes from 10.2.255.5: seq=113 ttl=60 time=0.329 ms
+64 bytes from 10.2.255.5: seq=114 ttl=60 time=0.297 ms
+64 bytes from 10.2.255.5: seq=115 ttl=60 time=0.384 ms
+64 bytes from 10.2.255.5: seq=116 ttl=60 time=0.570 ms
+64 bytes from 10.2.255.5: seq=117 ttl=60 time=0.490 ms
+64 bytes from 10.2.255.5: seq=118 ttl=60 time=0.312 ms
+64 bytes from 10.2.255.5: seq=119 ttl=60 time=0.212 ms
+64 bytes from 10.2.255.5: seq=120 ttl=60 time=0.285 ms
+64 bytes from 10.2.255.5: seq=121 ttl=60 time=0.311 ms
+64 bytes from 10.2.255.5: seq=122 ttl=60 time=0.514 ms
+64 bytes from 10.2.255.5: seq=123 ttl=60 time=0.460 ms
+64 bytes from 10.2.255.5: seq=124 ttl=60 time=0.312 ms
+64 bytes from 10.2.255.5: seq=125 ttl=60 time=0.413 ms
+64 bytes from 10.2.255.5: seq=126 ttl=60 time=0.302 ms
+64 bytes from 10.2.255.5: seq=127 ttl=60 time=0.473 ms
+64 bytes from 10.2.255.5: seq=128 ttl=60 time=0.502 ms
+64 bytes from 10.2.255.5: seq=129 ttl=60 time=0.297 ms
+64 bytes from 10.2.255.5: seq=130 ttl=60 time=0.305 ms
+64 bytes from 10.2.255.5: seq=131 ttl=60 time=0.368 ms
+64 bytes from 10.2.255.5: seq=132 ttl=60 time=0.279 ms
+64 bytes from 10.2.255.5: seq=133 ttl=60 time=0.367 ms
+64 bytes from 10.2.255.5: seq=134 ttl=60 time=0.469 ms
+64 bytes from 10.2.255.5: seq=135 ttl=60 time=0.371 ms
+64 bytes from 10.2.255.5: seq=136 ttl=60 time=0.261 ms
+64 bytes from 10.2.255.5: seq=137 ttl=60 time=0.321 ms
+64 bytes from 10.2.255.5: seq=138 ttl=60 time=0.328 ms
+64 bytes from 10.2.255.5: seq=139 ttl=60 time=0.342 ms
+64 bytes from 10.2.255.5: seq=140 ttl=60 time=0.305 ms
+64 bytes from 10.2.255.5: seq=141 ttl=60 time=0.363 ms
+64 bytes from 10.2.255.5: seq=142 ttl=60 time=0.314 ms
+64 bytes from 10.2.255.5: seq=143 ttl=60 time=0.299 ms
+64 bytes from 10.2.255.5: seq=144 ttl=60 time=0.180 ms
+64 bytes from 10.2.255.5: seq=145 ttl=60 time=0.360 ms
+64 bytes from 10.2.255.5: seq=146 ttl=60 time=0.298 ms
+64 bytes from 10.2.255.5: seq=147 ttl=60 time=0.237 ms
+64 bytes from 10.2.255.5: seq=148 ttl=60 time=0.399 ms
+64 bytes from 10.2.255.5: seq=149 ttl=60 time=0.572 ms
+
+--- 10.2.255.5 ping statistics ---
+150 packets transmitted, 148 packets received, 1% packet loss
+round-trip min/avg/max = 0.066/0.341/1.096 ms
+ROUTING DURING ISOLATION
+Routing entry for 10.2.255.5/32
+  Known via "ospf", distance 110, metric 20, best
+  Last update 00:00:32 ago
+  * 10.1.0.9, via eth1, weight 1
+  * 10.1.0.17, via eth2, weight 1
+
+RESTORING dc1-border2
+OSPF RECOVERY
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.1.255.2        1 Full/Backup     20.156s           34.913s 10.1.0.26       eth1:10.1.0.25                       0     0     0
+10.1.255.3        1 Full/Backup     15.147s           34.913s 10.1.0.30       eth2:10.1.0.29                       0     0     0
+
+BGP RECOVERY
+BGP router identifier 10.1.255.6, local AS number 65001 VRF default vrf-id 0
+BGP table version 36
+RIB entries 23, using 2944 bytes of memory
+Peers 1, using 17 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.255.0.6      4      65002        23        31       36    0    0 00:01:05            6        6 N/A
+
+Total number of neighbors 1
+CONNECTIVITY AFTER RECOVERY
+PING 10.2.255.5 (10.2.255.5) from 10.1.255.4: 56 data bytes
+64 bytes from 10.2.255.5: seq=0 ttl=60 time=0.227 ms
+64 bytes from 10.2.255.5: seq=1 ttl=60 time=0.695 ms
+64 bytes from 10.2.255.5: seq=2 ttl=60 time=0.466 ms
+64 bytes from 10.2.255.5: seq=3 ttl=60 time=0.356 ms
+64 bytes from 10.2.255.5: seq=4 ttl=60 time=0.458 ms
+64 bytes from 10.2.255.5: seq=5 ttl=60 time=0.279 ms
+64 bytes from 10.2.255.5: seq=6 ttl=60 time=0.301 ms
+64 bytes from 10.2.255.5: seq=7 ttl=60 time=0.289 ms
+64 bytes from 10.2.255.5: seq=8 ttl=60 time=0.288 ms
+64 bytes from 10.2.255.5: seq=9 ttl=60 time=0.371 ms
+
+--- 10.2.255.5 ping statistics ---
+10 packets transmitted, 10 packets received, 0% packet loss
+round-trip min/avg/max = 0.227/0.373/0.695 ms
+Verify two FULL OSPF neighbors and six received BGP prefixes above.
+Press Enter to continue, or Ctrl+C to stop.
+
+===== ISOLATION TEST: dc2-border =====
+Fri Nov 27 21:22:36 UTC 2026
+BASELINE CONNECTIVITY
+PING 10.2.255.5 (10.2.255.5) from 10.1.255.4: 56 data bytes
+64 bytes from 10.2.255.5: seq=0 ttl=60 time=0.301 ms
+64 bytes from 10.2.255.5: seq=1 ttl=60 time=0.398 ms
+64 bytes from 10.2.255.5: seq=2 ttl=60 time=0.256 ms
+64 bytes from 10.2.255.5: seq=3 ttl=60 time=0.284 ms
+64 bytes from 10.2.255.5: seq=4 ttl=60 time=0.302 ms
+
+--- 10.2.255.5 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.256/0.308/0.398 ms
+STARTING CONTINUOUS PROBES
+PING 10.2.255.5 (10.2.255.5) from 10.1.255.4: 56 data bytes
+64 bytes from 10.2.255.5: seq=0 ttl=60 time=0.220 ms
+64 bytes from 10.2.255.5: seq=1 ttl=60 time=0.314 ms
+64 bytes from 10.2.255.5: seq=2 ttl=60 time=0.205 ms
+64 bytes from 10.2.255.5: seq=3 ttl=60 time=0.287 ms
+64 bytes from 10.2.255.5: seq=4 ttl=60 time=0.296 ms
+64 bytes from 10.2.255.5: seq=5 ttl=60 time=0.277 ms
+64 bytes from 10.2.255.5: seq=6 ttl=60 time=0.325 ms
+64 bytes from 10.2.255.5: seq=7 ttl=60 time=0.302 ms
+64 bytes from 10.2.255.5: seq=8 ttl=60 time=0.421 ms
+64 bytes from 10.2.255.5: seq=9 ttl=60 time=0.213 ms
+64 bytes from 10.2.255.5: seq=10 ttl=60 time=0.323 ms
+64 bytes from 10.2.255.5: seq=11 ttl=60 time=0.317 ms
+64 bytes from 10.2.255.5: seq=12 ttl=60 time=0.284 ms
+ISOLATING dc2-border
+64 bytes from 10.2.255.5: seq=13 ttl=60 time=0.281 ms
+64 bytes from 10.2.255.5: seq=14 ttl=60 time=0.056 ms
+64 bytes from 10.2.255.5: seq=15 ttl=60 time=0.048 ms
+64 bytes from 10.2.255.5: seq=16 ttl=60 time=0.240 ms
+64 bytes from 10.2.255.5: seq=17 ttl=60 time=0.234 ms
+64 bytes from 10.2.255.5: seq=18 ttl=60 time=0.279 ms
+64 bytes from 10.2.255.5: seq=19 ttl=60 time=0.329 ms
+64 bytes from 10.2.255.5: seq=20 ttl=60 time=0.297 ms
+64 bytes from 10.2.255.5: seq=21 ttl=60 time=0.281 ms
+64 bytes from 10.2.255.5: seq=22 ttl=60 time=0.288 ms
+64 bytes from 10.2.255.5: seq=23 ttl=60 time=0.280 ms
+64 bytes from 10.2.255.5: seq=24 ttl=60 time=0.287 ms
+64 bytes from 10.2.255.5: seq=25 ttl=60 time=0.260 ms
+64 bytes from 10.2.255.5: seq=26 ttl=60 time=0.265 ms
+64 bytes from 10.2.255.5: seq=27 ttl=60 time=0.239 ms
+64 bytes from 10.2.255.5: seq=28 ttl=60 time=0.265 ms
+64 bytes from 10.2.255.5: seq=29 ttl=60 time=0.226 ms
+64 bytes from 10.2.255.5: seq=30 ttl=60 time=0.538 ms
+64 bytes from 10.2.255.5: seq=31 ttl=60 time=0.295 ms
+64 bytes from 10.2.255.5: seq=32 ttl=60 time=0.351 ms
+64 bytes from 10.2.255.5: seq=33 ttl=60 time=0.292 ms
+64 bytes from 10.2.255.5: seq=34 ttl=60 time=0.256 ms
+64 bytes from 10.2.255.5: seq=35 ttl=60 time=0.172 ms
+64 bytes from 10.2.255.5: seq=36 ttl=60 time=0.164 ms
+64 bytes from 10.2.255.5: seq=37 ttl=60 time=0.287 ms
+64 bytes from 10.2.255.5: seq=38 ttl=60 time=0.383 ms
+64 bytes from 10.2.255.5: seq=39 ttl=60 time=0.415 ms
+64 bytes from 10.2.255.5: seq=40 ttl=60 time=0.393 ms
+64 bytes from 10.2.255.5: seq=41 ttl=60 time=0.302 ms
+64 bytes from 10.2.255.5: seq=42 ttl=60 time=0.404 ms
+64 bytes from 10.2.255.5: seq=43 ttl=60 time=0.219 ms
+64 bytes from 10.2.255.5: seq=44 ttl=60 time=0.268 ms
+64 bytes from 10.2.255.5: seq=45 ttl=60 time=0.278 ms
+64 bytes from 10.2.255.5: seq=46 ttl=60 time=0.214 ms
+64 bytes from 10.2.255.5: seq=47 ttl=60 time=0.400 ms
+64 bytes from 10.2.255.5: seq=48 ttl=60 time=0.295 ms
+64 bytes from 10.2.255.5: seq=49 ttl=60 time=0.531 ms
+64 bytes from 10.2.255.5: seq=50 ttl=60 time=0.464 ms
+64 bytes from 10.2.255.5: seq=51 ttl=60 time=0.319 ms
+64 bytes from 10.2.255.5: seq=52 ttl=60 time=0.351 ms
+64 bytes from 10.2.255.5: seq=53 ttl=60 time=0.306 ms
+64 bytes from 10.2.255.5: seq=54 ttl=60 time=0.285 ms
+64 bytes from 10.2.255.5: seq=55 ttl=60 time=0.241 ms
+64 bytes from 10.2.255.5: seq=56 ttl=60 time=0.273 ms
+64 bytes from 10.2.255.5: seq=57 ttl=60 time=0.248 ms
+64 bytes from 10.2.255.5: seq=58 ttl=60 time=0.384 ms
+64 bytes from 10.2.255.5: seq=59 ttl=60 time=0.274 ms
+64 bytes from 10.2.255.5: seq=60 ttl=60 time=0.300 ms
+64 bytes from 10.2.255.5: seq=61 ttl=60 time=0.287 ms
+64 bytes from 10.2.255.5: seq=62 ttl=60 time=0.308 ms
+64 bytes from 10.2.255.5: seq=63 ttl=60 time=0.273 ms
+64 bytes from 10.2.255.5: seq=64 ttl=60 time=0.265 ms
+64 bytes from 10.2.255.5: seq=65 ttl=60 time=0.217 ms
+64 bytes from 10.2.255.5: seq=66 ttl=60 time=0.233 ms
+64 bytes from 10.2.255.5: seq=67 ttl=60 time=0.287 ms
+64 bytes from 10.2.255.5: seq=68 ttl=60 time=0.453 ms
+64 bytes from 10.2.255.5: seq=69 ttl=60 time=0.430 ms
+64 bytes from 10.2.255.5: seq=70 ttl=60 time=0.295 ms
+64 bytes from 10.2.255.5: seq=71 ttl=60 time=0.177 ms
+64 bytes from 10.2.255.5: seq=72 ttl=60 time=0.246 ms
+64 bytes from 10.2.255.5: seq=73 ttl=60 time=0.288 ms
+64 bytes from 10.2.255.5: seq=74 ttl=60 time=0.277 ms
+64 bytes from 10.2.255.5: seq=75 ttl=60 time=0.232 ms
+64 bytes from 10.2.255.5: seq=76 ttl=60 time=0.457 ms
+64 bytes from 10.2.255.5: seq=77 ttl=60 time=0.330 ms
+64 bytes from 10.2.255.5: seq=78 ttl=60 time=0.218 ms
+64 bytes from 10.2.255.5: seq=79 ttl=60 time=0.222 ms
+64 bytes from 10.2.255.5: seq=80 ttl=60 time=0.369 ms
+64 bytes from 10.2.255.5: seq=81 ttl=60 time=0.282 ms
+64 bytes from 10.2.255.5: seq=82 ttl=60 time=0.294 ms
+64 bytes from 10.2.255.5: seq=83 ttl=60 time=0.509 ms
+64 bytes from 10.2.255.5: seq=84 ttl=60 time=0.322 ms
+64 bytes from 10.2.255.5: seq=85 ttl=60 time=0.273 ms
+64 bytes from 10.2.255.5: seq=86 ttl=60 time=0.276 ms
+64 bytes from 10.2.255.5: seq=87 ttl=60 time=0.120 ms
+64 bytes from 10.2.255.5: seq=88 ttl=60 time=0.270 ms
+64 bytes from 10.2.255.5: seq=89 ttl=60 time=0.293 ms
+64 bytes from 10.2.255.5: seq=90 ttl=60 time=0.311 ms
+64 bytes from 10.2.255.5: seq=91 ttl=60 time=0.293 ms
+64 bytes from 10.2.255.5: seq=92 ttl=60 time=0.229 ms
+64 bytes from 10.2.255.5: seq=93 ttl=60 time=0.282 ms
+64 bytes from 10.2.255.5: seq=94 ttl=60 time=0.287 ms
+64 bytes from 10.2.255.5: seq=95 ttl=60 time=0.227 ms
+64 bytes from 10.2.255.5: seq=96 ttl=60 time=0.322 ms
+64 bytes from 10.2.255.5: seq=97 ttl=60 time=0.276 ms
+64 bytes from 10.2.255.5: seq=98 ttl=60 time=0.324 ms
+64 bytes from 10.2.255.5: seq=99 ttl=60 time=0.379 ms
+64 bytes from 10.2.255.5: seq=100 ttl=60 time=0.281 ms
+64 bytes from 10.2.255.5: seq=101 ttl=60 time=0.213 ms
+64 bytes from 10.2.255.5: seq=102 ttl=60 time=0.296 ms
+64 bytes from 10.2.255.5: seq=103 ttl=60 time=0.215 ms
+64 bytes from 10.2.255.5: seq=104 ttl=60 time=0.172 ms
+64 bytes from 10.2.255.5: seq=105 ttl=60 time=0.497 ms
+64 bytes from 10.2.255.5: seq=106 ttl=60 time=0.284 ms
+64 bytes from 10.2.255.5: seq=107 ttl=60 time=0.339 ms
+64 bytes from 10.2.255.5: seq=108 ttl=60 time=0.410 ms
+64 bytes from 10.2.255.5: seq=109 ttl=60 time=0.278 ms
+64 bytes from 10.2.255.5: seq=110 ttl=60 time=0.437 ms
+64 bytes from 10.2.255.5: seq=111 ttl=60 time=0.280 ms
+64 bytes from 10.2.255.5: seq=112 ttl=60 time=0.283 ms
+64 bytes from 10.2.255.5: seq=113 ttl=60 time=0.417 ms
+64 bytes from 10.2.255.5: seq=114 ttl=60 time=0.342 ms
+64 bytes from 10.2.255.5: seq=115 ttl=60 time=0.277 ms
+64 bytes from 10.2.255.5: seq=116 ttl=60 time=0.400 ms
+64 bytes from 10.2.255.5: seq=117 ttl=60 time=0.267 ms
+64 bytes from 10.2.255.5: seq=118 ttl=60 time=0.278 ms
+64 bytes from 10.2.255.5: seq=119 ttl=60 time=0.364 ms
+64 bytes from 10.2.255.5: seq=120 ttl=60 time=0.256 ms
+64 bytes from 10.2.255.5: seq=121 ttl=60 time=0.318 ms
+64 bytes from 10.2.255.5: seq=122 ttl=60 time=0.300 ms
+64 bytes from 10.2.255.5: seq=123 ttl=60 time=0.477 ms
+64 bytes from 10.2.255.5: seq=124 ttl=60 time=0.492 ms
+64 bytes from 10.2.255.5: seq=125 ttl=60 time=0.264 ms
+64 bytes from 10.2.255.5: seq=126 ttl=60 time=0.308 ms
+64 bytes from 10.2.255.5: seq=127 ttl=60 time=0.180 ms
+64 bytes from 10.2.255.5: seq=128 ttl=60 time=0.301 ms
+64 bytes from 10.2.255.5: seq=129 ttl=60 time=0.181 ms
+64 bytes from 10.2.255.5: seq=130 ttl=60 time=0.215 ms
+64 bytes from 10.2.255.5: seq=131 ttl=60 time=0.171 ms
+64 bytes from 10.2.255.5: seq=132 ttl=60 time=0.340 ms
+64 bytes from 10.2.255.5: seq=133 ttl=60 time=0.221 ms
+64 bytes from 10.2.255.5: seq=134 ttl=60 time=0.176 ms
+64 bytes from 10.2.255.5: seq=135 ttl=60 time=0.141 ms
+64 bytes from 10.2.255.5: seq=136 ttl=60 time=0.259 ms
+64 bytes from 10.2.255.5: seq=137 ttl=60 time=0.284 ms
+64 bytes from 10.2.255.5: seq=138 ttl=60 time=0.235 ms
+64 bytes from 10.2.255.5: seq=139 ttl=60 time=0.222 ms
+64 bytes from 10.2.255.5: seq=140 ttl=60 time=0.277 ms
+64 bytes from 10.2.255.5: seq=141 ttl=60 time=0.274 ms
+64 bytes from 10.2.255.5: seq=142 ttl=60 time=0.317 ms
+64 bytes from 10.2.255.5: seq=143 ttl=60 time=0.272 ms
+64 bytes from 10.2.255.5: seq=144 ttl=60 time=0.355 ms
+64 bytes from 10.2.255.5: seq=145 ttl=60 time=0.316 ms
+64 bytes from 10.2.255.5: seq=146 ttl=60 time=0.287 ms
+64 bytes from 10.2.255.5: seq=147 ttl=60 time=0.309 ms
+64 bytes from 10.2.255.5: seq=148 ttl=60 time=0.245 ms
+64 bytes from 10.2.255.5: seq=149 ttl=60 time=0.228 ms
+
+--- 10.2.255.5 ping statistics ---
+150 packets transmitted, 150 packets received, 0% packet loss
+round-trip min/avg/max = 0.048/0.292/0.538 ms
+ROUTING DURING ISOLATION
+Routing entry for 10.2.255.5/32
+  Known via "ospf", distance 110, metric 20, best
+  Last update 00:00:32 ago
+  * 10.1.0.9, via eth1, weight 1
+  * 10.1.0.17, via eth2, weight 1
+
+RESTORING dc2-border
+OSPF RECOVERY
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.2        1 Full/DR         25.222s           34.976s 10.2.0.2        eth1:10.2.0.1                        0     0     0
+10.2.255.3        1 Full/DR         20.159s           34.976s 10.2.0.6        eth2:10.2.0.5                        0     0     0
+
+BGP RECOVERY
+BGP router identifier 10.2.255.1, local AS number 65002 VRF default vrf-id 0
+BGP table version 48
+RIB entries 23, using 2944 bytes of memory
+Peers 1, using 17 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.255.0.1      4      65001        36        32       48    0    0 00:01:05            6        6 N/A
+
+Total number of neighbors 1
+CONNECTIVITY AFTER RECOVERY
+PING 10.2.255.5 (10.2.255.5) from 10.1.255.4: 56 data bytes
+64 bytes from 10.2.255.5: seq=0 ttl=60 time=0.167 ms
+64 bytes from 10.2.255.5: seq=1 ttl=60 time=0.277 ms
+64 bytes from 10.2.255.5: seq=2 ttl=60 time=0.310 ms
+64 bytes from 10.2.255.5: seq=3 ttl=60 time=0.714 ms
+64 bytes from 10.2.255.5: seq=4 ttl=60 time=0.318 ms
+64 bytes from 10.2.255.5: seq=5 ttl=60 time=0.480 ms
+64 bytes from 10.2.255.5: seq=6 ttl=60 time=0.260 ms
+64 bytes from 10.2.255.5: seq=7 ttl=60 time=0.380 ms
+64 bytes from 10.2.255.5: seq=8 ttl=60 time=0.484 ms
+64 bytes from 10.2.255.5: seq=9 ttl=60 time=0.155 ms
+
+--- 10.2.255.5 ping statistics ---
+10 packets transmitted, 10 packets received, 0% packet loss
+round-trip min/avg/max = 0.155/0.354/0.714 ms
+Verify two FULL OSPF neighbors and six received BGP prefixes above.
+Press Enter to continue, or Ctrl+C to stop.
+
+===== ISOLATION TEST: dc2-border2 =====
+Fri Nov 27 21:24:49 UTC 2026
+BASELINE CONNECTIVITY
+PING 10.2.255.5 (10.2.255.5) from 10.1.255.4: 56 data bytes
+64 bytes from 10.2.255.5: seq=0 ttl=60 time=0.179 ms
+64 bytes from 10.2.255.5: seq=1 ttl=60 time=0.463 ms
+64 bytes from 10.2.255.5: seq=2 ttl=60 time=0.288 ms
+64 bytes from 10.2.255.5: seq=3 ttl=60 time=0.272 ms
+64 bytes from 10.2.255.5: seq=4 ttl=60 time=0.312 ms
+
+--- 10.2.255.5 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.179/0.302/0.463 ms
+STARTING CONTINUOUS PROBES
+PING 10.2.255.5 (10.2.255.5) from 10.1.255.4: 56 data bytes
+64 bytes from 10.2.255.5: seq=0 ttl=60 time=0.151 ms
+64 bytes from 10.2.255.5: seq=1 ttl=60 time=0.178 ms
+64 bytes from 10.2.255.5: seq=2 ttl=60 time=0.301 ms
+64 bytes from 10.2.255.5: seq=3 ttl=60 time=0.283 ms
+64 bytes from 10.2.255.5: seq=4 ttl=60 time=0.275 ms
+64 bytes from 10.2.255.5: seq=5 ttl=60 time=0.313 ms
+64 bytes from 10.2.255.5: seq=6 ttl=60 time=0.320 ms
+64 bytes from 10.2.255.5: seq=7 ttl=60 time=0.214 ms
+64 bytes from 10.2.255.5: seq=8 ttl=60 time=0.233 ms
+64 bytes from 10.2.255.5: seq=9 ttl=60 time=0.395 ms
+64 bytes from 10.2.255.5: seq=10 ttl=60 time=0.240 ms
+64 bytes from 10.2.255.5: seq=11 ttl=60 time=0.290 ms
+64 bytes from 10.2.255.5: seq=12 ttl=60 time=0.230 ms
+ISOLATING dc2-border2
+64 bytes from 10.2.255.5: seq=13 ttl=60 time=0.252 ms
+64 bytes from 10.2.255.5: seq=15 ttl=60 time=0.216 ms
+64 bytes from 10.2.255.5: seq=16 ttl=60 time=0.356 ms
+64 bytes from 10.2.255.5: seq=17 ttl=60 time=0.288 ms
+64 bytes from 10.2.255.5: seq=18 ttl=60 time=0.251 ms
+64 bytes from 10.2.255.5: seq=19 ttl=60 time=0.457 ms
+64 bytes from 10.2.255.5: seq=20 ttl=60 time=0.415 ms
+64 bytes from 10.2.255.5: seq=21 ttl=60 time=0.541 ms
+64 bytes from 10.2.255.5: seq=22 ttl=60 time=0.435 ms
+64 bytes from 10.2.255.5: seq=23 ttl=60 time=0.326 ms
+64 bytes from 10.2.255.5: seq=24 ttl=60 time=0.289 ms
+64 bytes from 10.2.255.5: seq=25 ttl=60 time=0.316 ms
+64 bytes from 10.2.255.5: seq=26 ttl=60 time=0.307 ms
+64 bytes from 10.2.255.5: seq=27 ttl=60 time=0.465 ms
+64 bytes from 10.2.255.5: seq=28 ttl=60 time=0.278 ms
+64 bytes from 10.2.255.5: seq=29 ttl=60 time=0.273 ms
+64 bytes from 10.2.255.5: seq=30 ttl=60 time=0.320 ms
+64 bytes from 10.2.255.5: seq=31 ttl=60 time=0.347 ms
+64 bytes from 10.2.255.5: seq=32 ttl=60 time=0.479 ms
+64 bytes from 10.2.255.5: seq=33 ttl=60 time=0.218 ms
+64 bytes from 10.2.255.5: seq=34 ttl=60 time=0.232 ms
+64 bytes from 10.2.255.5: seq=35 ttl=60 time=0.308 ms
+64 bytes from 10.2.255.5: seq=36 ttl=60 time=0.219 ms
+64 bytes from 10.2.255.5: seq=37 ttl=60 time=0.338 ms
+64 bytes from 10.2.255.5: seq=38 ttl=60 time=0.333 ms
+64 bytes from 10.2.255.5: seq=39 ttl=60 time=0.319 ms
+64 bytes from 10.2.255.5: seq=40 ttl=60 time=0.242 ms
+64 bytes from 10.2.255.5: seq=41 ttl=60 time=0.305 ms
+64 bytes from 10.2.255.5: seq=42 ttl=60 time=0.322 ms
+64 bytes from 10.2.255.5: seq=43 ttl=60 time=0.230 ms
+64 bytes from 10.2.255.5: seq=44 ttl=60 time=0.394 ms
+64 bytes from 10.2.255.5: seq=45 ttl=60 time=0.464 ms
+64 bytes from 10.2.255.5: seq=46 ttl=60 time=0.253 ms
+64 bytes from 10.2.255.5: seq=47 ttl=60 time=0.282 ms
+64 bytes from 10.2.255.5: seq=48 ttl=60 time=0.241 ms
+64 bytes from 10.2.255.5: seq=49 ttl=60 time=0.248 ms
+64 bytes from 10.2.255.5: seq=50 ttl=60 time=0.337 ms
+64 bytes from 10.2.255.5: seq=51 ttl=60 time=0.317 ms
+64 bytes from 10.2.255.5: seq=52 ttl=60 time=0.428 ms
+64 bytes from 10.2.255.5: seq=53 ttl=60 time=0.417 ms
+64 bytes from 10.2.255.5: seq=54 ttl=60 time=0.241 ms
+64 bytes from 10.2.255.5: seq=55 ttl=60 time=0.356 ms
+64 bytes from 10.2.255.5: seq=56 ttl=60 time=0.318 ms
+64 bytes from 10.2.255.5: seq=57 ttl=60 time=0.315 ms
+64 bytes from 10.2.255.5: seq=58 ttl=60 time=0.314 ms
+64 bytes from 10.2.255.5: seq=59 ttl=60 time=0.174 ms
+64 bytes from 10.2.255.5: seq=60 ttl=60 time=0.365 ms
+64 bytes from 10.2.255.5: seq=61 ttl=60 time=0.311 ms
+64 bytes from 10.2.255.5: seq=62 ttl=60 time=0.298 ms
+64 bytes from 10.2.255.5: seq=63 ttl=60 time=0.214 ms
+64 bytes from 10.2.255.5: seq=64 ttl=60 time=0.289 ms
+64 bytes from 10.2.255.5: seq=65 ttl=60 time=0.450 ms
+64 bytes from 10.2.255.5: seq=66 ttl=60 time=0.308 ms
+64 bytes from 10.2.255.5: seq=67 ttl=60 time=0.247 ms
+64 bytes from 10.2.255.5: seq=68 ttl=60 time=0.483 ms
+64 bytes from 10.2.255.5: seq=69 ttl=60 time=0.301 ms
+64 bytes from 10.2.255.5: seq=70 ttl=60 time=0.297 ms
+64 bytes from 10.2.255.5: seq=71 ttl=60 time=0.336 ms
+64 bytes from 10.2.255.5: seq=72 ttl=60 time=0.557 ms
+64 bytes from 10.2.255.5: seq=73 ttl=60 time=0.464 ms
+64 bytes from 10.2.255.5: seq=74 ttl=60 time=0.263 ms
+64 bytes from 10.2.255.5: seq=75 ttl=60 time=0.340 ms
+64 bytes from 10.2.255.5: seq=76 ttl=60 time=0.308 ms
+64 bytes from 10.2.255.5: seq=77 ttl=60 time=0.449 ms
+64 bytes from 10.2.255.5: seq=78 ttl=60 time=0.293 ms
+64 bytes from 10.2.255.5: seq=79 ttl=60 time=0.452 ms
+64 bytes from 10.2.255.5: seq=80 ttl=60 time=0.431 ms
+64 bytes from 10.2.255.5: seq=81 ttl=60 time=0.178 ms
+64 bytes from 10.2.255.5: seq=82 ttl=60 time=0.361 ms
+64 bytes from 10.2.255.5: seq=83 ttl=60 time=0.277 ms
+64 bytes from 10.2.255.5: seq=84 ttl=60 time=0.230 ms
+64 bytes from 10.2.255.5: seq=85 ttl=60 time=0.257 ms
+64 bytes from 10.2.255.5: seq=86 ttl=60 time=0.369 ms
+64 bytes from 10.2.255.5: seq=87 ttl=60 time=0.325 ms
+64 bytes from 10.2.255.5: seq=88 ttl=60 time=0.301 ms
+64 bytes from 10.2.255.5: seq=89 ttl=60 time=0.394 ms
+64 bytes from 10.2.255.5: seq=90 ttl=60 time=0.331 ms
+64 bytes from 10.2.255.5: seq=91 ttl=60 time=0.545 ms
+64 bytes from 10.2.255.5: seq=92 ttl=60 time=0.355 ms
+64 bytes from 10.2.255.5: seq=93 ttl=60 time=0.322 ms
+64 bytes from 10.2.255.5: seq=94 ttl=60 time=0.286 ms
+64 bytes from 10.2.255.5: seq=95 ttl=60 time=0.329 ms
+64 bytes from 10.2.255.5: seq=96 ttl=60 time=0.310 ms
+64 bytes from 10.2.255.5: seq=97 ttl=60 time=0.297 ms
+64 bytes from 10.2.255.5: seq=98 ttl=60 time=0.306 ms
+64 bytes from 10.2.255.5: seq=99 ttl=60 time=0.413 ms
+64 bytes from 10.2.255.5: seq=100 ttl=60 time=0.208 ms
+64 bytes from 10.2.255.5: seq=101 ttl=60 time=0.239 ms
+64 bytes from 10.2.255.5: seq=102 ttl=60 time=0.309 ms
+64 bytes from 10.2.255.5: seq=103 ttl=60 time=0.309 ms
+64 bytes from 10.2.255.5: seq=104 ttl=60 time=0.230 ms
+64 bytes from 10.2.255.5: seq=105 ttl=60 time=0.423 ms
+64 bytes from 10.2.255.5: seq=106 ttl=60 time=0.351 ms
+64 bytes from 10.2.255.5: seq=107 ttl=60 time=0.271 ms
+64 bytes from 10.2.255.5: seq=108 ttl=60 time=0.478 ms
+64 bytes from 10.2.255.5: seq=109 ttl=60 time=0.194 ms
+64 bytes from 10.2.255.5: seq=110 ttl=60 time=0.458 ms
+64 bytes from 10.2.255.5: seq=111 ttl=60 time=0.295 ms
+64 bytes from 10.2.255.5: seq=112 ttl=60 time=0.314 ms
+64 bytes from 10.2.255.5: seq=113 ttl=60 time=0.352 ms
+64 bytes from 10.2.255.5: seq=114 ttl=60 time=0.328 ms
+64 bytes from 10.2.255.5: seq=115 ttl=60 time=0.435 ms
+64 bytes from 10.2.255.5: seq=116 ttl=60 time=0.774 ms
+64 bytes from 10.2.255.5: seq=117 ttl=60 time=0.621 ms
+64 bytes from 10.2.255.5: seq=118 ttl=60 time=0.251 ms
+64 bytes from 10.2.255.5: seq=119 ttl=60 time=0.244 ms
+64 bytes from 10.2.255.5: seq=120 ttl=60 time=0.292 ms
+64 bytes from 10.2.255.5: seq=121 ttl=60 time=0.162 ms
+64 bytes from 10.2.255.5: seq=122 ttl=60 time=0.306 ms
+64 bytes from 10.2.255.5: seq=123 ttl=60 time=0.339 ms
+64 bytes from 10.2.255.5: seq=124 ttl=60 time=0.471 ms
+64 bytes from 10.2.255.5: seq=125 ttl=60 time=0.304 ms
+64 bytes from 10.2.255.5: seq=126 ttl=60 time=0.573 ms
+64 bytes from 10.2.255.5: seq=127 ttl=60 time=0.306 ms
+64 bytes from 10.2.255.5: seq=128 ttl=60 time=0.312 ms
+64 bytes from 10.2.255.5: seq=129 ttl=60 time=0.343 ms
+64 bytes from 10.2.255.5: seq=130 ttl=60 time=0.467 ms
+64 bytes from 10.2.255.5: seq=131 ttl=60 time=0.676 ms
+64 bytes from 10.2.255.5: seq=132 ttl=60 time=0.246 ms
+64 bytes from 10.2.255.5: seq=133 ttl=60 time=0.311 ms
+64 bytes from 10.2.255.5: seq=134 ttl=60 time=0.243 ms
+64 bytes from 10.2.255.5: seq=135 ttl=60 time=0.279 ms
+64 bytes from 10.2.255.5: seq=136 ttl=60 time=0.263 ms
+64 bytes from 10.2.255.5: seq=137 ttl=60 time=0.477 ms
+64 bytes from 10.2.255.5: seq=138 ttl=60 time=0.312 ms
+64 bytes from 10.2.255.5: seq=139 ttl=60 time=0.317 ms
+64 bytes from 10.2.255.5: seq=140 ttl=60 time=0.412 ms
+64 bytes from 10.2.255.5: seq=141 ttl=60 time=0.242 ms
+64 bytes from 10.2.255.5: seq=142 ttl=60 time=0.435 ms
+64 bytes from 10.2.255.5: seq=143 ttl=60 time=0.295 ms
+64 bytes from 10.2.255.5: seq=144 ttl=60 time=0.182 ms
+64 bytes from 10.2.255.5: seq=145 ttl=60 time=0.379 ms
+64 bytes from 10.2.255.5: seq=146 ttl=60 time=0.394 ms
+64 bytes from 10.2.255.5: seq=147 ttl=60 time=0.304 ms
+64 bytes from 10.2.255.5: seq=148 ttl=60 time=0.769 ms
+64 bytes from 10.2.255.5: seq=149 ttl=60 time=0.370 ms
+
+--- 10.2.255.5 ping statistics ---
+150 packets transmitted, 149 packets received, 0% packet loss
+round-trip min/avg/max = 0.151/0.333/0.774 ms
+ROUTING DURING ISOLATION
+Routing entry for 10.2.255.5/32
+  Known via "ospf", distance 110, metric 20, best
+  Last update 00:00:33 ago
+  * 10.1.0.9, via eth1, weight 1
+  * 10.1.0.17, via eth2, weight 1
+
+RESTORING dc2-border2
+OSPF RECOVERY
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.2        1 Full/Backup     25.122s           34.954s 10.2.0.26       eth1:10.2.0.25                       0     0     0
+10.2.255.3        1 Full/Backup     25.122s           34.953s 10.2.0.30       eth2:10.2.0.29                       0     0     0
+
+BGP RECOVERY
+BGP router identifier 10.2.255.6, local AS number 65002 VRF default vrf-id 0
+BGP table version 50
+RIB entries 23, using 2944 bytes of memory
+Peers 1, using 17 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.255.0.5      4      65001        35        33       50    0    0 00:01:05            6        6 N/A
+
+Total number of neighbors 1
+CONNECTIVITY AFTER RECOVERY
+PING 10.2.255.5 (10.2.255.5) from 10.1.255.4: 56 data bytes
+64 bytes from 10.2.255.5: seq=0 ttl=60 time=0.192 ms
+64 bytes from 10.2.255.5: seq=1 ttl=60 time=0.271 ms
+64 bytes from 10.2.255.5: seq=2 ttl=60 time=0.468 ms
+64 bytes from 10.2.255.5: seq=3 ttl=60 time=0.320 ms
+64 bytes from 10.2.255.5: seq=4 ttl=60 time=0.487 ms
+64 bytes from 10.2.255.5: seq=5 ttl=60 time=0.376 ms
+64 bytes from 10.2.255.5: seq=6 ttl=60 time=0.320 ms
+64 bytes from 10.2.255.5: seq=7 ttl=60 time=0.310 ms
+64 bytes from 10.2.255.5: seq=8 ttl=60 time=0.316 ms
+64 bytes from 10.2.255.5: seq=9 ttl=60 time=0.245 ms
+
+--- 10.2.255.5 ping statistics ---
+10 packets transmitted, 10 packets received, 0% packet loss
+round-trip min/avg/max = 0.192/0.330/0.487 ms
+Verify two FULL OSPF neighbors and six received BGP prefixes above.
+Press Enter to continue, or Ctrl+C to stop.
+===== ALL ISOLATION TESTS COMPLETE =====

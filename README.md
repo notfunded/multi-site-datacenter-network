@@ -69,3 +69,16 @@ network spanning two simulated data centers.
 - [FRRouting Troubleshooting](docs/troubleshooting/frr-configuration-warnings.md)
 - [Project Changelog](CHANGELOG.md)
 
+
+## Redundant Multi-Site Architecture
+
+The expanded network contains 12 routers and
+18 links across two independent OSPF domains
+connected through redundant eBGP transit links.
+
+Border isolation testing achieved 597 of 600
+successful ICMP probes (99.5% delivery).
+
+- [Architecture](docs/redundant-architecture.md)
+- [Failure testing](docs/failure-testing.md)
+- [Troubleshooting](docs/troubleshooting/container-restart-recovery.md)
