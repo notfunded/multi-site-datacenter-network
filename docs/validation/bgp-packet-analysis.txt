@@ -1,0 +1,61 @@
+reading from file captures/bgp-transit.pcap, link-type EN10MB (Ethernet), snapshot length 262144
+16:55:23.658862 IP (tos 0x0, ttl 64, id 12457, offset 0, flags [DF], proto ICMP (1), length 84)
+    10.255.0.1 > 10.255.0.2: ICMP echo request, id 118, seq 0, length 64
+16:55:23.658932 IP (tos 0x0, ttl 64, id 44299, offset 0, flags [none], proto ICMP (1), length 84)
+    10.255.0.2 > 10.255.0.1: ICMP echo reply, id 118, seq 0, length 64
+16:55:24.696120 IP (tos 0x0, ttl 64, id 12882, offset 0, flags [DF], proto ICMP (1), length 84)
+    10.255.0.1 > 10.255.0.2: ICMP echo request, id 118, seq 1, length 64
+16:55:24.696193 IP (tos 0x0, ttl 64, id 44447, offset 0, flags [none], proto ICMP (1), length 84)
+    10.255.0.2 > 10.255.0.1: ICMP echo reply, id 118, seq 1, length 64
+16:55:25.701386 IP (tos 0x0, ttl 64, id 13218, offset 0, flags [DF], proto ICMP (1), length 84)
+    10.255.0.1 > 10.255.0.2: ICMP echo request, id 118, seq 2, length 64
+16:55:25.701487 IP (tos 0x0, ttl 64, id 45187, offset 0, flags [none], proto ICMP (1), length 84)
+    10.255.0.2 > 10.255.0.1: ICMP echo reply, id 118, seq 2, length 64
+16:55:25.764414 IP (tos 0xc0, ttl 1, id 51174, offset 0, flags [DF], proto TCP (6), length 71)
+    10.255.0.1.179 > 10.255.0.2.36526: Flags [P.], cksum 0xfb7c (correct), seq 450114120:450114139, ack 3191690893, win 443, options [nop,nop,TS val 2264131244 ecr 4080864560], length 19: BGP
+	Keepalive Message (4), length: 19
+16:55:25.764596 IP (tos 0xc0, ttl 1, id 58558, offset 0, flags [DF], proto TCP (6), length 52)
+    10.255.0.2.36526 > 10.255.0.1.179: Flags [.], cksum 0x1535 (correct), seq 1, ack 19, win 444, options [nop,nop,TS val 4080924561 ecr 2264131244], length 0
+16:55:25.769206 IP (tos 0xc0, ttl 1, id 58559, offset 0, flags [DF], proto TCP (6), length 71)
+    10.255.0.2.36526 > 10.255.0.1.179: Flags [P.], cksum 0x1102 (correct), seq 1:20, ack 19, win 444, options [nop,nop,TS val 4080924566 ecr 2264131244], length 19: BGP
+	Keepalive Message (4), length: 19
+16:55:25.769445 IP (tos 0xc0, ttl 1, id 51175, offset 0, flags [DF], proto TCP (6), length 52)
+    10.255.0.1.179 > 10.255.0.2.36526: Flags [.], cksum 0x1519 (correct), seq 19, ack 20, win 443, options [nop,nop,TS val 2264131249 ecr 4080924566], length 0
+16:55:26.750088 IP (tos 0x0, ttl 64, id 14076, offset 0, flags [DF], proto ICMP (1), length 84)
+    10.255.0.1 > 10.255.0.2: ICMP echo request, id 118, seq 3, length 64
+16:55:26.750154 IP (tos 0x0, ttl 64, id 46079, offset 0, flags [none], proto ICMP (1), length 84)
+    10.255.0.2 > 10.255.0.1: ICMP echo reply, id 118, seq 3, length 64
+16:55:27.769191 IP (tos 0x0, ttl 64, id 14793, offset 0, flags [DF], proto ICMP (1), length 84)
+    10.255.0.1 > 10.255.0.2: ICMP echo request, id 118, seq 4, length 64
+16:55:27.769261 IP (tos 0x0, ttl 64, id 47041, offset 0, flags [none], proto ICMP (1), length 84)
+    10.255.0.2 > 10.255.0.1: ICMP echo reply, id 118, seq 4, length 64
+16:55:28.788651 IP (tos 0x0, ttl 64, id 15622, offset 0, flags [DF], proto ICMP (1), length 84)
+    10.255.0.1 > 10.255.0.2: ICMP echo request, id 118, seq 5, length 64
+16:55:28.788701 IP (tos 0x0, ttl 64, id 47098, offset 0, flags [none], proto ICMP (1), length 84)
+    10.255.0.2 > 10.255.0.1: ICMP echo reply, id 118, seq 5, length 64
+16:55:29.792077 IP (tos 0x0, ttl 64, id 16115, offset 0, flags [DF], proto ICMP (1), length 84)
+    10.255.0.1 > 10.255.0.2: ICMP echo request, id 118, seq 6, length 64
+16:55:29.792110 IP (tos 0x0, ttl 64, id 47541, offset 0, flags [none], proto ICMP (1), length 84)
+    10.255.0.2 > 10.255.0.1: ICMP echo reply, id 118, seq 6, length 64
+16:55:30.856922 IP (tos 0x0, ttl 64, id 16794, offset 0, flags [DF], proto ICMP (1), length 84)
+    10.255.0.1 > 10.255.0.2: ICMP echo request, id 118, seq 7, length 64
+16:55:30.856985 IP (tos 0x0, ttl 64, id 48518, offset 0, flags [none], proto ICMP (1), length 84)
+    10.255.0.2 > 10.255.0.1: ICMP echo reply, id 118, seq 7, length 64
+16:55:31.857825 IP (tos 0x0, ttl 64, id 16831, offset 0, flags [DF], proto ICMP (1), length 84)
+    10.255.0.1 > 10.255.0.2: ICMP echo request, id 118, seq 8, length 64
+16:55:31.857851 IP (tos 0x0, ttl 64, id 48776, offset 0, flags [none], proto ICMP (1), length 84)
+    10.255.0.2 > 10.255.0.1: ICMP echo reply, id 118, seq 8, length 64
+16:55:32.902660 IP (tos 0x0, ttl 64, id 17426, offset 0, flags [DF], proto ICMP (1), length 84)
+    10.255.0.1 > 10.255.0.2: ICMP echo request, id 118, seq 9, length 64
+16:55:32.902773 IP (tos 0x0, ttl 64, id 49291, offset 0, flags [none], proto ICMP (1), length 84)
+    10.255.0.2 > 10.255.0.1: ICMP echo reply, id 118, seq 9, length 64
+16:56:25.763893 IP (tos 0xc0, ttl 1, id 51176, offset 0, flags [DF], proto TCP (6), length 71)
+    10.255.0.1.179 > 10.255.0.2.36526: Flags [P.], cksum 0x268f (correct), seq 19:38, ack 20, win 443, options [nop,nop,TS val 2264191244 ecr 4080924566], length 19: BGP
+	Keepalive Message (4), length: 19
+16:56:25.763933 IP (tos 0xc0, ttl 1, id 58560, offset 0, flags [DF], proto TCP (6), length 71)
+    10.255.0.2.36526 > 10.255.0.1.179: Flags [P.], cksum 0x268e (correct), seq 20:39, ack 19, win 444, options [nop,nop,TS val 4080984561 ecr 2264131249], length 19: BGP
+	Keepalive Message (4), length: 19
+16:56:25.763979 IP (tos 0xc0, ttl 1, id 51177, offset 0, flags [DF], proto TCP (6), length 52)
+    10.255.0.1.179 > 10.255.0.2.36526: Flags [.], cksum 0x403b (correct), seq 38, ack 39, win 443, options [nop,nop,TS val 2264191244 ecr 4080984561], length 0
+16:56:25.876953 IP (tos 0xc0, ttl 1, id 58561, offset 0, flags [DF], proto TCP (6), length 52)
+    10.255.0.2.36526 > 10.255.0.1.179: Flags [.], cksum 0x3fc9 (correct), seq 39, ack 38, win 444, options [nop,nop,TS val 4080984674 ecr 2264191244], length 0

@@ -82,3 +82,17 @@ successful ICMP probes (99.5% delivery).
 - [Architecture](docs/redundant-architecture.md)
 - [Failure testing](docs/failure-testing.md)
 - [Troubleshooting](docs/troubleshooting/container-restart-recovery.md)
+
+## BGP Routing Policy and Packet Analysis
+
+- Exact-match BGP prefix filtering
+- Inbound and outbound route maps
+- BGP community tagging across both sites
+- Successful unauthorized route rejection
+- TCP port 179 and BGP keepalive analysis
+- Zero packet loss during post-test validation
+
+### Documentation
+
+- [Routing policy](docs/routing-policy.md)
+- [Packet analysis](docs/packet-analysis.md)

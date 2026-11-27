@@ -89,3 +89,12 @@
 - Achieved 99.5% probe delivery during border isolation.
 - Documented container restart recovery behavior.
 - Preserved raw validation evidence.
+
+## BGP Routing Policy Milestone
+
+- Implemented exact prefix allowlists.
+- Configured BGP community tagging.
+- Validated community propagation.
+- Successfully rejected an unauthorized prefix.
+- Captured and analyzed BGP and ICMP traffic.
+- Documented policy behavior and test evidence.
