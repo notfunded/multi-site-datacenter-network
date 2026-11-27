@@ -1,0 +1,108 @@
+FRRouting Remediation Validation
+Fri Nov 27 20:26:30 UTC 2026
+
+===== dc1-border =====
+Validation exit code: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.1.255.3        1 Full/DR         3h27m10s          35.375s 10.1.0.6        eth2:10.1.0.5                        0     0     0
+10.1.255.2        1 Full/DR         3h19m29s          35.375s 10.1.0.2        eth1:10.1.0.1                        0     0     0
+
+
+===== dc1-spine1 =====
+Validation exit code: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.1.255.4        1 Full/DR         3h27m05s          35.317s 10.1.0.10       eth2:10.1.0.9                        0     0     0
+10.1.255.5        1 Full/DR         3h27m05s          35.316s 10.1.0.14       eth3:10.1.0.13                       0     0     0
+10.1.255.1        1 Full/Backup     3h19m29s          35.317s 10.1.0.1        eth1:10.1.0.2                        0     0     0
+
+
+===== dc1-spine2 =====
+Validation exit code: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.1.255.1        1 Full/Backup     3h27m10s          35.260s 10.1.0.5        eth1:10.1.0.6                        0     0     0
+10.1.255.4        1 Full/DR         3h27m00s          35.260s 10.1.0.18       eth2:10.1.0.17                       0     0     0
+10.1.255.5        1 Full/DR         3h27m00s          35.260s 10.1.0.22       eth3:10.1.0.21                       0     0     0
+
+
+===== dc1-leaf1 =====
+Validation exit code: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.1.255.2        1 Full/Backup     3h27m05s          35.206s 10.1.0.9        eth1:10.1.0.10                       0     0     0
+10.1.255.3        1 Full/Backup     3h27m00s          35.206s 10.1.0.17       eth2:10.1.0.18                       0     0     0
+
+
+===== dc1-leaf2 =====
+Validation exit code: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.1.255.2        1 Full/Backup     3h27m05s          35.150s 10.1.0.13       eth1:10.1.0.14                       0     0     0
+10.1.255.3        1 Full/Backup     3h27m00s          35.150s 10.1.0.21       eth2:10.1.0.22                       0     0     0
+
+
+===== dc2-border =====
+Validation exit code: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.2        1 Full/DR         3h13m03s          35.094s 10.2.0.2        eth1:10.2.0.1                        0     0     0
+10.2.255.3        1 Full/DR         3h13m03s          35.095s 10.2.0.6        eth2:10.2.0.5                        0     0     0
+
+
+===== dc2-spine1 =====
+Validation exit code: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.1        1 Full/Backup     3h13m03s          35.039s 10.2.0.1        eth1:10.2.0.2                        0     0     0
+10.2.255.4        1 Full/DR         3h13m03s          35.038s 10.2.0.10       eth2:10.2.0.9                        0     0     0
+10.2.255.5        1 Full/DR         3h12m58s          35.039s 10.2.0.14       eth3:10.2.0.13                       0     0     0
+
+
+===== dc2-spine2 =====
+Validation exit code: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.1        1 Full/Backup     3h13m03s          34.973s 10.2.0.5        eth1:10.2.0.6                        0     0     0
+10.2.255.4        1 Full/DR         3h13m03s          34.972s 10.2.0.18       eth2:10.2.0.17                       0     0     0
+10.2.255.5        1 Full/DR         3h13m03s          34.973s 10.2.0.22       eth3:10.2.0.21                       0     0     0
+
+
+===== dc2-leaf1 =====
+Validation exit code: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.2        1 Full/Backup     3h13m03s          34.917s 10.2.0.9        eth1:10.2.0.10                       0     0     0
+10.2.255.3        1 Full/Backup     3h12m58s          34.918s 10.2.0.17       eth2:10.2.0.18                       0     0     0
+
+
+===== dc2-leaf2 =====
+Validation exit code: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.2        1 Full/Backup     3h12m58s          34.857s 10.2.0.13       eth1:10.2.0.14                       0     0     0
+10.2.255.3        1 Full/Backup     3h13m03s          34.858s 10.2.0.21       eth2:10.2.0.22                       0     0     0
+
+===== DC1 CONNECTIVITY =====
+PING 10.1.255.5 (10.1.255.5) from 10.1.255.4: 56 data bytes
+64 bytes from 10.1.255.5: seq=0 ttl=63 time=0.487 ms
+64 bytes from 10.1.255.5: seq=1 ttl=63 time=0.267 ms
+64 bytes from 10.1.255.5: seq=2 ttl=63 time=1.077 ms
+64 bytes from 10.1.255.5: seq=3 ttl=63 time=0.212 ms
+64 bytes from 10.1.255.5: seq=4 ttl=63 time=0.151 ms
+
+--- 10.1.255.5 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.151/0.438/1.077 ms
+===== DC2 CONNECTIVITY =====
+PING 10.2.255.5 (10.2.255.5) from 10.2.255.4: 56 data bytes
+64 bytes from 10.2.255.5: seq=0 ttl=63 time=0.462 ms
+64 bytes from 10.2.255.5: seq=1 ttl=63 time=0.415 ms
+64 bytes from 10.2.255.5: seq=2 ttl=63 time=0.201 ms
+64 bytes from 10.2.255.5: seq=3 ttl=63 time=0.289 ms
+64 bytes from 10.2.255.5: seq=4 ttl=63 time=0.373 ms
+
+--- 10.2.255.5 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.201/0.348/0.462 ms

@@ -8,6 +8,7 @@ topology:
   nodes:
     border:
       binds:
+        - ../configs/common/vtysh.conf:/etc/frr/vtysh.conf
         - ../configs/multi-site/dc2/border/daemons:/etc/frr/daemons
         - ../configs/multi-site/dc2/border/frr.conf:/etc/frr/frr.conf
       exec:
@@ -17,6 +18,7 @@ topology:
 
     spine1:
       binds:
+        - ../configs/common/vtysh.conf:/etc/frr/vtysh.conf
         - ../configs/multi-site/dc2/spine1/daemons:/etc/frr/daemons
         - ../configs/multi-site/dc2/spine1/frr.conf:/etc/frr/frr.conf
       exec:
@@ -27,6 +29,7 @@ topology:
 
     spine2:
       binds:
+        - ../configs/common/vtysh.conf:/etc/frr/vtysh.conf
         - ../configs/multi-site/dc2/spine2/daemons:/etc/frr/daemons
         - ../configs/multi-site/dc2/spine2/frr.conf:/etc/frr/frr.conf
       exec:
@@ -37,6 +40,7 @@ topology:
 
     leaf1:
       binds:
+        - ../configs/common/vtysh.conf:/etc/frr/vtysh.conf
         - ../configs/multi-site/dc2/leaf1/daemons:/etc/frr/daemons
         - ../configs/multi-site/dc2/leaf1/frr.conf:/etc/frr/frr.conf
       exec:
@@ -46,6 +50,7 @@ topology:
 
     leaf2:
       binds:
+        - ../configs/common/vtysh.conf:/etc/frr/vtysh.conf
         - ../configs/multi-site/dc2/leaf2/daemons:/etc/frr/daemons
         - ../configs/multi-site/dc2/leaf2/frr.conf:/etc/frr/frr.conf
       exec:

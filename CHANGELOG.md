@@ -28,3 +28,25 @@
 - Initialized Git repository.
 - Created project directory structure.
 - Documented development environment.
+
+## FRRouting Configuration Remediation - 2026-11-27
+
+### Added
+- Shared FRRouting vtysh configuration.
+- Technical troubleshooting and remediation report.
+- Infrastructure-wide validation evidence.
+
+### Changed
+- Updated DC1 and DC2 Containerlab bind mounts.
+
+### Fixed
+- Missing vtysh.conf warnings.
+- Associated FRRouting configuration processing warnings.
+
+### Validated
+- 10 routers with successful configuration validation.
+- 12 unique OSPF adjacencies in FULL state.
+- Zero packet loss in both intra-site connectivity tests.
+
+### Pending
+- Persistent remediation verification after redeployment.
