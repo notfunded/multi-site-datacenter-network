@@ -1,0 +1,125 @@
+DC2 Fabric Validation
+Fri Nov 27 04:19:29 UTC 2026
+
+===== DC2-spine1 OSPF =====
+% Can't open configuration file /etc/frr/vtysh.conf due to 'No such file or directory'.
+Configuration file[/etc/frr/frr.conf] processing failure: 11
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.1        1 Full/Backup     2h21m54s          34.716s 10.2.0.1        eth1:10.2.0.2                        0     0     0
+10.2.255.4        1 Full/DR         2h21m54s          34.713s 10.2.0.10       eth2:10.2.0.9                        0     0     0
+10.2.255.5        1 Full/DR         2h21m49s          34.716s 10.2.0.14       eth3:10.2.0.13                       0     0     0
+
+===== DC2-spine2 OSPF =====
+% Can't open configuration file /etc/frr/vtysh.conf due to 'No such file or directory'.
+Configuration file[/etc/frr/frr.conf] processing failure: 11
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.1        1 Full/Backup     2h21m54s          34.683s 10.2.0.5        eth1:10.2.0.6                        0     0     0
+10.2.255.4        1 Full/DR         2h21m54s          34.682s 10.2.0.18       eth2:10.2.0.17                       0     0     0
+10.2.255.5        1 Full/DR         2h21m54s          34.683s 10.2.0.22       eth3:10.2.0.21                       0     0     0
+
+===== DC2-leaf1 OSPF =====
+% Can't open configuration file /etc/frr/vtysh.conf due to 'No such file or directory'.
+Configuration file[/etc/frr/frr.conf] processing failure: 11
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.2        1 Full/Backup     2h21m54s          34.649s 10.2.0.9        eth1:10.2.0.10                       0     0     0
+10.2.255.3        1 Full/Backup     2h21m49s          34.652s 10.2.0.17       eth2:10.2.0.18                       0     0     0
+
+===== DC2-leaf2 OSPF =====
+% Can't open configuration file /etc/frr/vtysh.conf due to 'No such file or directory'.
+Configuration file[/etc/frr/frr.conf] processing failure: 11
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.2        1 Full/Backup     2h21m49s          34.622s 10.2.0.13       eth1:10.2.0.14                       0     0     0
+10.2.255.3        1 Full/Backup     2h21m54s          34.624s 10.2.0.21       eth2:10.2.0.22                       0     0     0
+
+===== DC2-border OSPF =====
+% Can't open configuration file /etc/frr/vtysh.conf due to 'No such file or directory'.
+Configuration file[/etc/frr/frr.conf] processing failure: 11
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.2        1 Full/DR         2h21m54s          34.597s 10.2.0.2        eth1:10.2.0.1                        0     0     0
+10.2.255.3        1 Full/DR         2h21m54s          34.597s 10.2.0.6        eth2:10.2.0.5                        0     0     0
+
+===== LEAF1 ROUTING TABLE =====
+% Can't open configuration file /etc/frr/vtysh.conf due to 'No such file or directory'.
+Configuration file[/etc/frr/frr.conf] processing failure: 11
+Codes: K - kernel route, C - connected, L - local, S - static,
+       R - RIP, O - OSPF, I - IS-IS, B - BGP, E - EIGRP, N - NHRP,
+       T - Table, v - VNC, V - VNC-Direct, A - Babel, F - PBR,
+       f - OpenFabric, t - Table-Direct,
+       > - selected route, * - FIB route, q - queued, r - rejected, b - backup
+       t - trapped, o - offload failure
+
+IPv4 unicast VRF default:
+O>* 10.2.0.0/30 [110/20] via 10.2.0.9, eth1, weight 1, 02:21:50
+O>* 10.2.0.4/30 [110/20] via 10.2.0.17, eth2, weight 1, 02:21:50
+O   10.2.0.8/30 [110/10] is directly connected, eth1, weight 1, 02:22:35
+O>* 10.2.0.12/30 [110/20] via 10.2.0.9, eth1, weight 1, 02:21:50
+O   10.2.0.16/30 [110/10] is directly connected, eth2, weight 1, 02:22:35
+O>* 10.2.0.20/30 [110/20] via 10.2.0.17, eth2, weight 1, 02:21:50
+O>* 10.2.255.1/32 [110/20] via 10.2.0.9, eth1, weight 1, 02:21:50
+  *                        via 10.2.0.17, eth2, weight 1, 02:21:50
+O>* 10.2.255.2/32 [110/10] via 10.2.0.9, eth1, weight 1, 02:21:50
+O>* 10.2.255.3/32 [110/10] via 10.2.0.17, eth2, weight 1, 02:21:50
+O   10.2.255.4/32 [110/0] is directly connected, lo, weight 1, 02:22:35
+O>* 10.2.255.5/32 [110/20] via 10.2.0.9, eth1, weight 1, 02:21:45
+  *                        via 10.2.0.17, eth2, weight 1, 02:21:45
+===== BORDER ROUTING TABLE =====
+% Can't open configuration file /etc/frr/vtysh.conf due to 'No such file or directory'.
+Configuration file[/etc/frr/frr.conf] processing failure: 11
+Codes: K - kernel route, C - connected, L - local, S - static,
+       R - RIP, O - OSPF, I - IS-IS, B - BGP, E - EIGRP, N - NHRP,
+       T - Table, v - VNC, V - VNC-Direct, A - Babel, F - PBR,
+       f - OpenFabric, t - Table-Direct,
+       > - selected route, * - FIB route, q - queued, r - rejected, b - backup
+       t - trapped, o - offload failure
+
+IPv4 unicast VRF default:
+K>* 0.0.0.0/0 [0/0] via 172.20.20.1, eth0, weight 1, 02:22:35
+O   10.2.0.0/30 [110/10] is directly connected, eth1, weight 1, 02:21:55
+C>* 10.2.0.0/30 is directly connected, eth1, weight 1, 02:22:35
+L>* 10.2.0.1/32 is directly connected, eth1, weight 1, 02:22:35
+O   10.2.0.4/30 [110/10] is directly connected, eth2, weight 1, 02:21:55
+C>* 10.2.0.4/30 is directly connected, eth2, weight 1, 02:22:35
+K * 10.2.0.4/30 [0/0] is directly connected, eth2, weight 1, 02:22:35
+L>* 10.2.0.5/32 is directly connected, eth2, weight 1, 02:22:35
+O>* 10.2.0.8/30 [110/20] via 10.2.0.2, eth1, weight 1, 02:21:50
+O>* 10.2.0.12/30 [110/20] via 10.2.0.2, eth1, weight 1, 02:21:50
+O>* 10.2.0.16/30 [110/20] via 10.2.0.6, eth2, weight 1, 02:21:50
+O>* 10.2.0.20/30 [110/20] via 10.2.0.6, eth2, weight 1, 02:21:50
+O   10.2.255.1/32 [110/0] is directly connected, lo, weight 1, 02:22:35
+L * 10.2.255.1/32 is directly connected, lo, weight 1, 02:22:35
+C>* 10.2.255.1/32 is directly connected, lo, weight 1, 02:22:35
+O>* 10.2.255.2/32 [110/10] via 10.2.0.2, eth1, weight 1, 02:21:50
+O>* 10.2.255.3/32 [110/10] via 10.2.0.6, eth2, weight 1, 02:21:50
+O>* 10.2.255.4/32 [110/20] via 10.2.0.2, eth1, weight 1, 02:21:45
+  *                        via 10.2.0.6, eth2, weight 1, 02:21:45
+O>* 10.2.255.5/32 [110/20] via 10.2.0.2, eth1, weight 1, 02:21:45
+  *                        via 10.2.0.6, eth2, weight 1, 02:21:45
+C>* 172.20.20.0/24 is directly connected, eth0, weight 1, 02:22:35
+L>* 172.20.20.8/32 is directly connected, eth0, weight 1, 02:22:35
+===== LEAF1 TO LEAF2 =====
+PING 10.2.255.5 (10.2.255.5) from 10.2.255.4: 56 data bytes
+64 bytes from 10.2.255.5: seq=0 ttl=63 time=0.374 ms
+64 bytes from 10.2.255.5: seq=1 ttl=63 time=0.205 ms
+64 bytes from 10.2.255.5: seq=2 ttl=63 time=0.405 ms
+64 bytes from 10.2.255.5: seq=3 ttl=63 time=0.192 ms
+64 bytes from 10.2.255.5: seq=4 ttl=63 time=0.347 ms
+
+--- 10.2.255.5 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.192/0.304/0.405 ms
+===== LEAF1 TO BORDER =====
+PING 10.2.255.1 (10.2.255.1) from 10.2.255.4: 56 data bytes
+64 bytes from 10.2.255.1: seq=0 ttl=63 time=0.526 ms
+64 bytes from 10.2.255.1: seq=1 ttl=63 time=0.622 ms
+64 bytes from 10.2.255.1: seq=2 ttl=63 time=0.222 ms
+64 bytes from 10.2.255.1: seq=3 ttl=63 time=0.282 ms
+64 bytes from 10.2.255.1: seq=4 ttl=63 time=0.783 ms
+
+--- 10.2.255.1 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.222/0.487/0.783 ms
