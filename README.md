@@ -46,3 +46,26 @@ In active development.
 
 - [Basic eBGP Implementation](docs/bgp-basic.md)
 - [DC1 Leaf-Spine Fabric and ECMP Testing](docs/dc1-fabric.md)
+
+## Multi-Site BGP Implementation
+
+The project currently operates a unified 10-router
+network spanning two simulated data centers.
+
+- Independent OSPF routing domains
+- External BGP between AS 65001 and AS 65002
+- ECMP forwarding through redundant spine routers
+- Prefix filtering and route maps
+- Controlled route redistribution
+- 10 remote prefixes exchanged across both sites
+- 30/30 successful cross-site ping packets
+
+### Documentation
+
+- [DC1 Fabric](docs/dc1-fabric.md)
+- [DC2 Fabric](docs/dc2-fabric.md)
+- [Inter-Site BGP Architecture](docs/inter-site-bgp.md)
+- [BGP Validation Evidence](docs/validation/inter-site-bgp.txt)
+- [FRRouting Troubleshooting](docs/troubleshooting/frr-configuration-warnings.md)
+- [Project Changelog](CHANGELOG.md)
+

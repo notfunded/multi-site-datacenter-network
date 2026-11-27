@@ -50,3 +50,32 @@
 
 ### Pending
 - Persistent remediation verification after redeployment.
+
+## Milestone 5 - Inter-Site BGP - 2026-11-27
+
+### Added
+
+- Unified 10-router multi-site Containerlab topology.
+- Dedicated inter-site transit network.
+- Independent BGP autonomous systems 65001 and 65002.
+- Persistent BGP configurations and daemon settings.
+- Inbound and outbound BGP routing policies.
+- Controlled BGP-to-OSPF route redistribution.
+- Multi-site architecture documentation.
+- Raw routing and connectivity validation evidence.
+
+### Validated
+
+- Established inter-site eBGP session.
+- Five prefixes advertised and received per border.
+- Remote BGP routes installed in both routing tables.
+- Remote prefixes propagated into both OSPF domains.
+- Equal-cost internal forwarding paths.
+- 30 successful cross-site ICMP packets with zero loss.
+
+### Remaining
+
+- Border router redundancy.
+- Inter-site link redundancy.
+- Advanced routing policy and failure testing.
+- Network automation and observability.
