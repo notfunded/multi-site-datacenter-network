@@ -1,0 +1,132 @@
+Unified Multi-Site Deployment Baseline
+Fri Nov 27 20:39:46 UTC 2026
+[1m╭[0m[1m────────────────────────────────[0m[1m┬[0m[1m────────────[0m[1m┬[0m[1m────────────────────────────[0m[1m┬[0m[1m──────────────────────────────[0m[1m┬[0m[1m─────────[0m[1m┬[0m[1m───────────────────[0m[1m╮[0m
+[1m│[0m[1m            Topology            [0m[1m│[0m[1m  Lab Name  [0m[1m│[0m[1m            Name            [0m[1m│[0m[1m          Kind/Image          [0m[1m│[0m[1m  State  [0m[1m│[0m[1m   IPv4/6 Address  [0m[1m│[0m
+[1m├[0m[1m────────────────────────────────[0m[1m┼[0m[1m────────────[0m[1m┼[0m[1m────────────────────────────[0m[1m┼[0m[1m──────────────────────────────[0m[1m┼[0m[1m─────────[0m[1m┼[0m[1m───────────────────[0m[1m┤[0m
+│ topologies/multi-site.clab.yml │ multi-site │ clab-multi-site-dc1-border │ linux                        │ running │ 172.20.20.2       │
+│                                │            │                            │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::2 │
+│                                │            ├────────────────────────────┼──────────────────────────────┼─────────┼───────────────────┤
+│                                │            │ clab-multi-site-dc1-leaf1  │ linux                        │ running │ 172.20.20.7       │
+│                                │            │                            │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::7 │
+│                                │            ├────────────────────────────┼──────────────────────────────┼─────────┼───────────────────┤
+│                                │            │ clab-multi-site-dc1-leaf2  │ linux                        │ running │ 172.20.20.8       │
+│                                │            │                            │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::8 │
+│                                │            ├────────────────────────────┼──────────────────────────────┼─────────┼───────────────────┤
+│                                │            │ clab-multi-site-dc1-spine1 │ linux                        │ running │ 172.20.20.3       │
+│                                │            │                            │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::3 │
+│                                │            ├────────────────────────────┼──────────────────────────────┼─────────┼───────────────────┤
+│                                │            │ clab-multi-site-dc1-spine2 │ linux                        │ running │ 172.20.20.9       │
+│                                │            │                            │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::9 │
+│                                │            ├────────────────────────────┼──────────────────────────────┼─────────┼───────────────────┤
+│                                │            │ clab-multi-site-dc2-border │ linux                        │ running │ 172.20.20.4       │
+│                                │            │                            │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::4 │
+│                                │            ├────────────────────────────┼──────────────────────────────┼─────────┼───────────────────┤
+│                                │            │ clab-multi-site-dc2-leaf1  │ linux                        │ running │ 172.20.20.5       │
+│                                │            │                            │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::5 │
+│                                │            ├────────────────────────────┼──────────────────────────────┼─────────┼───────────────────┤
+│                                │            │ clab-multi-site-dc2-leaf2  │ linux                        │ running │ 172.20.20.10      │
+│                                │            │                            │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::a │
+│                                │            ├────────────────────────────┼──────────────────────────────┼─────────┼───────────────────┤
+│                                │            │ clab-multi-site-dc2-spine1 │ linux                        │ running │ 172.20.20.6       │
+│                                │            │                            │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::6 │
+│                                │            ├────────────────────────────┼──────────────────────────────┼─────────┼───────────────────┤
+│                                │            │ clab-multi-site-dc2-spine2 │ linux                        │ running │ 172.20.20.11      │
+│                                │            │                            │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::b │
+╰────────────────────────────────┴────────────┴────────────────────────────┴──────────────────────────────┴─────────┴───────────────────╯
+===== dc1-border =====
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.1.255.2        1 Full/DR         2m12s             38.238s 10.1.0.2        eth1:10.1.0.1                        0     0     0
+10.1.255.3        1 Full/DR         2m17s             38.238s 10.1.0.6        eth2:10.1.0.5                        0     0     0
+
+===== dc1-spine1 =====
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.1.255.1        1 Full/Backup     2m17s             38.173s 10.1.0.1        eth1:10.1.0.2                        0     0     0
+10.1.255.4        1 Full/DR         2m22s             38.298s 10.1.0.10       eth2:10.1.0.9                        0     0     0
+10.1.255.5        1 Full/DR         2m22s             37.871s 10.1.0.14       eth3:10.1.0.13                       0     0     0
+
+===== dc1-spine2 =====
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.1.255.1        1 Full/Backup     2m17s             38.121s 10.1.0.5        eth1:10.1.0.6                        0     0     0
+10.1.255.4        1 Full/DR         2m22s             38.246s 10.1.0.18       eth2:10.1.0.17                       0     0     0
+10.1.255.5        1 Full/DR         2m22s             37.819s 10.1.0.22       eth3:10.1.0.21                       0     0     0
+
+===== dc1-leaf1 =====
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.1.255.2        1 Full/Backup     2m22s             38.068s 10.1.0.9        eth1:10.1.0.10                       0     0     0
+10.1.255.3        1 Full/Backup     2m17s             38.068s 10.1.0.17       eth2:10.1.0.18                       0     0     0
+
+===== dc1-leaf2 =====
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.1.255.2        1 Full/Backup     2m22s             37.714s 10.1.0.13       eth1:10.1.0.14                       0     0     0
+10.1.255.3        1 Full/Backup     2m22s             37.714s 10.1.0.21       eth2:10.1.0.22                       0     0     0
+
+===== dc2-border =====
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.2        1 Full/DR         2m17s             37.664s 10.2.0.2        eth1:10.2.0.1                        0     0     0
+10.2.255.3        1 Full/DR         2m12s             37.664s 10.2.0.6        eth2:10.2.0.5                        0     0     0
+
+===== dc2-spine1 =====
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.1        1 Full/Backup     2m17s             37.608s 10.2.0.1        eth1:10.2.0.2                        0     0     0
+10.2.255.4        1 Full/DR         2m22s             37.548s 10.2.0.10       eth2:10.2.0.9                        0     0     0
+10.2.255.5        1 Full/DR         2m22s             37.609s 10.2.0.14       eth3:10.2.0.13                       0     0     0
+
+===== dc2-spine2 =====
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.1        1 Full/Backup     2m12s             37.553s 10.2.0.5        eth1:10.2.0.6                        0     0     0
+10.2.255.4        1 Full/DR         2m17s             37.553s 10.2.0.18       eth2:10.2.0.17                       0     0     0
+10.2.255.5        1 Full/DR         2m12s             37.553s 10.2.0.22       eth3:10.2.0.21                       0     0     0
+
+===== dc2-leaf1 =====
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.2        1 Full/Backup     2m23s             37.439s 10.2.0.9        eth1:10.2.0.10                       0     0     0
+10.2.255.3        1 Full/Backup     2m17s             37.500s 10.2.0.17       eth2:10.2.0.18                       0     0     0
+
+===== dc2-leaf2 =====
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.2        1 Full/Backup     2m22s             37.449s 10.2.0.13       eth1:10.2.0.14                       0     0     0
+10.2.255.3        1 Full/Backup     2m12s             37.450s 10.2.0.21       eth2:10.2.0.22                       0     0     0
+
+===== DC1 INTERNAL CONNECTIVITY =====
+PING 10.1.255.5 (10.1.255.5) from 10.1.255.4: 56 data bytes
+64 bytes from 10.1.255.5: seq=0 ttl=63 time=1.001 ms
+64 bytes from 10.1.255.5: seq=1 ttl=63 time=0.165 ms
+64 bytes from 10.1.255.5: seq=2 ttl=63 time=0.964 ms
+64 bytes from 10.1.255.5: seq=3 ttl=63 time=0.438 ms
+64 bytes from 10.1.255.5: seq=4 ttl=63 time=0.155 ms
+
+--- 10.1.255.5 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.155/0.544/1.001 ms
+===== DC2 INTERNAL CONNECTIVITY =====
+PING 10.2.255.5 (10.2.255.5) from 10.2.255.4: 56 data bytes
+64 bytes from 10.2.255.5: seq=0 ttl=63 time=0.518 ms
+64 bytes from 10.2.255.5: seq=1 ttl=63 time=0.997 ms
+64 bytes from 10.2.255.5: seq=2 ttl=63 time=0.293 ms
+64 bytes from 10.2.255.5: seq=3 ttl=63 time=0.251 ms
+64 bytes from 10.2.255.5: seq=4 ttl=63 time=0.279 ms
+
+--- 10.2.255.5 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.251/0.467/0.997 ms
+===== TRANSIT CONNECTIVITY =====
+PING 10.255.0.2 (10.255.0.2) from 10.255.0.1: 56 data bytes
+64 bytes from 10.255.0.2: seq=0 ttl=64 time=0.134 ms
+64 bytes from 10.255.0.2: seq=1 ttl=64 time=0.086 ms
+64 bytes from 10.255.0.2: seq=2 ttl=64 time=0.112 ms
+64 bytes from 10.255.0.2: seq=3 ttl=64 time=0.107 ms
+64 bytes from 10.255.0.2: seq=4 ttl=64 time=0.079 ms
+
+--- 10.255.0.2 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.079/0.103/0.134 ms
