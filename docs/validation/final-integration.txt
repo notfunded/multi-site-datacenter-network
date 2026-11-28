@@ -1,0 +1,337 @@
+===== FINAL INVENTORY =====
+{
+  "healthy": true,
+  "routers": 12,
+  "links": 18,
+  "ospf_adjacencies": 16
+}
+===== FINAL CONFIGURATION GENERATION =====
+{
+  "healthy": true,
+  "generated": 12,
+  "files": [
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc1-border/frr.conf",
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc1-spine1/frr.conf",
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc1-spine2/frr.conf",
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc1-leaf1/frr.conf",
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc1-leaf2/frr.conf",
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc1-border2/frr.conf",
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc2-border/frr.conf",
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc2-spine1/frr.conf",
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc2-spine2/frr.conf",
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc2-leaf1/frr.conf",
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc2-leaf2/frr.conf",
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc2-border2/frr.conf"
+  ]
+}
+===== FINAL REGRESSION TESTS =====
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-8.3.5, pluggy-1.7.0 -- /home/ubuntu/projects/dc-network-lab/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/ubuntu/projects/dc-network-lab
+collecting ... collected 15 items
+
+tests/test_automation.py::test_inventory_health PASSED                   [  6%]
+tests/test_automation.py::test_inventory_dimensions[routers-12] PASSED   [ 13%]
+tests/test_automation.py::test_inventory_dimensions[links-18] PASSED     [ 20%]
+tests/test_automation.py::test_inventory_dimensions[ospf_adjacencies-16] PASSED [ 26%]
+tests/test_automation.py::test_generated_count PASSED                    [ 33%]
+tests/test_automation.py::test_generated_files_exist PASSED              [ 40%]
+tests/test_automation.py::test_unique_router_configs PASSED              [ 46%]
+tests/test_automation.py::test_all_configs_have_ospf PASSED              [ 53%]
+tests/test_automation.py::test_border_bgp_configs PASSED                 [ 60%]
+tests/test_automation.py::test_non_border_configs PASSED                 [ 66%]
+tests/test_automation.py::test_deterministic_generation PASSED           [ 73%]
+tests/test_automation.py::test_saved_final_health PASSED                 [ 80%]
+tests/test_automation.py::test_saved_failure_evidence[leaf] PASSED       [ 86%]
+tests/test_automation.py::test_saved_failure_evidence[transit] PASSED    [ 93%]
+tests/test_automation.py::test_backup_comparison_evidence PASSED         [100%]
+
+============================== 15 passed in 0.18s ==============================
+===== PYTHON COMPILATION =====
+===== LIVE NETWORK HEALTH =====
+{
+  "timestamp": "2026-11-28T17:06:11.258183+00:00",
+  "healthy": true,
+  "nodes": [
+    {
+      "node": "dc1-border",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 1,
+      "bgp_expected": 1,
+      "ospf_expected": 2,
+      "bgp_peers": {
+        "10.255.0.2": {
+          "established": true,
+          "received": 6,
+          "sent": 6,
+          "in_queue": 0,
+          "out_queue": 0
+        }
+      }
+    },
+    {
+      "node": "dc1-spine1",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 4,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 4
+    },
+    {
+      "node": "dc1-spine2",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 4,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 4
+    },
+    {
+      "node": "dc1-leaf1",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 2
+    },
+    {
+      "node": "dc1-leaf2",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 2
+    },
+    {
+      "node": "dc1-border2",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 1,
+      "bgp_expected": 1,
+      "ospf_expected": 2,
+      "bgp_peers": {
+        "10.255.0.6": {
+          "established": true,
+          "received": 6,
+          "sent": 6,
+          "in_queue": 0,
+          "out_queue": 0
+        }
+      }
+    },
+    {
+      "node": "dc2-border",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 1,
+      "bgp_expected": 1,
+      "ospf_expected": 2,
+      "bgp_peers": {
+        "10.255.0.1": {
+          "established": true,
+          "received": 6,
+          "sent": 6,
+          "in_queue": 0,
+          "out_queue": 0
+        }
+      }
+    },
+    {
+      "node": "dc2-spine1",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 4,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 4
+    },
+    {
+      "node": "dc2-spine2",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 4,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 4
+    },
+    {
+      "node": "dc2-leaf1",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 2
+    },
+    {
+      "node": "dc2-leaf2",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 2
+    },
+    {
+      "node": "dc2-border2",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 1,
+      "bgp_expected": 1,
+      "ospf_expected": 2,
+      "bgp_peers": {
+        "10.255.0.5": {
+          "established": true,
+          "received": 6,
+          "sent": 6,
+          "in_queue": 0,
+          "out_queue": 0
+        }
+      }
+    }
+  ],
+  "probes": [
+    {
+      "source": "dc1-leaf1",
+      "source_ip": "10.1.255.4",
+      "destination": "10.2.255.5",
+      "sent": 5,
+      "received": 5,
+      "loss_percent": 0.0,
+      "healthy": true
+    },
+    {
+      "source": "dc2-leaf1",
+      "source_ip": "10.2.255.4",
+      "destination": "10.1.255.5",
+      "sent": 5,
+      "received": 5,
+      "loss_percent": 0.0,
+      "healthy": true
+    }
+  ]
+}
+===== MONITORING METRICS =====
+# TYPE netlab_collection_success gauge
+netlab_collection_success 1
+# TYPE netlab_network_healthy gauge
+netlab_network_healthy 1
+netlab_router_count 12
+netlab_healthy_router_count 12
+netlab_ospf_adjacencies 16.0
+netlab_bgp_sessions 2.0
+netlab_router_healthy{node="dc1-border"} 1
+netlab_ospf_full{node="dc1-border"} 2
+netlab_ospf_expected{node="dc1-border"} 2
+netlab_bgp_established{node="dc1-border"} 1
+netlab_bgp_expected{node="dc1-border"} 1
+netlab_bgp_peer_up{node="dc1-border",peer="10.255.0.2"} 1
+netlab_bgp_prefixes_received{node="dc1-border",peer="10.255.0.2"} 6
+netlab_bgp_prefixes_sent{node="dc1-border",peer="10.255.0.2"} 6
+netlab_bgp_in_queue{node="dc1-border",peer="10.255.0.2"} 0
+netlab_bgp_out_queue{node="dc1-border",peer="10.255.0.2"} 0
+netlab_router_healthy{node="dc1-spine1"} 1
+netlab_ospf_full{node="dc1-spine1"} 4
+netlab_ospf_expected{node="dc1-spine1"} 4
+netlab_bgp_established{node="dc1-spine1"} 0
+netlab_bgp_expected{node="dc1-spine1"} 0
+netlab_router_healthy{node="dc1-spine2"} 1
+netlab_ospf_full{node="dc1-spine2"} 4
+netlab_ospf_expected{node="dc1-spine2"} 4
+netlab_bgp_established{node="dc1-spine2"} 0
+netlab_bgp_expected{node="dc1-spine2"} 0
+netlab_router_healthy{node="dc1-leaf1"} 1
+netlab_ospf_full{node="dc1-leaf1"} 2
+netlab_ospf_expected{node="dc1-leaf1"} 2
+netlab_bgp_established{node="dc1-leaf1"} 0
+netlab_bgp_expected{node="dc1-leaf1"} 0
+netlab_router_healthy{node="dc1-leaf2"} 1
+netlab_ospf_full{node="dc1-leaf2"} 2
+netlab_ospf_expected{node="dc1-leaf2"} 2
+netlab_bgp_established{node="dc1-leaf2"} 0
+netlab_bgp_expected{node="dc1-leaf2"} 0
+netlab_router_healthy{node="dc1-border2"} 1
+netlab_ospf_full{node="dc1-border2"} 2
+netlab_ospf_expected{node="dc1-border2"} 2
+netlab_bgp_established{node="dc1-border2"} 1
+netlab_bgp_expected{node="dc1-border2"} 1
+netlab_bgp_peer_up{node="dc1-border2",peer="10.255.0.6"} 1
+netlab_bgp_prefixes_received{node="dc1-border2",peer="10.255.0.6"} 6
+netlab_bgp_prefixes_sent{node="dc1-border2",peer="10.255.0.6"} 6
+netlab_bgp_in_queue{node="dc1-border2",peer="10.255.0.6"} 0
+netlab_bgp_out_queue{node="dc1-border2",peer="10.255.0.6"} 0
+netlab_router_healthy{node="dc2-border"} 1
+netlab_ospf_full{node="dc2-border"} 2
+netlab_ospf_expected{node="dc2-border"} 2
+netlab_bgp_established{node="dc2-border"} 1
+netlab_bgp_expected{node="dc2-border"} 1
+netlab_bgp_peer_up{node="dc2-border",peer="10.255.0.1"} 1
+netlab_bgp_prefixes_received{node="dc2-border",peer="10.255.0.1"} 6
+netlab_bgp_prefixes_sent{node="dc2-border",peer="10.255.0.1"} 6
+netlab_bgp_in_queue{node="dc2-border",peer="10.255.0.1"} 0
+netlab_bgp_out_queue{node="dc2-border",peer="10.255.0.1"} 0
+netlab_router_healthy{node="dc2-spine1"} 1
+netlab_ospf_full{node="dc2-spine1"} 4
+netlab_ospf_expected{node="dc2-spine1"} 4
+netlab_bgp_established{node="dc2-spine1"} 0
+netlab_bgp_expected{node="dc2-spine1"} 0
+netlab_router_healthy{node="dc2-spine2"} 1
+netlab_ospf_full{node="dc2-spine2"} 4
+netlab_ospf_expected{node="dc2-spine2"} 4
+netlab_bgp_established{node="dc2-spine2"} 0
+netlab_bgp_expected{node="dc2-spine2"} 0
+netlab_router_healthy{node="dc2-leaf1"} 1
+netlab_ospf_full{node="dc2-leaf1"} 2
+netlab_ospf_expected{node="dc2-leaf1"} 2
+netlab_bgp_established{node="dc2-leaf1"} 0
+netlab_bgp_expected{node="dc2-leaf1"} 0
+netlab_router_healthy{node="dc2-leaf2"} 1
+netlab_ospf_full{node="dc2-leaf2"} 2
+netlab_ospf_expected{node="dc2-leaf2"} 2
+netlab_bgp_established{node="dc2-leaf2"} 0
+netlab_bgp_expected{node="dc2-leaf2"} 0
+netlab_router_healthy{node="dc2-border2"} 1
+netlab_ospf_full{node="dc2-border2"} 2
+netlab_ospf_expected{node="dc2-border2"} 2
+netlab_bgp_established{node="dc2-border2"} 1
+netlab_bgp_expected{node="dc2-border2"} 1
+netlab_bgp_peer_up{node="dc2-border2",peer="10.255.0.5"} 1
+netlab_bgp_prefixes_received{node="dc2-border2",peer="10.255.0.5"} 6
+netlab_bgp_prefixes_sent{node="dc2-border2",peer="10.255.0.5"} 6
+netlab_bgp_in_queue{node="dc2-border2",peer="10.255.0.5"} 0
+netlab_bgp_out_queue{node="dc2-border2",peer="10.255.0.5"} 0
+netlab_probe_loss_percent{source="dc1-leaf1",destination="10.2.255.5"} 0.0
+netlab_probe_healthy{source="dc1-leaf1",destination="10.2.255.5"} 1
+netlab_probe_loss_percent{source="dc2-leaf1",destination="10.1.255.5"} 0.0
+netlab_probe_healthy{source="dc2-leaf1",destination="10.1.255.5"} 1
+netlab_collection_duration_seconds 2.562
+===== PROMETHEUS CONFIGURATION =====
+Checking /etc/prometheus/prometheus.yml
+  SUCCESS: 1 rule files found
+ SUCCESS: /etc/prometheus/prometheus.yml is valid prometheus config file syntax
+
+Checking /etc/prometheus/alerts.yml
+  SUCCESS: 6 rules found
+
+===== ACTIVE ALERTS =====
+{
+    "status": "success",
+    "data": {
+        "alerts": []
+    }
+}
+===== GRAFANA DASHBOARD =====
+Multi-Site Data Center Network
+Panels: 12
+===== DOCUMENTATION LINK AUDIT =====
+All local README links resolve.
+===== FINAL INTEGRATION PASSED =====

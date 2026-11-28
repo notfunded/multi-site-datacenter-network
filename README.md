@@ -1,130 +1,205 @@
-# Multi-Site Data Center Network Lab
+# Multi-Site Data Center Network
 
-## Overview
-I am building this hands-on network engineering project focused on
-designing, deploying, and automating a redundant
-multi-site data center network.
+![Network CI](https://github.com/notfunded/multi-site-datacenter-network/actions/workflows/network-ci.yml/badge.svg)
 
-## Planned Features
-- BGP and OSPF dynamic routing
-- Leaf-spine architecture
-- Route filtering and routing policies
-- ECMP and network redundancy
-- Failure simulation and convergence testing
-- Python network automation
-- Network monitoring and observability
+A reproducible network engineering lab implementing
+redundant multi-site data center routing, BGP traffic
+engineering, Python automation, continuous integration
+and network observability.
 
-## Technology Stack
-- Ubuntu 24.04 LTS
+Built using Containerlab, FRRouting, Linux, Python,
+Docker, Pytest, GitHub Actions, Prometheus and Grafana.
+
+## Project at a glance
+
+| Metric | Result |
+|---|---|
+| Data center sites | 2 |
+| Routers in primary network | 12 |
+| Network links | 18 |
+| OSPF adjacencies | 16 |
+| Inter-site eBGP sessions | 2 |
+| Additional BGP policy routers | 3 |
+| Automated regression tests | 15 |
+| Grafana dashboard panels | 12 |
+| Prometheus alert rules | 6 |
+
+## Architecture
+
+```mermaid
+flowchart LR
+    subgraph DC1["DC1 - AS65001"]
+        L1[2 Leaf Routers]
+        S1[2 Spine Routers]
+        B1[Border 1]
+        B2[Border 2]
+        L1 <-->|ECMP| S1
+        S1 --- B1
+        S1 --- B2
+    end
+
+    subgraph DC2["DC2 - AS65002"]
+        L2[2 Leaf Routers]
+        S2[2 Spine Routers]
+        B3[Border 1]
+        B4[Border 2]
+        L2 <-->|ECMP| S2
+        S2 --- B3
+        S2 --- B4
+    end
+
+    B1 <-->|Primary eBGP| B3
+    B2 <-->|Secondary eBGP| B4
+```
+
+See [full architecture](docs/architecture.md)
+and [addressing reference](docs/addressing.md).
+
+## Engineering capabilities
+
+### Routing and traffic engineering
+
+- Redundant leaf-spine network architecture
+- Independent OSPF routing domains
+- Inter-site eBGP and filtered redistribution
+- Equal-cost multipath forwarding
+- BGP prefix lists and route maps
+- Local preference, AS-path prepending and MED
+- BGP communities and community-based routing
+- Route summarization
+- Maximum-prefix enforcement
+- Unauthorized route rejection
+
+### Network automation
+
+- Structured JSON network inventory
+- Deterministic FRR configuration generation
+- Automated routing protocol health checks
+- Configuration backups and SHA-256 comparison
+- Controlled failure injection and recovery verification
+- Structured JSON validation reports
+
+### CI and observability
+
+- Pytest regression suite
+- GitHub Actions continuous integration
+- Custom Python Prometheus metrics exporter
+- Provisioned 12-panel Grafana dashboard
+- Six Prometheus alert rules
+- Live monitoring failure and recovery validation
+
+## Verified engineering results
+
+| Experiment | Observed result |
+|---|---|
+| Baseline network health | 12/12 healthy routers |
+| Automated leaf failure | 40/40 probes delivered |
+| Automated transit failure | 40/40 probes delivered |
+| Border isolation experiments | 597/600 probes delivered |
+| Link failure experiments | 298/300 probes delivered |
+| Unauthorized route advertisement | Rejected |
+| Maximum-prefix violation | Session protection triggered |
+| Configuration generation | 12/12 configurations validated |
+| Local regression suite | 15/15 passed |
+| Monitoring failure experiment | 5 firing alert instances |
+| Monitoring recovery | All alerts cleared |
+
+Results are specific to the documented lab experiments.
+Sampled packet delivery is not a production availability
+guarantee or an exact measurement of convergence time.
+
+## Quick start
+
+Requirements:
+
+- Linux host or virtual machine
 - Docker
 - Containerlab
-- FRRouting 10.4.1
-- Python
-- Wireshark
-- Prometheus
-- Grafana
+- Python 3.12
+- Git
+- Sufficient privileges to deploy virtual networking
 
-## Development Environment
-- Apple Silicon Mac (16 GB RAM)
-- Multipass virtualization
-- 4 vCPUs, 6 GB RAM, 40 GB virtual disk
+Clone the repository:
 
-## Project Roadmap
-- [x] Phase 1: Environment setup
-- [x] Phase 2: Basic BGP implementation
-- [ ] Phase 3: Multi-site network architecture
-- [ ] Phase 4: Advanced routing and redundancy
-- [ ] Phase 5: Failure and convergence testing
-- [ ] Phase 6: Python network automation
-- [ ] Phase 7: Monitoring and observability
-- [ ] Phase 8: Final documentation
+    git clone https://github.com/notfunded/multi-site-datacenter-network.git
+    cd multi-site-datacenter-network
 
-## Status
-In active development.
+Deploy the primary network:
 
-## Implemented Labs
+    sudo containerlab deploy -t topologies/multi-site-redundant.clab.yml
 
-- [Basic eBGP Implementation](docs/bgp-basic.md)
-- [DC1 Leaf-Spine Fabric and ECMP Testing](docs/dc1-fabric.md)
+Allow routing protocols to establish, then validate:
 
-## Multi-Site BGP Implementation
+    python3 -m automation.cli inventory
+    sudo python3 -m automation.cli health
 
-The project currently operates a unified 10-router
-network spanning two simulated data centers.
+Generate configurations:
 
-- Independent OSPF routing domains
-- External BGP between AS 65001 and AS 65002
-- ECMP forwarding through redundant spine routers
-- Prefix filtering and route maps
-- Controlled route redistribution
-- 10 remote prefixes exchanged across both sites
-- 30/30 successful cross-site ping packets
+    python3 -m automation.cli generate
 
-### Documentation
+Run regression tests:
 
-- [DC1 Fabric](docs/dc1-fabric.md)
-- [DC2 Fabric](docs/dc2-fabric.md)
-- [Inter-Site BGP Architecture](docs/inter-site-bgp.md)
-- [BGP Validation Evidence](docs/validation/inter-site-bgp.txt)
-- [FRRouting Troubleshooting](docs/troubleshooting/frr-configuration-warnings.md)
-- [Project Changelog](CHANGELOG.md)
+    python3 -m venv .venv
+    .venv/bin/pip install -r requirements-dev.txt
+    .venv/bin/python -m pytest tests -v
 
+Start monitoring:
 
-## Redundant Multi-Site Architecture
+    sudo bash monitoring/start.sh
 
-The expanded network contains 12 routers and
-18 links across two independent OSPF domains
-connected through redundant eBGP transit links.
+Monitoring services are bound to the Linux host
+loopback interface.
 
-Border isolation testing achieved 597 of 600
-successful ICMP probes (99.5% delivery).
+Stop monitoring:
 
-- [Architecture](docs/redundant-architecture.md)
-- [Failure testing](docs/failure-testing.md)
-- [Troubleshooting](docs/troubleshooting/container-restart-recovery.md)
+    sudo bash monitoring/stop.sh
 
-## BGP Routing Policy and Packet Analysis
+Destroy the network when no longer needed:
 
-- Exact-match BGP prefix filtering
-- Inbound and outbound route maps
-- BGP community tagging across both sites
-- Successful unauthorized route rejection
-- TCP port 179 and BGP keepalive analysis
-- Zero packet loss during post-test validation
+    sudo containerlab destroy -t topologies/multi-site-redundant.clab.yml --cleanup
 
-### Documentation
+## Documentation
 
-- [Routing policy](docs/routing-policy.md)
-- [Packet analysis](docs/packet-analysis.md)
+| Document | Description |
+|---|---|
+| [Architecture](docs/architecture.md) | Network and system diagrams |
+| [Addressing](docs/addressing.md) | Router and interface inventory |
+| [Redundant architecture](docs/redundant-architecture.md) | Design and implementation |
+| [Inter-site BGP](docs/inter-site-bgp.md) | Routing and redistribution |
+| [Routing policy](docs/routing-policy.md) | Filtering and route security |
+| [BGP traffic engineering](docs/bgp-traffic-engineering.md) | Advanced policy experiments |
+| [Packet analysis](docs/packet-analysis.md) | Protocol capture analysis |
+| [Failure testing](docs/failure-testing.md) | Resiliency experiments |
+| [Spine failure analysis](docs/spine-failure-analysis.md) | Observed restoration behavior |
+| [Automation](docs/network-automation.md) | Python toolkit |
+| [Continuous integration](docs/continuous-integration.md) | Automated validation |
+| [Observability](docs/observability.md) | Metrics, dashboards and alerts |
+| [Validation evidence](docs/validation/) | Recorded test outputs |
+| [Troubleshooting](docs/troubleshooting/) | Diagnosed operational issues |
+| [Project history](docs/project-history.md) | Earlier implementation stages |
+| [Changelog](CHANGELOG.md) | Development history |
 
-## Independent BGP Traffic Engineering Lab
+## Repository structure
 
-A three-router FRRouting topology demonstrates
-competing BGP paths, local preference, AS-path
-prepending, MED, and equal-cost multipath routing.
+    automation/    Python toolkit and network inventory
+    configs/       FRRouting configurations
+    topologies/    Containerlab topology definitions
+    monitoring/    Exporter, Prometheus and Grafana
+    tests/         Automated regression tests
+    docs/          Architecture and engineering evidence
+    .github/       Continuous integration workflow
 
-- [Traffic engineering documentation](docs/bgp-traffic-engineering.md)
-- [Topology](topologies/bgp-policy.clab.yml)
-- [Validation evidence](docs/validation/)
+## Known limitations
 
-## Network Automation
+- Virtual lab rather than production infrastructure.
+- Container restart recovery can require topology redeployment.
+- A spine restoration experiment exhibited transient packet loss.
+- Recovery polling does not measure exact forwarding convergence.
+- Hosted CI performs offline validation, not live network deployment.
+- Generated configurations are syntax-validated but not
+  automatically applied to the running network.
+- Alertmanager notification delivery is not configured.
+- The monitoring stack uses privileged local Docker access.
 
-The Python automation toolkit provides inventory
-validation, FRR configuration generation, operational
-health checks, configuration backups and controlled
-network failure testing.
-
-- [Automation documentation](docs/network-automation.md)
-- [Network inventory](automation/inventory/network.json)
-- [Automation source code](automation/)
-
-## Continuous Integration and Observability
-
-The project includes a GitHub Actions CI workflow,
-Pytest regression tests, a custom Prometheus exporter,
-network alerting rules and a provisioned Grafana
-dashboard.
-
-- [Continuous integration](docs/continuous-integration.md)
-- [Network observability](docs/observability.md)
-- [Automation toolkit](docs/network-automation.md)
+These limitations are documented to distinguish
+verified behavior from assumptions.

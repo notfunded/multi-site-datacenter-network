@@ -130,3 +130,13 @@
 - Added Prometheus collection and alerting rules.
 - Added a reproducible 12-panel Grafana dashboard.
 - Added monitoring and CI documentation.
+
+## Portfolio completion
+
+- Added complete network architecture diagrams.
+- Added inventory-derived addressing documentation.
+- Added reproducible monitoring startup and shutdown scripts.
+- Consolidated engineering results in the project README.
+- Preserved previous implementation documentation.
+- Completed final integration validation.
+- Documented known limitations and operational tradeoffs.
