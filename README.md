@@ -117,3 +117,14 @@ network failure testing.
 - [Automation documentation](docs/network-automation.md)
 - [Network inventory](automation/inventory/network.json)
 - [Automation source code](automation/)
+
+## Continuous Integration and Observability
+
+The project includes a GitHub Actions CI workflow,
+Pytest regression tests, a custom Prometheus exporter,
+network alerting rules and a provisioned Grafana
+dashboard.
+
+- [Continuous integration](docs/continuous-integration.md)
+- [Network observability](docs/observability.md)
+- [Automation toolkit](docs/network-automation.md)

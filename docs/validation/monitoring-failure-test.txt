@@ -1,0 +1,587 @@
+===== BASELINE METRICS =====
+{
+    "status": "success",
+    "data": {
+        "resultType": "vector",
+        "result": [
+            {
+                "metric": {
+                    "__name__": "netlab_network_healthy",
+                    "instance": "127.0.0.1:9105",
+                    "job": "multi-site-network"
+                },
+                "value": [
+                    1795885211.828,
+                    "1"
+                ]
+            }
+        ]
+    }
+}
+{
+    "status": "success",
+    "data": {
+        "resultType": "vector",
+        "result": [
+            {
+                "metric": {
+                    "__name__": "netlab_ospf_adjacencies",
+                    "instance": "127.0.0.1:9105",
+                    "job": "multi-site-network"
+                },
+                "value": [
+                    1795885211.859,
+                    "16"
+                ]
+            }
+        ]
+    }
+}
+{
+    "status": "success",
+    "data": {
+        "resultType": "vector",
+        "result": [
+            {
+                "metric": {
+                    "__name__": "netlab_bgp_sessions",
+                    "instance": "127.0.0.1:9105",
+                    "job": "multi-site-network"
+                },
+                "value": [
+                    1795885211.883,
+                    "2"
+                ]
+            }
+        ]
+    }
+}
+===== INJECTING LEAF UPLINK FAILURE =====
+Waiting 100 seconds for monitoring and alerts...
+===== DEGRADED NETWORK METRICS =====
+{
+    "status": "success",
+    "data": {
+        "resultType": "vector",
+        "result": [
+            {
+                "metric": {
+                    "__name__": "netlab_network_healthy",
+                    "instance": "127.0.0.1:9105",
+                    "job": "multi-site-network"
+                },
+                "value": [
+                    1795885312.119,
+                    "0"
+                ]
+            }
+        ]
+    }
+}
+{
+    "status": "success",
+    "data": {
+        "resultType": "vector",
+        "result": [
+            {
+                "metric": {
+                    "__name__": "netlab_ospf_adjacencies",
+                    "instance": "127.0.0.1:9105",
+                    "job": "multi-site-network"
+                },
+                "value": [
+                    1795885312.187,
+                    "15"
+                ]
+            }
+        ]
+    }
+}
+{
+    "status": "success",
+    "data": {
+        "resultType": "vector",
+        "result": [
+            {
+                "metric": {
+                    "__name__": "netlab_router_healthy",
+                    "instance": "127.0.0.1:9105",
+                    "job": "multi-site-network",
+                    "node": "dc1-border"
+                },
+                "value": [
+                    1795885312.213,
+                    "1"
+                ]
+            },
+            {
+                "metric": {
+                    "__name__": "netlab_router_healthy",
+                    "instance": "127.0.0.1:9105",
+                    "job": "multi-site-network",
+                    "node": "dc1-spine1"
+                },
+                "value": [
+                    1795885312.213,
+                    "0"
+                ]
+            },
+            {
+                "metric": {
+                    "__name__": "netlab_router_healthy",
+                    "instance": "127.0.0.1:9105",
+                    "job": "multi-site-network",
+                    "node": "dc1-spine2"
+                },
+                "value": [
+                    1795885312.213,
+                    "1"
+                ]
+            },
+            {
+                "metric": {
+                    "__name__": "netlab_router_healthy",
+                    "instance": "127.0.0.1:9105",
+                    "job": "multi-site-network",
+                    "node": "dc1-leaf1"
+                },
+                "value": [
+                    1795885312.213,
+                    "0"
+                ]
+            },
+            {
+                "metric": {
+                    "__name__": "netlab_router_healthy",
+                    "instance": "127.0.0.1:9105",
+                    "job": "multi-site-network",
+                    "node": "dc1-leaf2"
+                },
+                "value": [
+                    1795885312.213,
+                    "1"
+                ]
+            },
+            {
+                "metric": {
+                    "__name__": "netlab_router_healthy",
+                    "instance": "127.0.0.1:9105",
+                    "job": "multi-site-network",
+                    "node": "dc1-border2"
+                },
+                "value": [
+                    1795885312.213,
+                    "1"
+                ]
+            },
+            {
+                "metric": {
+                    "__name__": "netlab_router_healthy",
+                    "instance": "127.0.0.1:9105",
+                    "job": "multi-site-network",
+                    "node": "dc2-border"
+                },
+                "value": [
+                    1795885312.213,
+                    "1"
+                ]
+            },
+            {
+                "metric": {
+                    "__name__": "netlab_router_healthy",
+                    "instance": "127.0.0.1:9105",
+                    "job": "multi-site-network",
+                    "node": "dc2-spine1"
+                },
+                "value": [
+                    1795885312.213,
+                    "1"
+                ]
+            },
+            {
+                "metric": {
+                    "__name__": "netlab_router_healthy",
+                    "instance": "127.0.0.1:9105",
+                    "job": "multi-site-network",
+                    "node": "dc2-spine2"
+                },
+                "value": [
+                    1795885312.213,
+                    "1"
+                ]
+            },
+            {
+                "metric": {
+                    "__name__": "netlab_router_healthy",
+                    "instance": "127.0.0.1:9105",
+                    "job": "multi-site-network",
+                    "node": "dc2-leaf1"
+                },
+                "value": [
+                    1795885312.213,
+                    "1"
+                ]
+            },
+            {
+                "metric": {
+                    "__name__": "netlab_router_healthy",
+                    "instance": "127.0.0.1:9105",
+                    "job": "multi-site-network",
+                    "node": "dc2-leaf2"
+                },
+                "value": [
+                    1795885312.213,
+                    "1"
+                ]
+            },
+            {
+                "metric": {
+                    "__name__": "netlab_router_healthy",
+                    "instance": "127.0.0.1:9105",
+                    "job": "multi-site-network",
+                    "node": "dc2-border2"
+                },
+                "value": [
+                    1795885312.213,
+                    "1"
+                ]
+            }
+        ]
+    }
+}
+===== ACTIVE ALERTS =====
+{
+    "status": "success",
+    "data": {
+        "alerts": [
+            {
+                "labels": {
+                    "alertname": "NetworkDegraded",
+                    "instance": "127.0.0.1:9105",
+                    "job": "multi-site-network",
+                    "severity": "critical"
+                },
+                "annotations": {
+                    "summary": "Multi-site network is degraded"
+                },
+                "state": "firing",
+                "activeAt": "2026-11-28T17:00:44.858267917Z",
+                "value": "0e+00"
+            },
+            {
+                "labels": {
+                    "alertname": "RouterUnhealthy",
+                    "instance": "127.0.0.1:9105",
+                    "job": "multi-site-network",
+                    "node": "dc1-spine1",
+                    "severity": "critical"
+                },
+                "annotations": {
+                    "summary": "Router dc1-spine1 is unhealthy"
+                },
+                "state": "firing",
+                "activeAt": "2026-11-28T17:00:44.858267917Z",
+                "value": "0e+00"
+            },
+            {
+                "labels": {
+                    "alertname": "RouterUnhealthy",
+                    "instance": "127.0.0.1:9105",
+                    "job": "multi-site-network",
+                    "node": "dc1-leaf1",
+                    "severity": "critical"
+                },
+                "annotations": {
+                    "summary": "Router dc1-leaf1 is unhealthy"
+                },
+                "state": "firing",
+                "activeAt": "2026-11-28T17:00:44.858267917Z",
+                "value": "0e+00"
+            },
+            {
+                "labels": {
+                    "alertname": "OSPFAdjacencyLost",
+                    "instance": "127.0.0.1:9105",
+                    "job": "multi-site-network",
+                    "node": "dc1-leaf1",
+                    "severity": "warning"
+                },
+                "annotations": {
+                    "summary": "OSPF adjacency missing on dc1-leaf1"
+                },
+                "state": "firing",
+                "activeAt": "2026-11-28T17:00:44.858267917Z",
+                "value": "1e+00"
+            },
+            {
+                "labels": {
+                    "alertname": "OSPFAdjacencyLost",
+                    "instance": "127.0.0.1:9105",
+                    "job": "multi-site-network",
+                    "node": "dc1-spine1",
+                    "severity": "warning"
+                },
+                "annotations": {
+                    "summary": "OSPF adjacency missing on dc1-spine1"
+                },
+                "state": "firing",
+                "activeAt": "2026-11-28T17:00:44.858267917Z",
+                "value": "3e+00"
+            }
+        ]
+    }
+}
+===== VERIFYING REDUNDANT CONNECTIVITY =====
+PING 10.2.255.5 (10.2.255.5) from 10.1.255.4: 56 data bytes
+64 bytes from 10.2.255.5: seq=0 ttl=60 time=0.348 ms
+64 bytes from 10.2.255.5: seq=1 ttl=60 time=0.574 ms
+64 bytes from 10.2.255.5: seq=2 ttl=60 time=0.188 ms
+64 bytes from 10.2.255.5: seq=3 ttl=60 time=0.201 ms
+64 bytes from 10.2.255.5: seq=4 ttl=60 time=0.337 ms
+64 bytes from 10.2.255.5: seq=5 ttl=60 time=0.420 ms
+64 bytes from 10.2.255.5: seq=6 ttl=60 time=0.587 ms
+64 bytes from 10.2.255.5: seq=7 ttl=60 time=0.294 ms
+64 bytes from 10.2.255.5: seq=8 ttl=60 time=0.277 ms
+64 bytes from 10.2.255.5: seq=9 ttl=60 time=0.229 ms
+
+--- 10.2.255.5 ping statistics ---
+10 packets transmitted, 10 packets received, 0% packet loss
+round-trip min/avg/max = 0.188/0.345/0.587 ms
+===== RESTORING INTERFACE =====
+===== RECOVERED METRICS =====
+{
+    "status": "success",
+    "data": {
+        "resultType": "vector",
+        "result": [
+            {
+                "metric": {
+                    "__name__": "netlab_network_healthy",
+                    "instance": "127.0.0.1:9105",
+                    "job": "multi-site-network"
+                },
+                "value": [
+                    1795885421.83,
+                    "1"
+                ]
+            }
+        ]
+    }
+}
+{
+    "status": "success",
+    "data": {
+        "resultType": "vector",
+        "result": [
+            {
+                "metric": {
+                    "__name__": "netlab_ospf_adjacencies",
+                    "instance": "127.0.0.1:9105",
+                    "job": "multi-site-network"
+                },
+                "value": [
+                    1795885421.858,
+                    "16"
+                ]
+            }
+        ]
+    }
+}
+{
+    "status": "success",
+    "data": {
+        "resultType": "vector",
+        "result": [
+            {
+                "metric": {
+                    "__name__": "netlab_bgp_sessions",
+                    "instance": "127.0.0.1:9105",
+                    "job": "multi-site-network"
+                },
+                "value": [
+                    1795885421.881,
+                    "2"
+                ]
+            }
+        ]
+    }
+}
+===== POST-RECOVERY ALERTS =====
+{
+    "status": "success",
+    "data": {
+        "alerts": []
+    }
+}
+===== FINAL LIVE HEALTH =====
+{
+  "timestamp": "2026-11-28T17:03:44.274832+00:00",
+  "healthy": true,
+  "nodes": [
+    {
+      "node": "dc1-border",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 1,
+      "bgp_expected": 1,
+      "ospf_expected": 2,
+      "bgp_peers": {
+        "10.255.0.2": {
+          "established": true,
+          "received": 6,
+          "sent": 6,
+          "in_queue": 0,
+          "out_queue": 0
+        }
+      }
+    },
+    {
+      "node": "dc1-spine1",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 4,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 4
+    },
+    {
+      "node": "dc1-spine2",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 4,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 4
+    },
+    {
+      "node": "dc1-leaf1",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 2
+    },
+    {
+      "node": "dc1-leaf2",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 2
+    },
+    {
+      "node": "dc1-border2",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 1,
+      "bgp_expected": 1,
+      "ospf_expected": 2,
+      "bgp_peers": {
+        "10.255.0.6": {
+          "established": true,
+          "received": 6,
+          "sent": 6,
+          "in_queue": 0,
+          "out_queue": 0
+        }
+      }
+    },
+    {
+      "node": "dc2-border",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 1,
+      "bgp_expected": 1,
+      "ospf_expected": 2,
+      "bgp_peers": {
+        "10.255.0.1": {
+          "established": true,
+          "received": 6,
+          "sent": 6,
+          "in_queue": 0,
+          "out_queue": 0
+        }
+      }
+    },
+    {
+      "node": "dc2-spine1",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 4,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 4
+    },
+    {
+      "node": "dc2-spine2",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 4,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 4
+    },
+    {
+      "node": "dc2-leaf1",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 2
+    },
+    {
+      "node": "dc2-leaf2",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 2
+    },
+    {
+      "node": "dc2-border2",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 1,
+      "bgp_expected": 1,
+      "ospf_expected": 2,
+      "bgp_peers": {
+        "10.255.0.5": {
+          "established": true,
+          "received": 6,
+          "sent": 6,
+          "in_queue": 0,
+          "out_queue": 0
+        }
+      }
+    }
+  ],
+  "probes": [
+    {
+      "source": "dc1-leaf1",
+      "source_ip": "10.1.255.4",
+      "destination": "10.2.255.5",
+      "sent": 5,
+      "received": 5,
+      "loss_percent": 0.0,
+      "healthy": true
+    },
+    {
+      "source": "dc2-leaf1",
+      "source_ip": "10.2.255.4",
+      "destination": "10.1.255.5",
+      "sent": 5,
+      "received": 5,
+      "loss_percent": 0.0,
+      "healthy": true
+    }
+  ]
+}
+===== MONITORING EXPERIMENT COMPLETE =====

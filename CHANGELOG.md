@@ -121,3 +121,12 @@
 - Added controlled interface failure and recovery testing.
 - Created a unified Python command-line interface.
 - Detected degraded OSPF redundancy during live validation.
+
+## CI/CD and observability
+
+- Added automated Pytest regression coverage.
+- Added GitHub Actions continuous integration.
+- Implemented a custom network metrics exporter.
+- Added Prometheus collection and alerting rules.
+- Added a reproducible 12-panel Grafana dashboard.
+- Added monitoring and CI documentation.

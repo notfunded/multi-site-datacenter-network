@@ -1,0 +1,50 @@
+groups:
+  - name: network-health
+    rules:
+      - alert: NetworkDegraded
+        expr: netlab_network_healthy == 0
+        for: 30s
+        labels:
+          severity: critical
+        annotations:
+          summary: "Multi-site network is degraded"
+
+      - alert: RouterUnhealthy
+        expr: netlab_router_healthy == 0
+        for: 30s
+        labels:
+          severity: critical
+        annotations:
+          summary: "Router {{ $labels.node }} is unhealthy"
+
+      - alert: OSPFAdjacencyLost
+        expr: netlab_ospf_full < netlab_ospf_expected
+        for: 30s
+        labels:
+          severity: warning
+        annotations:
+          summary: "OSPF adjacency missing on {{ $labels.node }}"
+
+      - alert: BGPSessionDown
+        expr: netlab_bgp_established < netlab_bgp_expected
+        for: 30s
+        labels:
+          severity: critical
+        annotations:
+          summary: "BGP session down on {{ $labels.node }}"
+
+      - alert: CrossSitePacketLoss
+        expr: netlab_probe_loss_percent > 0
+        for: 30s
+        labels:
+          severity: warning
+        annotations:
+          summary: "Packet loss detected from {{ $labels.source }}"
+
+      - alert: ExporterUnavailable
+        expr: up{job="multi-site-network"} == 0 or netlab_collection_success == 0
+        for: 30s
+        labels:
+          severity: critical
+        annotations:
+          summary: "Network metrics collection failed"
