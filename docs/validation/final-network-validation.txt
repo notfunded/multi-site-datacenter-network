@@ -1,0 +1,226 @@
+===== FINAL NETWORK ENGINEERING VALIDATION =====
+Fri Nov 27 22:59:39 UTC 2026
+[1m╭[0m[1m──────────────────────────────────────────[0m[1m┬[0m[1m──────────────────────[0m[1m┬[0m[1m───────────────────────────────────────[0m[1m┬[0m[1m──────────────────────────────[0m[1m┬[0m[1m─────────[0m[1m┬[0m[1m────────────────────[0m[1m╮[0m
+[1m│[0m[1m                 Topology                 [0m[1m│[0m[1m       Lab Name       [0m[1m│[0m[1m                  Name                 [0m[1m│[0m[1m          Kind/Image          [0m[1m│[0m[1m  State  [0m[1m│[0m[1m   IPv4/6 Address   [0m[1m│[0m
+[1m├[0m[1m──────────────────────────────────────────[0m[1m┼[0m[1m──────────────────────[0m[1m┼[0m[1m───────────────────────────────────────[0m[1m┼[0m[1m──────────────────────────────[0m[1m┼[0m[1m─────────[0m[1m┼[0m[1m────────────────────[0m[1m┤[0m
+│ topologies/bgp-policy.clab.yml           │ bgp-policy           │ clab-bgp-policy-edge                  │ linux                        │ running │ 172.20.20.14       │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::e  │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼────────────────────┤
+│                                          │                      │ clab-bgp-policy-provider-a            │ linux                        │ running │ 172.20.20.15       │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::f  │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼────────────────────┤
+│                                          │                      │ clab-bgp-policy-provider-b            │ linux                        │ running │ 172.20.20.16       │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::10 │
+├──────────────────────────────────────────┼──────────────────────┼───────────────────────────────────────┼──────────────────────────────┼─────────┼────────────────────┤
+│ topologies/multi-site-redundant.clab.yml │ multi-site-redundant │ clab-multi-site-redundant-dc1-border  │ linux                        │ running │ 172.20.20.13       │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::d  │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼────────────────────┤
+│                                          │                      │ clab-multi-site-redundant-dc1-border2 │ linux                        │ running │ 172.20.20.2        │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::2  │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼────────────────────┤
+│                                          │                      │ clab-multi-site-redundant-dc1-leaf1   │ linux                        │ running │ 172.20.20.6        │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::6  │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼────────────────────┤
+│                                          │                      │ clab-multi-site-redundant-dc1-leaf2   │ linux                        │ running │ 172.20.20.7        │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::7  │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼────────────────────┤
+│                                          │                      │ clab-multi-site-redundant-dc1-spine1  │ linux                        │ running │ 172.20.20.3        │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::3  │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼────────────────────┤
+│                                          │                      │ clab-multi-site-redundant-dc1-spine2  │ linux                        │ running │ 172.20.20.8        │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::8  │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼────────────────────┤
+│                                          │                      │ clab-multi-site-redundant-dc2-border  │ linux                        │ running │ 172.20.20.9        │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::9  │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼────────────────────┤
+│                                          │                      │ clab-multi-site-redundant-dc2-border2 │ linux                        │ running │ 172.20.20.4        │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::4  │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼────────────────────┤
+│                                          │                      │ clab-multi-site-redundant-dc2-leaf1   │ linux                        │ running │ 172.20.20.10       │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::a  │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼────────────────────┤
+│                                          │                      │ clab-multi-site-redundant-dc2-leaf2   │ linux                        │ running │ 172.20.20.11       │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::b  │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼────────────────────┤
+│                                          │                      │ clab-multi-site-redundant-dc2-spine1  │ linux                        │ running │ 172.20.20.12       │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::c  │
+│                                          │                      ├───────────────────────────────────────┼──────────────────────────────┼─────────┼────────────────────┤
+│                                          │                      │ clab-multi-site-redundant-dc2-spine2  │ linux                        │ running │ 172.20.20.5        │
+│                                          │                      │                                       │ quay.io/frrouting/frr:10.4.1 │         │ 3fff:172:20:20::5  │
+╰──────────────────────────────────────────┴──────────────────────┴───────────────────────────────────────┴──────────────────────────────┴─────────┴────────────────────╯
+===== dc1-border =====
+Configuration validation: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.1.255.2        1 Full/DR         10m18s            33.749s 10.1.0.2        eth1:10.1.0.1                        0     0     0
+10.1.255.3        1 Full/DR         8m28s             33.749s 10.1.0.6        eth2:10.1.0.5                        0     0     0
+
+===== dc1-border2 =====
+Configuration validation: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.1.255.2        1 Full/Backup     10m13s            33.693s 10.1.0.26       eth1:10.1.0.25                       0     0     0
+10.1.255.3        1 Full/Backup     8m23s             33.693s 10.1.0.30       eth2:10.1.0.29                       0     0     0
+
+===== dc1-spine1 =====
+Configuration validation: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.1.255.1        1 Full/Backup     10m18s            33.634s 10.1.0.1        eth1:10.1.0.2                        0     0     0
+10.1.255.4        1 Full/DR         10m18s            33.634s 10.1.0.10       eth2:10.1.0.9                        0     0     0
+10.1.255.5        1 Full/DR         10m13s            33.634s 10.1.0.14       eth3:10.1.0.13                       0     0     0
+10.1.255.6        1 Full/DR         10m13s            33.634s 10.1.0.25       eth4:10.1.0.26                       0     0     0
+
+===== dc1-spine2 =====
+Configuration validation: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.1.255.1        1 Full/Backup     8m28s             33.570s 10.1.0.5        eth1:10.1.0.6                        0     0     0
+10.1.255.4        1 Full/DR         8m23s             33.570s 10.1.0.18       eth2:10.1.0.17                       0     0     0
+10.1.255.5        1 Full/DR         8m28s             33.570s 10.1.0.22       eth3:10.1.0.21                       0     0     0
+10.1.255.6        1 Full/DR         8m23s             33.570s 10.1.0.29       eth4:10.1.0.30                       0     0     0
+
+===== dc1-leaf1 =====
+Configuration validation: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.1.255.2        1 Full/Backup     10m18s            33.515s 10.1.0.9        eth1:10.1.0.10                       0     0     0
+10.1.255.3        1 Full/Backup     8m23s             33.515s 10.1.0.17       eth2:10.1.0.18                       0     0     0
+
+===== dc1-leaf2 =====
+Configuration validation: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.1.255.2        1 Full/Backup     10m13s            33.462s 10.1.0.13       eth1:10.1.0.14                       0     0     0
+10.1.255.3        1 Full/Backup     8m28s             33.462s 10.1.0.21       eth2:10.1.0.22                       0     0     0
+
+BGP router identifier 10.1.255.1, local AS number 65001 VRF default vrf-id 0
+BGP table version 22
+RIB entries 23, using 2944 bytes of memory
+Peers 1, using 17 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.255.0.2      4      65002        66        69       22    0    0 00:51:19            6        6 N/A
+
+Total number of neighbors 1
+BGP router identifier 10.1.255.6, local AS number 65001 VRF default vrf-id 0
+BGP table version 20
+RIB entries 23, using 2944 bytes of memory
+Peers 1, using 17 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.255.0.6      4      65002        68        69       20    0    0 00:51:19            6        6 N/A
+
+Total number of neighbors 1
+===== dc2-border =====
+Configuration validation: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.2        1 Full/DR         6m36s             34.647s 10.2.0.2        eth1:10.2.0.1                        0     0     0
+10.2.255.3        1 Full/DR         4m45s             35.505s 10.2.0.6        eth2:10.2.0.5                        0     0     0
+
+===== dc2-border2 =====
+Configuration validation: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.2        1 Full/Backup     6m37s             34.584s 10.2.0.26       eth1:10.2.0.25                       0     0     0
+10.2.255.3        1 Full/Backup     4m40s             35.442s 10.2.0.30       eth2:10.2.0.29                       0     0     0
+
+===== dc2-spine1 =====
+Configuration validation: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.1        1 Full/Backup     6m37s             34.509s 10.2.0.1        eth1:10.2.0.2                        0     0     0
+10.2.255.4        1 Full/DR         6m37s             34.509s 10.2.0.10       eth2:10.2.0.9                        0     0     0
+10.2.255.5        1 Full/DR         6m37s             34.509s 10.2.0.14       eth3:10.2.0.13                       0     0     0
+10.2.255.6        1 Full/DR         6m37s             34.509s 10.2.0.25       eth4:10.2.0.26                       0     0     0
+
+===== dc2-spine2 =====
+Configuration validation: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.1        1 Full/Backup     4m45s             35.317s 10.2.0.5        eth1:10.2.0.6                        0     0     0
+10.2.255.4        1 Full/DR         4m45s             35.317s 10.2.0.18       eth2:10.2.0.17                       0     0     0
+10.2.255.5        1 Full/DR         4m40s             35.317s 10.2.0.22       eth3:10.2.0.21                       0     0     0
+10.2.255.6        1 Full/DR         4m40s             35.317s 10.2.0.29       eth4:10.2.0.30                       0     0     0
+
+===== dc2-leaf1 =====
+Configuration validation: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.2        1 Full/Backup     6m37s             34.413s 10.2.0.9        eth1:10.2.0.10                       0     0     0
+10.2.255.3        1 Full/Backup     4m45s             35.270s 10.2.0.17       eth2:10.2.0.18                       0     0     0
+
+===== dc2-leaf2 =====
+Configuration validation: 0
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.2.255.2        1 Full/Backup     6m37s             34.361s 10.2.0.13       eth1:10.2.0.14                       0     0     0
+10.2.255.3        1 Full/Backup     4m40s             35.218s 10.2.0.21       eth2:10.2.0.22                       0     0     0
+
+BGP router identifier 10.2.255.1, local AS number 65002 VRF default vrf-id 0
+BGP table version 20
+RIB entries 23, using 2944 bytes of memory
+Peers 1, using 17 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.255.0.1      4      65001        69        66       20    0    0 00:51:19            6        6 N/A
+
+Total number of neighbors 1
+BGP router identifier 10.2.255.6, local AS number 65002 VRF default vrf-id 0
+BGP table version 20
+RIB entries 23, using 2944 bytes of memory
+Peers 1, using 17 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.255.0.5      4      65001        68        68       20    0    0 00:51:19            6        6 N/A
+
+Total number of neighbors 1
+===== BIDIRECTIONAL CONNECTIVITY =====
+PING 10.2.255.5 (10.2.255.5) from 10.1.255.4: 56 data bytes
+64 bytes from 10.2.255.5: seq=0 ttl=60 time=1.211 ms
+64 bytes from 10.2.255.5: seq=1 ttl=60 time=0.347 ms
+64 bytes from 10.2.255.5: seq=2 ttl=60 time=0.468 ms
+64 bytes from 10.2.255.5: seq=3 ttl=60 time=0.497 ms
+64 bytes from 10.2.255.5: seq=4 ttl=60 time=0.604 ms
+64 bytes from 10.2.255.5: seq=5 ttl=60 time=0.178 ms
+64 bytes from 10.2.255.5: seq=6 ttl=60 time=0.311 ms
+64 bytes from 10.2.255.5: seq=7 ttl=60 time=0.331 ms
+64 bytes from 10.2.255.5: seq=8 ttl=60 time=0.428 ms
+64 bytes from 10.2.255.5: seq=9 ttl=60 time=0.466 ms
+
+--- 10.2.255.5 ping statistics ---
+10 packets transmitted, 10 packets received, 0% packet loss
+round-trip min/avg/max = 0.178/0.484/1.211 ms
+PING 10.1.255.5 (10.1.255.5) from 10.2.255.4: 56 data bytes
+64 bytes from 10.1.255.5: seq=0 ttl=60 time=0.230 ms
+64 bytes from 10.1.255.5: seq=1 ttl=60 time=0.338 ms
+64 bytes from 10.1.255.5: seq=2 ttl=60 time=0.205 ms
+64 bytes from 10.1.255.5: seq=3 ttl=60 time=0.360 ms
+64 bytes from 10.1.255.5: seq=4 ttl=60 time=0.311 ms
+64 bytes from 10.1.255.5: seq=5 ttl=60 time=0.467 ms
+64 bytes from 10.1.255.5: seq=6 ttl=60 time=0.314 ms
+64 bytes from 10.1.255.5: seq=7 ttl=60 time=0.261 ms
+64 bytes from 10.1.255.5: seq=8 ttl=60 time=0.547 ms
+64 bytes from 10.1.255.5: seq=9 ttl=60 time=0.339 ms
+
+--- 10.1.255.5 ping statistics ---
+10 packets transmitted, 10 packets received, 0% packet loss
+round-trip min/avg/max = 0.205/0.337/0.547 ms
+===== POLICY LAB HEALTH =====
+BGP router identifier 10.100.0.1, local AS number 65010 VRF default vrf-id 0
+BGP table version 23
+RIB entries 1, using 128 bytes of memory
+Peers 2, using 33 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+172.31.1.2      4      65020       101       102       23    0    0 00:20:10            1        1 N/A
+172.31.2.2      4      65020       117       114       23    0    0 00:38:05            1        1 N/A
+
+Total number of neighbors 2
+Routing entry for 203.0.113.10/32
+  Known via "bgp", distance 20, metric 0, best
+  Last update 00:15:43 ago
+  * 172.31.1.2, via eth1, weight 1
+  * 172.31.2.2, via eth2, weight 1
+

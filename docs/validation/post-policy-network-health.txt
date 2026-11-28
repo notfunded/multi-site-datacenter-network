@@ -1,0 +1,57 @@
+===== MAIN NETWORK HEALTH =====
+Fri Nov 27 22:30:15 UTC 2026
+===== dc1-border =====
+BGP router identifier 10.1.255.1, local AS number 65001 VRF default vrf-id 0
+BGP table version 14
+RIB entries 23, using 2944 bytes of memory
+Peers 1, using 17 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.255.0.2      4      65002        32        35       13    0    0 00:21:54            6        6 N/A
+
+Total number of neighbors 1
+===== dc1-border2 =====
+BGP router identifier 10.1.255.6, local AS number 65001 VRF default vrf-id 0
+BGP table version 12
+RIB entries 23, using 2944 bytes of memory
+Peers 1, using 17 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.255.0.6      4      65002        34        35       12    0    0 00:21:54            6        6 N/A
+
+Total number of neighbors 1
+===== dc2-border =====
+BGP router identifier 10.2.255.1, local AS number 65002 VRF default vrf-id 0
+BGP table version 12
+RIB entries 23, using 2944 bytes of memory
+Peers 1, using 17 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.255.0.1      4      65001        35        32       12    0    0 00:21:54            6        6 N/A
+
+Total number of neighbors 1
+===== dc2-border2 =====
+BGP router identifier 10.2.255.6, local AS number 65002 VRF default vrf-id 0
+BGP table version 12
+RIB entries 23, using 2944 bytes of memory
+Peers 1, using 17 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.255.0.5      4      65001        34        34       12    0    0 00:21:54            6        6 N/A
+
+Total number of neighbors 1
+PING 10.2.255.5 (10.2.255.5) from 10.1.255.4: 56 data bytes
+64 bytes from 10.2.255.5: seq=0 ttl=60 time=0.616 ms
+64 bytes from 10.2.255.5: seq=1 ttl=60 time=0.522 ms
+64 bytes from 10.2.255.5: seq=2 ttl=60 time=0.407 ms
+64 bytes from 10.2.255.5: seq=3 ttl=60 time=0.231 ms
+64 bytes from 10.2.255.5: seq=4 ttl=60 time=0.587 ms
+64 bytes from 10.2.255.5: seq=5 ttl=60 time=0.407 ms
+64 bytes from 10.2.255.5: seq=6 ttl=60 time=0.474 ms
+64 bytes from 10.2.255.5: seq=7 ttl=60 time=0.321 ms
+64 bytes from 10.2.255.5: seq=8 ttl=60 time=0.353 ms
+64 bytes from 10.2.255.5: seq=9 ttl=60 time=0.312 ms
+
+--- 10.2.255.5 ping statistics ---
+10 packets transmitted, 10 packets received, 0% packet loss
+round-trip min/avg/max = 0.231/0.423/0.616 ms

@@ -96,3 +96,13 @@ successful ICMP probes (99.5% delivery).
 
 - [Routing policy](docs/routing-policy.md)
 - [Packet analysis](docs/packet-analysis.md)
+
+## Independent BGP Traffic Engineering Lab
+
+A three-router FRRouting topology demonstrates
+competing BGP paths, local preference, AS-path
+prepending, MED, and equal-cost multipath routing.
+
+- [Traffic engineering documentation](docs/bgp-traffic-engineering.md)
+- [Topology](topologies/bgp-policy.clab.yml)
+- [Validation evidence](docs/validation/)

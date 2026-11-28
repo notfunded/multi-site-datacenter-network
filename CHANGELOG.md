@@ -98,3 +98,15 @@
 - Successfully rejected an unauthorized prefix.
 - Captured and analyzed BGP and ICMP traffic.
 - Documented policy behavior and test evidence.
+
+## Advanced BGP Traffic Engineering
+
+- Added an independent three-router BGP policy topology.
+- Validated local preference, AS-path prepending and MED.
+- Verified community-driven path selection and BGP ECMP.
+- Tested independent inbound prefix filtering.
+- Verified maximum-prefix session protection.
+- Demonstrated route aggregation and component reachability.
+- Completed four spine isolation and restoration experiments.
+- Documented observed restoration-related packet loss.
+- Verified final OSPF, BGP and cross-site connectivity.

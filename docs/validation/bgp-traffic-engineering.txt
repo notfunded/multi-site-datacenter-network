@@ -1,0 +1,169 @@
+BGP Traffic Engineering Experiments
+Fri Nov 27 22:27:41 UTC 2026
+
+===== BASELINE ECMP =====
+Fri Nov 27 22:27:41 UTC 2026
+BGP routing table entry for 203.0.113.10/32, version 2
+Paths: (2 available, best #1, table default)
+  Advertised to peers:
+  172.31.1.2 172.31.2.2
+  65020
+    172.31.1.2 from 172.31.1.2 (10.100.0.2)
+      Origin IGP, metric 0, valid, external, multipath, best (Older Path)
+      Last update: Fri Nov 27 22:21:56 2026
+  65020
+    172.31.2.2 from 172.31.2.2 (10.100.0.3)
+      Origin IGP, metric 0, valid, external, multipath
+      Last update: Fri Nov 27 22:21:56 2026
+Routing entry for 203.0.113.10/32
+  Known via "bgp", distance 20, metric 0, best
+  Last update 00:05:45 ago
+  * 172.31.1.2, via eth1, weight 1
+  * 172.31.2.2, via eth2, weight 1
+
+PING 203.0.113.10 (203.0.113.10): 56 data bytes
+64 bytes from 203.0.113.10: seq=0 ttl=64 time=0.174 ms
+64 bytes from 203.0.113.10: seq=1 ttl=64 time=0.138 ms
+64 bytes from 203.0.113.10: seq=2 ttl=64 time=0.135 ms
+64 bytes from 203.0.113.10: seq=3 ttl=64 time=0.159 ms
+64 bytes from 203.0.113.10: seq=4 ttl=64 time=0.191 ms
+
+--- 203.0.113.10 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.135/0.159/0.191 ms
+===== TEST 1: LOCAL PREFERENCE =====
+
+===== LOCAL PREFERENCE: EXPECT PROVIDER B =====
+Fri Nov 27 22:27:56 UTC 2026
+BGP routing table entry for 203.0.113.10/32, version 3
+Paths: (2 available, best #1, table default)
+  Advertised to peers:
+  172.31.1.2 172.31.2.2
+  65020
+    172.31.2.2 from 172.31.2.2 (10.100.0.3)
+      Origin IGP, metric 0, localpref 200, valid, external, best (Local Pref)
+      Last update: Fri Nov 27 22:27:51 2026
+  65020
+    172.31.1.2 from 172.31.1.2 (10.100.0.2)
+      Origin IGP, metric 0, valid, external
+      Last update: Fri Nov 27 22:21:57 2026
+Routing entry for 203.0.113.10/32
+  Known via "bgp", distance 20, metric 0, best
+  Last update 00:00:10 ago
+  * 172.31.2.2, via eth2, weight 1
+
+PING 203.0.113.10 (203.0.113.10): 56 data bytes
+64 bytes from 203.0.113.10: seq=0 ttl=64 time=0.071 ms
+64 bytes from 203.0.113.10: seq=1 ttl=64 time=0.328 ms
+64 bytes from 203.0.113.10: seq=2 ttl=64 time=0.181 ms
+64 bytes from 203.0.113.10: seq=3 ttl=64 time=0.140 ms
+64 bytes from 203.0.113.10: seq=4 ttl=64 time=0.128 ms
+
+--- 203.0.113.10 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.071/0.169/0.328 ms
+===== TEST 2: AS-PATH PREPENDING =====
+
+===== AS-PATH PREPENDING: EXPECT PROVIDER A =====
+Fri Nov 27 22:28:20 UTC 2026
+BGP routing table entry for 203.0.113.10/32, version 6
+Paths: (2 available, best #1, table default)
+  Advertised to peers:
+  172.31.1.2 172.31.2.2
+  65020
+    172.31.1.2 from 172.31.1.2 (10.100.0.2)
+      Origin IGP, metric 0, valid, external, best (AS Path)
+      Last update: Fri Nov 27 22:28:00 2026
+  65020 65020 65020
+    172.31.2.2 from 172.31.2.2 (10.100.0.3)
+      Origin IGP, metric 0, valid, external
+      Last update: Fri Nov 27 22:28:16 2026
+Routing entry for 203.0.113.10/32
+  Known via "bgp", distance 20, metric 0, best
+  Last update 00:00:10 ago
+  * 172.31.1.2, via eth1, weight 1
+
+PING 203.0.113.10 (203.0.113.10): 56 data bytes
+64 bytes from 203.0.113.10: seq=0 ttl=64 time=0.131 ms
+64 bytes from 203.0.113.10: seq=1 ttl=64 time=0.121 ms
+64 bytes from 203.0.113.10: seq=2 ttl=64 time=0.170 ms
+64 bytes from 203.0.113.10: seq=3 ttl=64 time=0.216 ms
+64 bytes from 203.0.113.10: seq=4 ttl=64 time=0.078 ms
+
+--- 203.0.113.10 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.078/0.143/0.216 ms
+===== TEST 3: MED =====
+
+===== MED: EXPECT PROVIDER B =====
+Fri Nov 27 22:28:45 UTC 2026
+BGP routing table entry for 203.0.113.10/32, version 8
+Paths: (2 available, best #1, table default)
+  Advertised to peers:
+  172.31.1.2 172.31.2.2
+  65020
+    172.31.2.2 from 172.31.2.2 (10.100.0.3)
+      Origin IGP, metric 50, valid, external, best (MED)
+      Last update: Fri Nov 27 22:28:40 2026
+  65020
+    172.31.1.2 from 172.31.1.2 (10.100.0.2)
+      Origin IGP, metric 200, valid, external
+      Last update: Fri Nov 27 22:28:40 2026
+Routing entry for 203.0.113.10/32
+  Known via "bgp", distance 20, metric 50, best
+  Last update 00:00:10 ago
+  * 172.31.2.2, via eth2, weight 1
+
+PING 203.0.113.10 (203.0.113.10): 56 data bytes
+64 bytes from 203.0.113.10: seq=0 ttl=64 time=0.176 ms
+64 bytes from 203.0.113.10: seq=1 ttl=64 time=0.106 ms
+64 bytes from 203.0.113.10: seq=2 ttl=64 time=0.240 ms
+64 bytes from 203.0.113.10: seq=3 ttl=64 time=0.184 ms
+64 bytes from 203.0.113.10: seq=4 ttl=64 time=0.191 ms
+
+--- 203.0.113.10 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.106/0.179/0.240 ms
+===== RESTORING BASELINE =====
+
+===== RESTORED ECMP =====
+Fri Nov 27 22:28:59 UTC 2026
+BGP routing table entry for 203.0.113.10/32, version 9
+Paths: (2 available, best #1, table default)
+  Advertised to peers:
+  172.31.1.2 172.31.2.2
+  65020
+    172.31.2.2 from 172.31.2.2 (10.100.0.3)
+      Origin IGP, metric 0, valid, external, multipath, best (Older Path)
+      Last update: Fri Nov 27 22:28:55 2026
+  65020
+    172.31.1.2 from 172.31.1.2 (10.100.0.2)
+      Origin IGP, metric 0, valid, external, multipath
+      Last update: Fri Nov 27 22:28:55 2026
+Routing entry for 203.0.113.10/32
+  Known via "bgp", distance 20, metric 0, best
+  Last update 00:00:10 ago
+  * 172.31.1.2, via eth1, weight 1
+  * 172.31.2.2, via eth2, weight 1
+
+PING 203.0.113.10 (203.0.113.10): 56 data bytes
+64 bytes from 203.0.113.10: seq=0 ttl=64 time=0.119 ms
+64 bytes from 203.0.113.10: seq=1 ttl=64 time=0.337 ms
+64 bytes from 203.0.113.10: seq=2 ttl=64 time=0.241 ms
+64 bytes from 203.0.113.10: seq=3 ttl=64 time=0.184 ms
+64 bytes from 203.0.113.10: seq=4 ttl=64 time=0.294 ms
+
+--- 203.0.113.10 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.119/0.235/0.337 ms
+BGP router identifier 10.100.0.1, local AS number 65010 VRF default vrf-id 0
+BGP table version 9
+RIB entries 1, using 128 bytes of memory
+Peers 2, using 33 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+172.31.1.2      4      65020        30        30        9    0    0 00:07:09            1        1 N/A
+172.31.2.2      4      65020        54        45        9    0    0 00:07:09            1        1 N/A
+
+Total number of neighbors 2
+===== EXPERIMENTS COMPLETE =====

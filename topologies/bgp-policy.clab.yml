@@ -1,0 +1,60 @@
+{
+  "name": "bgp-policy",
+  "topology": {
+    "nodes": {
+      "edge": {
+        "kind": "linux",
+        "image": "quay.io/frrouting/frr:10.4.1",
+        "binds": [
+          "../configs/bgp-policy/edge/daemons:/etc/frr/daemons",
+          "../configs/bgp-policy/edge/frr.conf:/etc/frr/frr.conf",
+          "../configs/common/vtysh.conf:/etc/frr/vtysh.conf"
+        ],
+        "exec": [
+          "ip addr replace 172.31.1.1/30 dev eth1",
+          "ip addr replace 172.31.2.1/30 dev eth2"
+        ]
+      },
+      "provider-a": {
+        "kind": "linux",
+        "image": "quay.io/frrouting/frr:10.4.1",
+        "binds": [
+          "../configs/bgp-policy/provider-a/daemons:/etc/frr/daemons",
+          "../configs/bgp-policy/provider-a/frr.conf:/etc/frr/frr.conf",
+          "../configs/common/vtysh.conf:/etc/frr/vtysh.conf"
+        ],
+        "exec": [
+          "ip addr replace 172.31.1.2/30 dev eth1",
+          "ip addr replace 203.0.113.10/32 dev lo"
+        ]
+      },
+      "provider-b": {
+        "kind": "linux",
+        "image": "quay.io/frrouting/frr:10.4.1",
+        "binds": [
+          "../configs/bgp-policy/provider-b/daemons:/etc/frr/daemons",
+          "../configs/bgp-policy/provider-b/frr.conf:/etc/frr/frr.conf",
+          "../configs/common/vtysh.conf:/etc/frr/vtysh.conf"
+        ],
+        "exec": [
+          "ip addr replace 172.31.2.2/30 dev eth1",
+          "ip addr replace 203.0.113.10/32 dev lo"
+        ]
+      }
+    },
+    "links": [
+      {
+        "endpoints": [
+          "edge:eth1",
+          "provider-a:eth1"
+        ]
+      },
+      {
+        "endpoints": [
+          "edge:eth2",
+          "provider-b:eth1"
+        ]
+      }
+    ]
+  }
+}

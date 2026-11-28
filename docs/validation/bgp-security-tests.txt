@@ -1,0 +1,154 @@
+===== INBOUND FILTERING TEST =====
+Fri Nov 27 22:39:12 UTC 2026
+===== SENDER ADVERTISED ROUTES =====
+BGP table version is 2, local router ID is 10.100.0.2, vrf id 0
+Default local pref 100, local AS 65020
+Status codes:  s suppressed, d damped, h history, u unsorted, * valid, > best, = multipath,
+               i internal, r RIB-failure, S Stale, R Removed
+Nexthop codes: @NNN nexthop's vrf id, < announce-nh-self
+Origin codes:  i - IGP, e - EGP, ? - incomplete
+RPKI validation codes: V valid, I invalid, N Not found
+
+     Network          Next Hop            Metric LocPrf Weight Path
+ *>  203.0.113.10/32  0.0.0.0                  0         32768 i
+ *>  203.0.113.99/32  0.0.0.0                  0         32768 i
+
+Total number of prefixes 2
+===== RECEIVER UNAUTHORIZED PREFIX =====
+% Network not in table
+===== RECEIVER AUTHORIZED PREFIX =====
+BGP routing table entry for 203.0.113.10/32, version 12
+Paths: (2 available, best #1, table default)
+  Advertised to peers:
+  172.31.1.2 172.31.2.2
+  65020
+    172.31.2.2 from 172.31.2.2 (10.100.0.3)
+      Origin IGP, metric 0, valid, external, multipath, best (Older Path)
+      Last update: Fri Nov 27 22:38:58 2026
+  65020
+    172.31.1.2 from 172.31.1.2 (10.100.0.2)
+      Origin IGP, metric 0, valid, external, multipath
+      Last update: Fri Nov 27 22:39:17 2026
+===== MAXIMUM-PREFIX ENFORCEMENT =====
+BGP router identifier 10.100.0.1, local AS number 65010 VRF default vrf-id 0
+BGP table version 12
+RIB entries 1, using 128 bytes of memory
+Peers 2, using 33 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+172.31.1.2      4      65020        49        47        0    0    0 00:00:15 Idle (PfxCt)        0 N/A
+172.31.2.2      4      65020        87        75       12    0    0 00:17:43            1        1 N/A
+
+Total number of neighbors 2
+BGP neighbor is 172.31.1.2, remote AS 65020, local AS 65010, external link
+  Local Role: undefined
+  Remote Role: undefined
+Hostname: provider-a
+  BGP version 4, remote router ID 10.100.0.2, local router ID 10.100.0.1
+  BGP state = Idle
+  Last read 00:00:15, Last write 00:00:15
+  Hold time is 180 seconds, keepalive interval is 60 seconds
+  Configured hold time is 180 seconds, keepalive interval is 60 seconds
+  Configured tcp-mss is 0, synced tcp-mss is 0
+  Configured conditional advertisements interval is 60 seconds
+  Graceful restart information:
+    Local GR Mode: Helper*
+    Remote GR Mode: NotApplicable
+    R bit: False
+    N bit: False
+    Timers:
+      Configured Restart Time(sec): 120
+      Received Restart Time(sec): 120
+      Configured LLGR Stale Path Time(sec): 0
+  Message statistics:
+    Inq depth is 0
+    Outq depth is 0
+                         Sent       Rcvd
+    Opens:                  2          2
+    Notifications:          3          0
+    Updates:               14         21
+    Keepalives:            18         18
+    Route Refresh:         10          8
+    Capability:             0          0
+    Total:                 47         49
+
+  Prefix statistics:
+    Inbound filtered: 5
+    AS-PATH loop: 0
+    Originator loop: 0
+    Cluster loop: 0
+    Invalid next-hop: 0
+    Withdrawn: 0
+    Attributes discarded: 0
+
+  Minimum time between advertisement runs is 0 seconds
+
+ For address family: IPv4 Unicast
+  Not part of any update group
+  Community attribute sent to this neighbor(all)
+  Inbound path policy configured
+  Outbound path policy configured
+  Route map for incoming advertisements is *ALLOW-TEST
+  Route map for outgoing advertisements is *ALLOW-TEST
+  0 accepted prefixes
+  Maximum prefixes allowed 1
+  Threshold for warning message 75%
+
+  Connections established 1; dropped 1
+  Last reset 00:00:15,  Notification sent (Cease/Maximum Number of Prefixes Reached/Hard Reset)
+  Message received that caused BGP to send a NOTIFICATION:
+    FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF
+    003D0200 00001C40 01010050 02000602
+    010000FD FC400304 AC1F0102 80040400
+    00000020 CB00710A 20CB0071 63
+  Peer had exceeded the max. no. of prefixes configured.
+  Reduce the no. of prefix and clear ip bgp 172.31.1.2 to restore peering
+  External BGP neighbor may be up to 1 hops away.
+Local host: 172.31.1.1, Local port: 179
+Foreign host: 172.31.1.2, Foreign port: 35894
+Nexthop: 172.31.1.1
+Nexthop global: fe80::a8c1:abff:fe6b:d584
+Nexthop local: fe80::a8c1:abff:fe6b:d584
+BGP connection: shared network
+BGP Connect Retry Timer in Seconds: 30
+Read thread: off  Write thread: off  FD used: -1
+
+
+Routing entry for 203.0.113.10/32
+  Known via "bgp", distance 20, metric 0, best
+  Last update 00:00:15 ago
+  * 172.31.2.2, via eth2, weight 1
+
+===== BACKUP PATH CONNECTIVITY =====
+PING 203.0.113.10 (203.0.113.10): 56 data bytes
+64 bytes from 203.0.113.10: seq=0 ttl=64 time=0.161 ms
+64 bytes from 203.0.113.10: seq=1 ttl=64 time=0.166 ms
+64 bytes from 203.0.113.10: seq=2 ttl=64 time=0.138 ms
+64 bytes from 203.0.113.10: seq=3 ttl=64 time=0.184 ms
+64 bytes from 203.0.113.10: seq=4 ttl=64 time=0.179 ms
+64 bytes from 203.0.113.10: seq=5 ttl=64 time=0.176 ms
+64 bytes from 203.0.113.10: seq=6 ttl=64 time=0.182 ms
+64 bytes from 203.0.113.10: seq=7 ttl=64 time=0.115 ms
+64 bytes from 203.0.113.10: seq=8 ttl=64 time=0.174 ms
+64 bytes from 203.0.113.10: seq=9 ttl=64 time=0.185 ms
+
+--- 203.0.113.10 ping statistics ---
+10 packets transmitted, 10 packets received, 0% packet loss
+round-trip min/avg/max = 0.115/0.166/0.185 ms
+===== RESTORING ORIGINAL POLICIES =====
+BGP router identifier 10.100.0.1, local AS number 65010 VRF default vrf-id 0
+BGP table version 14
+RIB entries 1, using 128 bytes of memory
+Peers 2, using 33 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+172.31.1.2      4      65020        61        63       14    0    0 00:00:28            1        1 N/A
+172.31.2.2      4      65020        91        81       14    0    0 00:18:23            1        1 N/A
+
+Total number of neighbors 2
+Routing entry for 203.0.113.10/32
+  Known via "bgp", distance 20, metric 0, best
+  Last update 00:00:25 ago
+  * 172.31.1.2, via eth1, weight 1
+  * 172.31.2.2, via eth2, weight 1
+
