@@ -1,0 +1,6 @@
+{
+  "healthy": true,
+  "routers": 12,
+  "links": 18,
+  "ospf_adjacencies": 16
+}

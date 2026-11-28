@@ -106,3 +106,14 @@ prepending, MED, and equal-cost multipath routing.
 - [Traffic engineering documentation](docs/bgp-traffic-engineering.md)
 - [Topology](topologies/bgp-policy.clab.yml)
 - [Validation evidence](docs/validation/)
+
+## Network Automation
+
+The Python automation toolkit provides inventory
+validation, FRR configuration generation, operational
+health checks, configuration backups and controlled
+network failure testing.
+
+- [Automation documentation](docs/network-automation.md)
+- [Network inventory](automation/inventory/network.json)
+- [Automation source code](automation/)

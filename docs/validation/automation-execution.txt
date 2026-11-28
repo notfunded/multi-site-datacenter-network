@@ -1,0 +1,769 @@
+===== INVENTORY VALIDATION =====
+{
+  "healthy": true,
+  "routers": 12,
+  "links": 18,
+  "ospf_adjacencies": 16
+}
+===== CONFIGURATION GENERATION =====
+{
+  "healthy": true,
+  "generated": 12,
+  "files": [
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc1-border/frr.conf",
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc1-spine1/frr.conf",
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc1-spine2/frr.conf",
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc1-leaf1/frr.conf",
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc1-leaf2/frr.conf",
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc1-border2/frr.conf",
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc2-border/frr.conf",
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc2-spine1/frr.conf",
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc2-spine2/frr.conf",
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc2-leaf1/frr.conf",
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc2-leaf2/frr.conf",
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc2-border2/frr.conf"
+  ]
+}
+===== GENERATED CONFIGURATION VALIDATION =====
+===== dc1-border =====
+Generated configuration validated: dc1-border
+===== dc1-border2 =====
+Generated configuration validated: dc1-border2
+===== dc1-leaf1 =====
+Generated configuration validated: dc1-leaf1
+===== dc1-leaf2 =====
+Generated configuration validated: dc1-leaf2
+===== dc1-spine1 =====
+Generated configuration validated: dc1-spine1
+===== dc1-spine2 =====
+Generated configuration validated: dc1-spine2
+===== dc2-border =====
+Generated configuration validated: dc2-border
+===== dc2-border2 =====
+Generated configuration validated: dc2-border2
+===== dc2-leaf1 =====
+Generated configuration validated: dc2-leaf1
+===== dc2-leaf2 =====
+Generated configuration validated: dc2-leaf2
+===== dc2-spine1 =====
+Generated configuration validated: dc2-spine1
+===== dc2-spine2 =====
+Generated configuration validated: dc2-spine2
+===== LIVE NETWORK HEALTH =====
+tee: docs/validation/automation-health.json: Permission denied
+{
+  "timestamp": "2026-11-28T16:40:02.962827+00:00",
+  "healthy": true,
+  "nodes": [
+    {
+      "node": "dc1-border",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 1,
+      "bgp_expected": 1,
+      "ospf_expected": 2,
+      "bgp_peers": {
+        "10.255.0.2": {
+          "established": true,
+          "received": 6,
+          "sent": 6,
+          "in_queue": 0,
+          "out_queue": 0
+        }
+      }
+    },
+    {
+      "node": "dc1-spine1",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 4,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 4
+    },
+    {
+      "node": "dc1-spine2",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 4,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 4
+    },
+    {
+      "node": "dc1-leaf1",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 2
+    },
+    {
+      "node": "dc1-leaf2",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 2
+    },
+    {
+      "node": "dc1-border2",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 1,
+      "bgp_expected": 1,
+      "ospf_expected": 2,
+      "bgp_peers": {
+        "10.255.0.6": {
+          "established": true,
+          "received": 6,
+          "sent": 6,
+          "in_queue": 0,
+          "out_queue": 0
+        }
+      }
+    },
+    {
+      "node": "dc2-border",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 1,
+      "bgp_expected": 1,
+      "ospf_expected": 2,
+      "bgp_peers": {
+        "10.255.0.1": {
+          "established": true,
+          "received": 6,
+          "sent": 6,
+          "in_queue": 0,
+          "out_queue": 0
+        }
+      }
+    },
+    {
+      "node": "dc2-spine1",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 4,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 4
+    },
+    {
+      "node": "dc2-spine2",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 4,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 4
+    },
+    {
+      "node": "dc2-leaf1",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 2
+    },
+    {
+      "node": "dc2-leaf2",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 2
+    },
+    {
+      "node": "dc2-border2",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 1,
+      "bgp_expected": 1,
+      "ospf_expected": 2,
+      "bgp_peers": {
+        "10.255.0.5": {
+          "established": true,
+          "received": 6,
+          "sent": 6,
+          "in_queue": 0,
+          "out_queue": 0
+        }
+      }
+    }
+  ],
+  "probes": [
+    {
+      "source": "dc1-leaf1",
+      "source_ip": "10.1.255.4",
+      "destination": "10.2.255.5",
+      "sent": 5,
+      "received": 5,
+      "loss_percent": 0.0,
+      "healthy": true
+    },
+    {
+      "source": "dc2-leaf1",
+      "source_ip": "10.2.255.4",
+      "destination": "10.1.255.5",
+      "sent": 5,
+      "received": 5,
+      "loss_percent": 0.0,
+      "healthy": true
+    }
+  ]
+}
+===== FIXING REPORT PERMISSIONS =====
+===== BASELINE HEALTH =====
+{
+  "timestamp": "2026-11-28T16:43:25.660118+00:00",
+  "healthy": true,
+  "nodes": [
+    {
+      "node": "dc1-border",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 1,
+      "bgp_expected": 1,
+      "ospf_expected": 2,
+      "bgp_peers": {
+        "10.255.0.2": {
+          "established": true,
+          "received": 6,
+          "sent": 6,
+          "in_queue": 0,
+          "out_queue": 0
+        }
+      }
+    },
+    {
+      "node": "dc1-spine1",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 4,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 4
+    },
+    {
+      "node": "dc1-spine2",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 4,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 4
+    },
+    {
+      "node": "dc1-leaf1",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 2
+    },
+    {
+      "node": "dc1-leaf2",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 2
+    },
+    {
+      "node": "dc1-border2",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 1,
+      "bgp_expected": 1,
+      "ospf_expected": 2,
+      "bgp_peers": {
+        "10.255.0.6": {
+          "established": true,
+          "received": 6,
+          "sent": 6,
+          "in_queue": 0,
+          "out_queue": 0
+        }
+      }
+    },
+    {
+      "node": "dc2-border",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 1,
+      "bgp_expected": 1,
+      "ospf_expected": 2,
+      "bgp_peers": {
+        "10.255.0.1": {
+          "established": true,
+          "received": 6,
+          "sent": 6,
+          "in_queue": 0,
+          "out_queue": 0
+        }
+      }
+    },
+    {
+      "node": "dc2-spine1",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 4,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 4
+    },
+    {
+      "node": "dc2-spine2",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 4,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 4
+    },
+    {
+      "node": "dc2-leaf1",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 2
+    },
+    {
+      "node": "dc2-leaf2",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 2
+    },
+    {
+      "node": "dc2-border2",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 1,
+      "bgp_expected": 1,
+      "ospf_expected": 2,
+      "bgp_peers": {
+        "10.255.0.5": {
+          "established": true,
+          "received": 6,
+          "sent": 6,
+          "in_queue": 0,
+          "out_queue": 0
+        }
+      }
+    }
+  ],
+  "probes": [
+    {
+      "source": "dc1-leaf1",
+      "source_ip": "10.1.255.4",
+      "destination": "10.2.255.5",
+      "sent": 5,
+      "received": 5,
+      "loss_percent": 0.0,
+      "healthy": true
+    },
+    {
+      "source": "dc2-leaf1",
+      "source_ip": "10.2.255.4",
+      "destination": "10.1.255.5",
+      "sent": 5,
+      "received": 5,
+      "loss_percent": 0.0,
+      "healthy": true
+    }
+  ]
+}
+===== AUTOMATED TRANSIT FAILURE =====
+{
+  "timestamp": "2026-11-28T16:43:27.881114+00:00",
+  "node": "dc1-border",
+  "interface": "eth3",
+  "baseline_healthy": true,
+  "during_failure": [
+    {
+      "source": "dc1-leaf1",
+      "source_ip": "10.1.255.4",
+      "destination": "10.2.255.5",
+      "sent": 20,
+      "received": 20,
+      "loss_percent": 0.0,
+      "healthy": true
+    },
+    {
+      "source": "dc2-leaf1",
+      "source_ip": "10.2.255.4",
+      "destination": "10.1.255.5",
+      "sent": 20,
+      "received": 20,
+      "loss_percent": 0.0,
+      "healthy": true
+    }
+  ],
+  "recovery": {
+    "recovered": true,
+    "elapsed_seconds": 9.69,
+    "health": {
+      "timestamp": "2026-11-28T16:43:51.827273+00:00",
+      "healthy": true,
+      "nodes": [
+        {
+          "node": "dc1-border",
+          "healthy": true,
+          "errors": [],
+          "ospf_full": 2,
+          "bgp_established": 1,
+          "bgp_expected": 1,
+          "ospf_expected": 2,
+          "bgp_peers": {
+            "10.255.0.2": {
+              "established": true,
+              "received": 6,
+              "sent": 6,
+              "in_queue": 0,
+              "out_queue": 0
+            }
+          }
+        },
+        {
+          "node": "dc1-spine1",
+          "healthy": true,
+          "errors": [],
+          "ospf_full": 4,
+          "bgp_established": 0,
+          "bgp_expected": 0,
+          "ospf_expected": 4
+        },
+        {
+          "node": "dc1-spine2",
+          "healthy": true,
+          "errors": [],
+          "ospf_full": 4,
+          "bgp_established": 0,
+          "bgp_expected": 0,
+          "ospf_expected": 4
+        },
+        {
+          "node": "dc1-leaf1",
+          "healthy": true,
+          "errors": [],
+          "ospf_full": 2,
+          "bgp_established": 0,
+          "bgp_expected": 0,
+          "ospf_expected": 2
+        },
+        {
+          "node": "dc1-leaf2",
+          "healthy": true,
+          "errors": [],
+          "ospf_full": 2,
+          "bgp_established": 0,
+          "bgp_expected": 0,
+          "ospf_expected": 2
+        },
+        {
+          "node": "dc1-border2",
+          "healthy": true,
+          "errors": [],
+          "ospf_full": 2,
+          "bgp_established": 1,
+          "bgp_expected": 1,
+          "ospf_expected": 2,
+          "bgp_peers": {
+            "10.255.0.6": {
+              "established": true,
+              "received": 6,
+              "sent": 6,
+              "in_queue": 0,
+              "out_queue": 0
+            }
+          }
+        },
+        {
+          "node": "dc2-border",
+          "healthy": true,
+          "errors": [],
+          "ospf_full": 2,
+          "bgp_established": 1,
+          "bgp_expected": 1,
+          "ospf_expected": 2,
+          "bgp_peers": {
+            "10.255.0.1": {
+              "established": true,
+              "received": 6,
+              "sent": 6,
+              "in_queue": 0,
+              "out_queue": 0
+            }
+          }
+        },
+        {
+          "node": "dc2-spine1",
+          "healthy": true,
+          "errors": [],
+          "ospf_full": 4,
+          "bgp_established": 0,
+          "bgp_expected": 0,
+          "ospf_expected": 4
+        },
+        {
+          "node": "dc2-spine2",
+          "healthy": true,
+          "errors": [],
+          "ospf_full": 4,
+          "bgp_established": 0,
+          "bgp_expected": 0,
+          "ospf_expected": 4
+        },
+        {
+          "node": "dc2-leaf1",
+          "healthy": true,
+          "errors": [],
+          "ospf_full": 2,
+          "bgp_established": 0,
+          "bgp_expected": 0,
+          "ospf_expected": 2
+        },
+        {
+          "node": "dc2-leaf2",
+          "healthy": true,
+          "errors": [],
+          "ospf_full": 2,
+          "bgp_established": 0,
+          "bgp_expected": 0,
+          "ospf_expected": 2
+        },
+        {
+          "node": "dc2-border2",
+          "healthy": true,
+          "errors": [],
+          "ospf_full": 2,
+          "bgp_established": 1,
+          "bgp_expected": 1,
+          "ospf_expected": 2,
+          "bgp_peers": {
+            "10.255.0.5": {
+              "established": true,
+              "received": 6,
+              "sent": 6,
+              "in_queue": 0,
+              "out_queue": 0
+            }
+          }
+        }
+      ],
+      "probes": [
+        {
+          "source": "dc1-leaf1",
+          "source_ip": "10.1.255.4",
+          "destination": "10.2.255.5",
+          "sent": 5,
+          "received": 5,
+          "loss_percent": 0.0,
+          "healthy": true
+        },
+        {
+          "source": "dc2-leaf1",
+          "source_ip": "10.2.255.4",
+          "destination": "10.1.255.5",
+          "sent": 5,
+          "received": 5,
+          "loss_percent": 0.0,
+          "healthy": true
+        }
+      ]
+    }
+  },
+  "healthy": true
+}
+===== FINAL HEALTH CHECK =====
+{
+  "timestamp": "2026-11-28T16:43:54.013240+00:00",
+  "healthy": true,
+  "nodes": [
+    {
+      "node": "dc1-border",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 1,
+      "bgp_expected": 1,
+      "ospf_expected": 2,
+      "bgp_peers": {
+        "10.255.0.2": {
+          "established": true,
+          "received": 6,
+          "sent": 6,
+          "in_queue": 0,
+          "out_queue": 0
+        }
+      }
+    },
+    {
+      "node": "dc1-spine1",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 4,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 4
+    },
+    {
+      "node": "dc1-spine2",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 4,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 4
+    },
+    {
+      "node": "dc1-leaf1",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 2
+    },
+    {
+      "node": "dc1-leaf2",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 2
+    },
+    {
+      "node": "dc1-border2",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 1,
+      "bgp_expected": 1,
+      "ospf_expected": 2,
+      "bgp_peers": {
+        "10.255.0.6": {
+          "established": true,
+          "received": 6,
+          "sent": 6,
+          "in_queue": 0,
+          "out_queue": 0
+        }
+      }
+    },
+    {
+      "node": "dc2-border",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 1,
+      "bgp_expected": 1,
+      "ospf_expected": 2,
+      "bgp_peers": {
+        "10.255.0.1": {
+          "established": true,
+          "received": 6,
+          "sent": 6,
+          "in_queue": 0,
+          "out_queue": 0
+        }
+      }
+    },
+    {
+      "node": "dc2-spine1",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 4,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 4
+    },
+    {
+      "node": "dc2-spine2",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 4,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 4
+    },
+    {
+      "node": "dc2-leaf1",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 2
+    },
+    {
+      "node": "dc2-leaf2",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 0,
+      "bgp_expected": 0,
+      "ospf_expected": 2
+    },
+    {
+      "node": "dc2-border2",
+      "healthy": true,
+      "errors": [],
+      "ospf_full": 2,
+      "bgp_established": 1,
+      "bgp_expected": 1,
+      "ospf_expected": 2,
+      "bgp_peers": {
+        "10.255.0.5": {
+          "established": true,
+          "received": 6,
+          "sent": 6,
+          "in_queue": 0,
+          "out_queue": 0
+        }
+      }
+    }
+  ],
+  "probes": [
+    {
+      "source": "dc1-leaf1",
+      "source_ip": "10.1.255.4",
+      "destination": "10.2.255.5",
+      "sent": 5,
+      "received": 5,
+      "loss_percent": 0.0,
+      "healthy": true
+    },
+    {
+      "source": "dc2-leaf1",
+      "source_ip": "10.2.255.4",
+      "destination": "10.1.255.5",
+      "sent": 5,
+      "received": 5,
+      "loss_percent": 0.0,
+      "healthy": true
+    }
+  ]
+}
+===== AUTOMATION VALIDATION COMPLETE =====

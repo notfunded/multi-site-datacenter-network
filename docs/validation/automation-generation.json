@@ -1,0 +1,18 @@
+{
+  "healthy": true,
+  "generated": 12,
+  "files": [
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc1-border/frr.conf",
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc1-spine1/frr.conf",
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc1-spine2/frr.conf",
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc1-leaf1/frr.conf",
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc1-leaf2/frr.conf",
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc1-border2/frr.conf",
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc2-border/frr.conf",
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc2-spine1/frr.conf",
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc2-spine2/frr.conf",
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc2-leaf1/frr.conf",
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc2-leaf2/frr.conf",
+    "/home/ubuntu/projects/dc-network-lab/automation/generated/dc2-border2/frr.conf"
+  ]
+}

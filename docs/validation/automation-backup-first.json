@@ -1,0 +1,20 @@
+{
+  "timestamp": "20261128T163450803022Z",
+  "node_count": 12,
+  "hashes": {
+    "dc1-border": "b1d442d0ffd4e3716a56a0b764f69519f2d0925220421b39e7e2820ee3fabe3d",
+    "dc1-spine1": "b75be08c3193d495eedc5b91d7d3465fa15e6b72da4ad35abd1de1cee520798a",
+    "dc1-spine2": "73366c2c370892b9edac1b9433c3bedcf4adc11c397e53724f95dcdad2650453",
+    "dc1-leaf1": "7ecb6d6bbc6cf46dd0a88d41e7d56e05d3db4fa838c113ee69f731eb24162fdf",
+    "dc1-leaf2": "569aca14f9342dfed8177ad2b407e85c9576a69733fdab4c16b6d68eea2c01cb",
+    "dc1-border2": "14011103c135dca020ce090b157ba319da47795b98132153729ceb559f89e014",
+    "dc2-border": "1043fa554b1ba86aff9ff5858ef7028a8b3a26bceb6d7b0ca2d5fa35451b160a",
+    "dc2-spine1": "9bb0bb5120629bbdb359bb66def966ab1f079b88241626057dd545381fa81b37",
+    "dc2-spine2": "460eac8fc1fad51b5a06fdc2d489ae21a62d3d5549520f8a9c8d456ad7ac65c7",
+    "dc2-leaf1": "568794cef088ed50c9f1aa6a26e62fa918adb8d383573b70f361c748d48aebb4",
+    "dc2-leaf2": "9c0d12c541687ed376e8c92f5a05bb8e2ea5d90e3360cc2b079c22da54805cb0",
+    "dc2-border2": "009b8dffd961e28bdb3918bbe779e9719c665909365189c4f7ea50137036d8ed"
+  },
+  "changed_since_previous": [],
+  "previous_snapshot_available": false
+}

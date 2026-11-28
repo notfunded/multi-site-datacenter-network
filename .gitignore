@@ -22,3 +22,7 @@ secrets/
 
 # Operating system
 .DS_Store
+
+# Runtime network automation artifacts
+automation/backups/
+automation/generated/

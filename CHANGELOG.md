@@ -110,3 +110,14 @@
 - Completed four spine isolation and restoration experiments.
 - Documented observed restoration-related packet loss.
 - Verified final OSPF, BGP and cross-site connectivity.
+
+## Network Automation Toolkit
+
+- Introduced a structured 12-router network inventory.
+- Implemented inventory and addressing validation.
+- Added deterministic FRR configuration generation.
+- Added parallel network health checks.
+- Implemented configuration backups and SHA-256 comparison.
+- Added controlled interface failure and recovery testing.
+- Created a unified Python command-line interface.
+- Detected degraded OSPF redundancy during live validation.
